@@ -1,0 +1,22 @@
+- key: bell1964
+  label: "Bell 1964"
+  authors: "J. S. Bell"
+  year: 1964
+  title: "On the Einstein Podolsky Rosen paradox"
+  venue: "Physics Physique Fizika 1, 195–200"
+  url: "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+  note: "局所的な隠れた変数理論が量子力学の予言を再現できないことを初めて示した論文。"
+- key: chsh1969
+  label: "Clauser et al. 1969"
+  authors: "J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt"
+  year: 1969
+  title: "Proposed experiment to test local hidden-variable theories"
+  venue: "Physical Review Letters 23, 880–884"
+  url: "https://doi.org/10.1103/PhysRevLett.23.880"
+  note: "実験で検証できる形の不等式（CHSH 不等式、$\\abs{S} \\le 2$）を導いた。"
+- key: shimizu2004
+  label: "清水 2004"
+  authors: "清水明"
+  year: 2004
+  title: "新版 量子論の基礎 — その本質のやさしい理解のために"
+  venue: "サイエンス社"

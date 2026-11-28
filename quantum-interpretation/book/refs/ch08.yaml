@@ -1,0 +1,280 @@
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+  note: "量子力学の数学的定式化の古典。隠れた変数の不可能性の「証明」を含む。"
+- key: bell1966
+  label: "Bell 1966"
+  authors: "J. S. Bell"
+  year: 1966
+  title: "On the Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Reviews of Modern Physics 38, 447–452"
+  url: "https://doi.org/10.1103/RevModPhys.38.447"
+  note: "フォン・ノイマンの不可能性証明の仮定を批判し、スピン 1/2 一つについて量子力学の予言を再現する隠れた変数の模型を示した。文脈によらない値の割り当ての困難も論じた。"
+- key: hermann1935
+  label: "Hermann 1935"
+  authors: "G. Hermann"
+  year: 1935
+  title: "Die naturphilosophischen Grundlagen der Quantenmechanik"
+  venue: "Abhandlungen der Fries'schen Schule 6（英訳 Natural-Philosophical Foundations of Quantum Mechanics, in E. Crull, G. Bacciagaluppi (eds.), Grete Hermann — Between Physics and Philosophy, Springer, 2016, pp. 239–278）"
+  url: "https://doi.org/10.1007/978-94-024-0970-3_15"
+  note: "フォン・ノイマンの隠れた変数の不可能性証明の前提を問題にした論考（URL は英訳。原著の書誌はスタンフォード哲学百科事典 Kochen-Specker の項の文献表による）。"
+- key: bohm1952
+  label: "Bohm 1952"
+  authors: "D. Bohm"
+  year: 1952
+  title: "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. I"
+  venue: "Physical Review 85, 166–179"
+  url: "https://doi.org/10.1103/PhysRev.85.166"
+  note: "量子力学と同じ予言を与える隠れた変数の理論（ボーム力学）を提案した。"
+- key: bub2010
+  label: "Bub 2010"
+  authors: "J. Bub"
+  year: 2010
+  title: "Von Neumann's 'No Hidden Variables' Proof: A Re-Appraisal"
+  venue: "Foundations of Physics 40, 1333–1340"
+  url: "https://doi.org/10.1007/s10701-010-9480-9"
+  note: "フォン・ノイマンの証明は特定の種類の隠れた変数理論を排除したものであり、誤りではないと再評価した。"
+- key: dieks2017
+  label: "Dieks 2017"
+  authors: "D. Dieks"
+  year: 2017
+  title: "Von Neumann's impossibility proof: Mathematics in the service of rhetorics"
+  venue: "Studies in History and Philosophy of Modern Physics 60, 136–148"
+  url: "https://doi.org/10.1016/j.shpsb.2017.01.008"
+  note: "フォン・ノイマンの証明の意図と、それがどのように受け取られたかを論じた。"
+- key: mermin2018
+  label: "Mermin & Schack 2018"
+  authors: "N. D. Mermin, R. Schack"
+  year: 2018
+  title: "Homer Nodded: Von Neumann's Surprising Oversight"
+  venue: "Foundations of Physics 48, 1007–1020"
+  url: "https://doi.org/10.1007/s10701-018-0197-5"
+  note: "フォン・ノイマンの証明に対するベルの批判を擁護した。"
+- key: peres1990
+  label: "Peres 1990"
+  authors: "A. Peres"
+  year: 1990
+  title: "Incompatible results of quantum measurements"
+  venue: "Physics Letters A 151, 107–108"
+  url: "https://doi.org/10.1016/0375-9601(90)90172-K"
+  note: "2 量子ビットの可換な物理量の組を使って、非文脈的な値の割り当てが不可能であることを示した。"
+- key: mermin1990
+  label: "Mermin 1990a"
+  authors: "N. D. Mermin"
+  year: 1990
+  title: "Simple unified form for the major no-hidden-variables theorems"
+  venue: "Physical Review Letters 65, 3373–3376"
+  url: "https://doi.org/10.1103/PhysRevLett.65.3373"
+  note: "魔方陣の配置を示し、主要な不可能性定理を統一的な形で述べた。"
+- key: mermin1990b
+  label: "Mermin 1990b"
+  authors: "N. D. Mermin"
+  year: 1990
+  title: "Quantum mysteries revisited"
+  venue: "American Journal of Physics 58, 731–734"
+  url: "https://doi.org/10.1119/1.16503"
+  note: "GHZ の議論を 3 粒子の場合に簡略化して解説した。"
+- key: mermin1993
+  label: "Mermin 1993"
+  authors: "N. D. Mermin"
+  year: 1993
+  title: "Hidden variables and the two theorems of John Bell"
+  venue: "Reviews of Modern Physics 65, 803–815"
+  url: "https://doi.org/10.1103/RevModPhys.65.803"
+  note: "フォン・ノイマン、コッヘン–シュペッカー、ベルの議論を統一的に解説した総説。"
+- key: kochen1967
+  label: "Kochen & Specker 1967"
+  authors: "S. Kochen, E. P. Specker"
+  year: 1967
+  title: "The Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Journal of Mathematics and Mechanics 17, 59–87（現 Indiana University Mathematics Journal）"
+  url: "https://doi.org/10.1512/iumj.1968.17.17004"
+  note: "3 次元の 117 本の方向を使って、非文脈的な値の割り当てが不可能であることを示した。量子ビット 1 個の隠れた変数の模型も含む。"
+- key: peres1991
+  label: "Peres 1991"
+  authors: "A. Peres"
+  year: 1991
+  title: "Two simple proofs of the Kochen-Specker theorem"
+  venue: "Journal of Physics A: Mathematical and General 24, L175–L178"
+  url: "https://doi.org/10.1088/0305-4470/24/4/003"
+  note: "3 次元で 33 本、4 次元で 24 本のベクトルによる簡単な証明。"
+- key: cabello1996
+  label: "Cabello, Estebaranz & García-Alcaine 1996"
+  authors: "A. Cabello, J. M. Estebaranz, G. García-Alcaine"
+  year: 1996
+  title: "Bell-Kochen-Specker theorem: A proof with 18 vectors"
+  venue: "Physics Letters A 212, 183–187"
+  url: "https://doi.org/10.1016/0375-9601(96)00134-X"
+  note: "4 次元の 18 本のベクトルと 9 つの基底による、偶奇の議論だけで済む証明。"
+- key: gleason1957
+  label: "Gleason 1957"
+  authors: "A. M. Gleason"
+  year: 1957
+  title: "Measures on the Closed Subspaces of a Hilbert Space"
+  venue: "Journal of Mathematics and Mechanics 6, 885–893"
+  url: "https://doi.org/10.1512/iumj.1957.6.56050"
+  note: "3 次元以上のヒルベルト空間で、文脈によらない確率の割り当てはボルンの規則（密度演算子の形）に限られることを示した定理。"
+- key: held2022
+  label: "Held 2022"
+  authors: "C. Held"
+  year: 2022
+  title: "The Kochen-Specker Theorem"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2000 年、2022 年改訂）"
+  url: "https://plato.stanford.edu/entries/kochen-specker/"
+  note: "コッヘン–シュペッカーの定理の背景（フォン・ノイマン、グリーソン、ベル）、証明、有限精度の論争、解釈を整理した事典項目。"
+- key: brassard2005
+  label: "Brassard, Broadbent & Tapp 2005"
+  authors: "G. Brassard, A. Broadbent, A. Tapp"
+  year: 2005
+  title: "Quantum Pseudo-Telepathy"
+  venue: "Foundations of Physics 35, 1877–1907"
+  url: "https://doi.org/10.1007/s10701-005-7353-4"
+  note: "魔方陣のゲームなど、エンタングルメントを使えば確率 1 で勝てるが古典的には勝てない協力ゲームを論じた。"
+- key: ghz1989
+  label: "Greenberger, Horne & Zeilinger 1989"
+  authors: "D. M. Greenberger, M. A. Horne, A. Zeilinger"
+  year: 1989
+  title: "Going Beyond Bell's Theorem"
+  venue: "M. Kafatos (ed.), Bell's Theorem, Quantum Theory, and Conceptions of the Universe, Kluwer, Dordrecht, 69–72（arXiv:0712.0921 に再録）"
+  url: "https://arxiv.org/abs/0712.0921"
+  note: "GHZ 状態とその不等式を使わない議論の原典。"
+- key: ghsz1990
+  label: "Greenberger et al. 1990"
+  authors: "D. M. Greenberger, M. A. Horne, A. Shimony, A. Zeilinger"
+  year: 1990
+  title: "Bell's theorem without inequalities"
+  venue: "American Journal of Physics 58, 1131–1143"
+  url: "https://doi.org/10.1119/1.16243"
+  note: "GHZ の議論を詳しく解説した論文。"
+- key: pan2000
+  label: "Pan et al. 2000"
+  authors: "J.-W. Pan, D. Bouwmeester, M. Daniell, H. Weinfurter, A. Zeilinger"
+  year: 2000
+  title: "Experimental test of quantum nonlocality in three-photon Greenberger–Horne–Zeilinger entanglement"
+  venue: "Nature 403, 515–519"
+  url: "https://doi.org/10.1038/35000514"
+  note: "3 光子の GHZ 状態を使った最初の検証実験。"
+- key: cabello2008
+  label: "Cabello 2008"
+  authors: "A. Cabello"
+  year: 2008
+  title: "Experimentally Testable State-Independent Quantum Contextuality"
+  venue: "Physical Review Letters 101, 210401"
+  url: "https://doi.org/10.1103/PhysRevLett.101.210401"
+  note: "魔方陣などから、状態によらない非文脈性の不等式を導き、実験での検証を提案した。"
+- key: kirchmair2009
+  label: "Kirchmair et al. 2009"
+  authors: "G. Kirchmair et al."
+  year: 2009
+  title: "State-independent experimental test of quantum contextuality"
+  venue: "Nature 460, 494–497"
+  url: "https://doi.org/10.1038/nature08172"
+  note: "捕捉イオンで状態によらない文脈依存性を検証した。非文脈的な上限 4 に対し、一重項状態で 5.46(4)。"
+- key: bartosik2009
+  label: "Bartosik et al. 2009"
+  authors: "H. Bartosik et al."
+  year: 2009
+  title: "Experimental Test of Quantum Contextuality in Neutron Interferometry"
+  venue: "Physical Review Letters 103, 040403"
+  url: "https://doi.org/10.1103/PhysRevLett.103.040403"
+  note: "中性子の干渉計による文脈依存性の検証。"
+- key: amselem2009
+  label: "Amselem et al. 2009"
+  authors: "E. Amselem, M. Rådmark, M. Bourennane, A. Cabello"
+  year: 2009
+  title: "State-Independent Quantum Contextuality with Single Photons"
+  venue: "Physical Review Letters 103, 160405"
+  url: "https://doi.org/10.1103/PhysRevLett.103.160405"
+  note: "単一光子による状態によらない文脈依存性の検証。"
+- key: klyachko2008
+  label: "Klyachko et al. 2008"
+  authors: "A. A. Klyachko, M. A. Can, S. Binicioğlu, A. S. Shumovsky"
+  year: 2008
+  title: "Simple Test for Hidden Variables in Spin-1 Systems"
+  venue: "Physical Review Letters 101, 020403"
+  url: "https://doi.org/10.1103/PhysRevLett.101.020403"
+  note: "3 次元の系で 5 つの測定を使う非文脈性の不等式（KCBS 不等式）。"
+- key: lapkiewicz2011
+  label: "Lapkiewicz et al. 2011"
+  authors: "R. Lapkiewicz et al."
+  year: 2011
+  title: "Experimental non-classicality of an indivisible quantum system"
+  venue: "Nature 474, 490–493"
+  url: "https://doi.org/10.1038/nature10119"
+  note: "単一光子の 3 準位系で KCBS 不等式の破れを観測した。"
+- key: wang2022
+  label: "Wang et al. 2022"
+  authors: "P. Wang et al."
+  year: 2022
+  title: "Significant loophole-free test of Kochen-Specker contextuality using two species of atomic ions"
+  venue: "Science Advances 8, eabk1660"
+  url: "https://doi.org/10.1126/sciadv.abk1660"
+  note: "2 種類の原子のイオンを使い、測定に関わる抜け穴を同時に閉じた文脈依存性の検証。"
+- key: budroni2022
+  label: "Budroni et al. 2022"
+  authors: "C. Budroni, A. Cabello, O. Gühne, M. Kleinmann, J.-Å. Larsson"
+  year: 2022
+  title: "Kochen-Specker contextuality"
+  venue: "Reviews of Modern Physics 94, 045007"
+  url: "https://doi.org/10.1103/RevModPhys.94.045007"
+  note: "コッヘン–シュペッカー型の文脈依存性の標準的な総説。"
+- key: meyer1999
+  label: "Meyer 1999"
+  authors: "D. A. Meyer"
+  year: 1999
+  title: "Finite Precision Measurement Nullifies the Kochen-Specker Theorem"
+  venue: "Physical Review Letters 83, 3751–3754"
+  url: "https://doi.org/10.1103/PhysRevLett.83.3751"
+  note: "有理数成分の方向に限れば非文脈的な塗り分けが可能であることを示した。"
+- key: kent1999
+  label: "Kent 1999"
+  authors: "A. Kent"
+  year: 1999
+  title: "Noncontextual Hidden Variables and Physical Measurements"
+  venue: "Physical Review Letters 83, 3755–3757"
+  url: "https://doi.org/10.1103/PhysRevLett.83.3755"
+  note: "マイヤーの結果を一般の次元に拡張した。"
+- key: clifton2000
+  label: "Clifton & Kent 2000"
+  authors: "R. Clifton, A. Kent"
+  year: 2000
+  title: "Simulating quantum mechanics by non-contextual hidden variables"
+  venue: "Proceedings of the Royal Society of London A 456, 2101–2114"
+  url: "https://doi.org/10.1098/rspa.2000.0604"
+  note: "有限精度の測定を非文脈的な隠れた変数で模倣できると論じた。"
+- key: barrett2004
+  label: "Barrett & Kent 2004"
+  authors: "J. Barrett, A. Kent"
+  year: 2004
+  title: "Non-contextuality, finite precision measurement and the Kochen–Specker theorem"
+  venue: "Studies in History and Philosophy of Modern Physics 35, 151–176"
+  url: "https://doi.org/10.1016/j.shpsb.2003.10.003"
+  note: "有限精度の測定とコッヘン–シュペッカーの定理の関係をめぐる論争を整理し、論じた。"
+- key: spekkens2005
+  label: "Spekkens 2005"
+  authors: "R. W. Spekkens"
+  year: 2005
+  title: "Contextuality for preparations, transformations, and unsharp measurements"
+  venue: "Physical Review A 71, 052108"
+  url: "https://doi.org/10.1103/PhysRevA.71.052108"
+  note: "非文脈性を操作的に定義し直し、準備・変換・鋭くない測定にも適用できるようにした（一般化された文脈依存性）。"
+- key: howard2014
+  label: "Howard et al. 2014"
+  authors: "M. Howard, J. Wallman, V. Veitch, J. Emerson"
+  year: 2014
+  title: "Contextuality supplies the 'magic' for quantum computation"
+  venue: "Nature 510, 351–355"
+  url: "https://doi.org/10.1038/nature13460"
+  note: "奇素数次元の系での魔法状態による量子計算で、文脈依存性が必要な資源であることを示した。"
+- key: shirai2012
+  label: "白井ほか 2012"
+  authors: "白井仁人・東克明・森田邦久・渡部鉄兵"
+  year: 2012
+  title: "量子という謎 — 量子力学の哲学入門"
+  venue: "勁草書房, ISBN 978-4-326-70075-2"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784326700752"
+  note: "観測問題、EPR とベルの不等式、コッヘン–シュペッカーの定理、主要な解釈を扱う日本語の入門書。"

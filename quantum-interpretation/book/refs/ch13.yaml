@@ -1,0 +1,376 @@
+- key: zeh1970
+  label: "Zeh 1970"
+  authors: "H. D. Zeh"
+  year: 1970
+  title: "On the interpretation of measurement in quantum theory"
+  venue: "Foundations of Physics 1, 69–76"
+  url: "https://doi.org/10.1007/BF00708656"
+  note: "巨視的な系は環境から孤立させられず、必ず環境とエンタングルすることを指摘した。デコヒーレンスの考えの出発点とされる論文。"
+- key: zurek1981
+  label: "Zurek 1981"
+  authors: "W. H. Zurek"
+  year: 1981
+  title: "Pointer basis of quantum apparatus: Into what mixture does the wave packet collapse?"
+  venue: "Physical Review D 24, 1516–1525"
+  url: "https://doi.org/10.1103/PhysRevD.24.1516"
+  note: "装置と環境の相互作用が、装置の指針基底を選び出すことを論じた。"
+- key: zurek1982
+  label: "Zurek 1982"
+  authors: "W. H. Zurek"
+  year: 1982
+  title: "Environment-induced superselection rules"
+  venue: "Physical Review D 26, 1862–1880"
+  url: "https://doi.org/10.1103/PhysRevD.26.1862"
+  note: "量子ビットの環境と σz⊗σz 型の相互作用の模型を含む。環境誘起超選択の考えの原典。"
+- key: joos1985
+  label: "Joos & Zeh 1985"
+  authors: "E. Joos, H. D. Zeh"
+  year: 1985
+  title: "The emergence of classical properties through interaction with the environment"
+  venue: "Zeitschrift für Physik B 59, 223–243"
+  url: "https://doi.org/10.1007/BF01725541"
+  note: "光子や空気分子の散乱による位置の重ね合わせのデコヒーレンスを初めて定量的に見積もった。率の係数は後に Hornberger & Sipe 2003 が訂正した。"
+- key: joos2000
+  label: "Joos 2000"
+  authors: "E. Joos"
+  year: 2000
+  title: "Elements of environmental decoherence"
+  venue: "P. Blanchard et al. (eds.), Decoherence: Theoretical, Experimental, and Conceptual Problems, Lecture Notes in Physics 538, Springer, 1–17"
+  url: "https://doi.org/10.1007/3-540-46657-6_1"
+  note: "デコヒーレンスの入門的な解説。Joos & Zeh 1985 の散乱定数 Λ の表（cm⁻² s⁻¹）を再掲している。arXiv:quant-ph/9908008。"
+- key: hornberger2003b
+  label: "Hornberger & Sipe 2003"
+  authors: "K. Hornberger, J. E. Sipe"
+  year: 2003
+  title: "Collisional decoherence reexamined"
+  venue: "Physical Review A 68, 012105"
+  url: "https://doi.org/10.1103/PhysRevA.68.012105"
+  note: "散乱によるデコヒーレンスのマスター方程式を導き直し、Joos–Zeh の率が 2π 倍大きすぎたことを示した。arXiv:quant-ph/0303094。"
+- key: zurek1991
+  label: "Zurek 1991"
+  authors: "W. H. Zurek"
+  year: 1991
+  title: "Decoherence and the transition from quantum to classical"
+  venue: "Physics Today 44(10), 36–44（改訂版 arXiv:quant-ph/0306072）"
+  url: "https://doi.org/10.1063/1.881293"
+  note: "デコヒーレンスを物理学者一般に紹介した解説。デコヒーレンスと緩和の時間の比の見積もりを含む。"
+- key: zurek2003
+  label: "Zurek 2003"
+  authors: "W. H. Zurek"
+  year: 2003
+  title: "Decoherence, einselection, and the quantum origins of the classical"
+  venue: "Reviews of Modern Physics 75(3), 715–775"
+  url: "https://doi.org/10.1103/RevModPhys.75.715"
+  note: "環境誘起超選択、予測可能性のふるい、量子ダーウィニズムの萌芽までを含む総説。1 g・1 cm・室温でデコヒーレンスが緩和の約 10^40 倍速いという見積もり（式 5.38 の周辺）。arXiv:quant-ph/0105127。"
+- key: schlosshauer2004
+  label: "Schlosshauer 2004"
+  authors: "M. Schlosshauer"
+  year: 2004
+  title: "Decoherence, the measurement problem, and interpretations of quantum mechanics"
+  venue: "Reviews of Modern Physics 76(4), 1267–1305"
+  url: "https://doi.org/10.1103/RevModPhys.76.1267"
+  note: "デコヒーレンスと観測問題の関係を整理した総説。ヨースやツェーの「デコヒーレンスだけでは観測問題は解決しない」という言明を引用している。arXiv:quant-ph/0312059。"
+- key: schlosshauer2019
+  label: "Schlosshauer 2019"
+  authors: "M. Schlosshauer"
+  year: 2019
+  title: "Quantum decoherence"
+  venue: "Physics Reports 831, 1–57"
+  url: "https://doi.org/10.1016/j.physrep.2019.10.001"
+  note: "デコヒーレンスの理論・実験・基礎論への含意を網羅した総説。表 1 に散乱によるデコヒーレンスの時間の桁の見積もりがある。7.1 節で、観測問題はデコヒーレンスでは解決できないと述べる。arXiv:1911.06282。"
+- key: schlosshauer2007
+  label: "Schlosshauer 2007"
+  authors: "M. Schlosshauer"
+  year: 2007
+  title: "Decoherence and the Quantum-to-Classical Transition"
+  venue: "Springer（The Frontiers Collection）"
+  url: "https://doi.org/10.1007/978-3-540-35775-9"
+  note: "デコヒーレンスの標準的な教科書。散乱による時間の見積もりの詳細がある。"
+- key: joos2003
+  label: "Joos et al. 2003"
+  authors: "E. Joos, H. D. Zeh, C. Kiefer, D. Giulini, J. Kupsch, I.-O. Stamatescu"
+  year: 2003
+  title: "Decoherence and the Appearance of a Classical World in Quantum Theory (2nd ed.)"
+  venue: "Springer"
+  url: "https://doi.org/10.1007/978-3-662-05328-7"
+  note: "デコヒーレンス研究の創始者たちによる論文集形式の教科書。"
+- key: adler2003
+  label: "Adler 2003"
+  authors: "S. L. Adler"
+  year: 2003
+  title: "Why decoherence has not solved the measurement problem: a response to P.W. Anderson"
+  venue: "Studies in History and Philosophy of Modern Physics 34, 135–142"
+  url: "https://doi.org/10.1016/S1355-2198(02)00086-2"
+  note: "アンダーソンの書評に応えて、観察される互いに直交する結果の状態は、同じ初期状態から決定論的なユニタリ発展では生じえず、この点はデコヒーレンスによって緩和されないと論じた。arXiv:quant-ph/0112095。"
+- key: bassi2003
+  label: "Bassi & Ghirardi 2003"
+  authors: "A. Bassi, G. C. Ghirardi"
+  year: 2003
+  title: "Dynamical reduction models"
+  venue: "Physics Reports 379(5–6), 257–426"
+  url: "https://doi.org/10.1016/S0370-1573(03)00103-0"
+  note: "客観的収縮理論の総説。デコヒーレンスは重ね合わせを消すのではなく環境へ広げるだけだ、という立場からの評価を含む。arXiv:quant-ph/0302164。"
+- key: shimizu2002
+  label: "清水 2002"
+  authors: "清水明"
+  year: 2002
+  title: "量子測定の原理とその問題点"
+  venue: "数理科学 No. 469（2002 年 7 月号）、サイエンス社"
+  url: "https://web.archive.org/web/20220814190321/https://as2.c.u-tokyo.ac.jp/archive/MathSci469(2002).pdf"
+  note: "射影仮説の役割を (A) 干渉をなくすこと、(B) 一つを抜き出すことに分け、デコヒーレンスは (A) に関わるが (B) を与えないと論じた。"
+- key: despagnat1976
+  label: "d'Espagnat 1976"
+  authors: "B. d'Espagnat"
+  year: 1976
+  title: "Conceptual Foundations of Quantum Mechanics, 2nd ed."
+  venue: "W. A. Benjamin, Advanced Book Program, Reading, Mass.（ISBN 0-8053-2383-X。初版 1971。1999 年に Advanced Book Classics の一冊として再刊）"
+  url: ""
+  note: "真の混合（proper mixture）と見かけの混合（improper mixture）の区別を論じた。"
+- key: elby1994
+  label: "Elby & Bub 1994"
+  authors: "A. Elby, J. Bub"
+  year: 1994
+  title: "Triorthogonal uniqueness theorem and its relevance to the interpretation of quantum mechanics"
+  venue: "Physical Review A 49, 4213–4216"
+  url: "https://doi.org/10.1103/PhysRevA.49.4213"
+  note: "三つの系にわたる状態を、三つの系それぞれの直交する状態の積の和として書く分解は、存在すれば一意であることを示した。"
+- key: paz1999
+  label: "Paz & Zurek 1999"
+  authors: "J. P. Paz, W. H. Zurek"
+  year: 1999
+  title: "Quantum limit of decoherence: Environment induced superselection of energy eigenstates"
+  venue: "Physical Review Letters 82, 5181–5185"
+  url: "https://doi.org/10.1103/PhysRevLett.82.5181"
+  note: "系自身のハミルトニアンが相互作用より強い場合には、エネルギー固有状態が指針状態として選ばれることを示した。"
+- key: brune1996
+  label: "Brune et al. 1996"
+  authors: "M. Brune, E. Hagley, J. Dreyer, X. Maître, A. Maali, C. Wunderlich, J. M. Raimond, S. Haroche"
+  year: 1996
+  title: "Observing the progressive decoherence of the \"meter\" in a quantum measurement"
+  venue: "Physical Review Letters 77, 4887–4890"
+  url: "https://doi.org/10.1103/PhysRevLett.77.4887"
+  note: "空洞の中の数個の光子からなる場の重ね合わせ（指針の重ね合わせ）を作り、デコヒーレンスが進む様子を観測した。"
+- key: deleglise2008
+  label: "Deléglise et al. 2008"
+  authors: "S. Deléglise, I. Dotsenko, C. Sayrin, J. Bernu, M. Brune, J.-M. Raimond, S. Haroche"
+  year: 2008
+  title: "Reconstruction of non-classical cavity field states with snapshots of their decoherence"
+  venue: "Nature 455, 510–514"
+  url: "https://doi.org/10.1038/nature07288"
+  note: "空洞の中の光の「猫状態」を再構成し、デコヒーレンスで干渉の構造が消えていく様子を連続した画像として示した。"
+- key: hornberger2003
+  label: "Hornberger et al. 2003"
+  authors: "K. Hornberger, S. Uttenthaler, B. Brezger, L. Hackermüller, M. Arndt, A. Zeilinger"
+  year: 2003
+  title: "Collisional decoherence observed in matter wave interferometry"
+  venue: "Physical Review Letters 90, 160401"
+  url: "https://doi.org/10.1103/PhysRevLett.90.160401"
+  note: "C70 分子の干渉計に気体を入れ、圧力とともに干渉縞の明瞭度が指数関数的に減ることを、散乱の理論と定量的に比較した。arXiv:quant-ph/0303093。"
+- key: hackermuller2004
+  label: "Hackermüller et al. 2004"
+  authors: "L. Hackermüller, K. Hornberger, B. Brezger, A. Zeilinger, M. Arndt"
+  year: 2004
+  title: "Decoherence of matter waves by thermal emission of radiation"
+  venue: "Nature 427, 711–714"
+  url: "https://doi.org/10.1038/nature02276"
+  note: "加熱した C70 分子が放出する熱放射によって干渉縞の明瞭さが失われることを示した実験。arXiv:quant-ph/0402146。"
+- key: arndt1999
+  label: "Arndt et al. 1999"
+  authors: "M. Arndt, O. Nairz, J. Vos-Andreae, C. Keller, G. van der Zouw, A. Zeilinger"
+  year: 1999
+  title: "Wave–particle duality of C60 molecules"
+  venue: "Nature 401, 680–682"
+  url: "https://doi.org/10.1038/44348"
+  note: "フラーレン C60（720 Da）の回折格子による干渉を観測した実験。"
+- key: fein2019
+  label: "Fein et al. 2019"
+  authors: "Y. Y. Fein, P. Geyer, P. Zwick, F. Kiałka, S. Pedalino, M. Mayor, S. Gerlich, M. Arndt"
+  year: 2019
+  title: "Quantum superposition of molecules beyond 25 kDa"
+  venue: "Nature Physics 15(12), 1242–1245"
+  url: "https://doi.org/10.1038/s41567-019-0663-9"
+  note: "質量 25,000 Da を超える分子で物質波の干渉を観測した実験。"
+- key: pedalino2026
+  label: "Pedalino et al. 2026"
+  authors: "S. Pedalino, B. E. Ramírez-Galindo, R. Ferstl, K. Hornberger, M. Arndt, S. Gerlich"
+  year: 2026
+  title: "Probing quantum mechanics with nanoparticle matter-wave interferometry"
+  venue: "Nature 649, 866–870"
+  url: "https://doi.org/10.1038/s41586-025-09917-9"
+  note: "7,000 個以上のナトリウム原子からなる 170,000 Da 超の微粒子（直径約 8 nm）で干渉を観測した実験。arXiv:2507.21211（題名は異なる）。"
+- key: bild2023
+  label: "Bild et al. 2023"
+  authors: "M. Bild, M. Fadel, Y. Yang, U. von Lüpke, P. Martin, A. Bruno, Y. Chu"
+  year: 2023
+  title: "Schrödinger cat states of a 16-microgram mechanical oscillator"
+  venue: "Science 380(6642), 274–278"
+  url: "https://doi.org/10.1126/science.adf7553"
+  note: "有効質量 16.2 μg の力学的振動子を、逆の位相で振動する二つの状態の重ね合わせ（猫状態）に置き、そのデコヒーレンスを調べた。arXiv:2211.00449。"
+- key: kovachy2015
+  label: "Kovachy et al. 2015"
+  authors: "T. Kovachy, P. Asenbaum, C. Overstreet, C. A. Donnelly, S. M. Dickerson, A. Sugarbaker, J. M. Hogan, M. A. Kasevich"
+  year: 2015
+  title: "Quantum superposition at the half-metre scale"
+  venue: "Nature 528, 530–533"
+  url: "https://doi.org/10.1038/nature16155"
+  note: "原子の波束を半メートル規模の距離だけ離した重ね合わせを作った原子干渉計の実験。"
+- key: langer2005
+  label: "Langer et al. 2005"
+  authors: "C. Langer, R. Ozeri, J. D. Jost, J. Chiaverini, B. DeMarco, A. Ben-Kish, et al."
+  year: 2005
+  title: "Long-lived qubit memory using atomic ions"
+  venue: "Physical Review Letters 95, 060502"
+  url: "https://doi.org/10.1103/PhysRevLett.95.060502"
+  note: "Be+ イオンの超微細準位を量子ビットとし、(14.7 ± 1.6) 秒のコヒーレンス時間を得た（Schlosshauer 2019 の図による）。"
+- key: rigetti2012
+  label: "Rigetti et al. 2012"
+  authors: "C. Rigetti, J. M. Gambetta, S. Poletto, B. L. T. Plourde, J. M. Chow, A. D. Córcoles, et al."
+  year: 2012
+  title: "Superconducting qubit in a waveguide cavity with a coherence time approaching 0.1 ms"
+  venue: "Physical Review B 86, 100506(R)"
+  url: "https://doi.org/10.1103/PhysRevB.86.100506"
+  note: "3 次元の空洞に入れた超伝導量子ビット（トランズモン）で、0.1 ms に近いコヒーレンス時間を得た。"
+- key: martinis1985
+  label: "Martinis, Devoret & Clarke 1985"
+  authors: "J. M. Martinis, M. H. Devoret, J. Clarke"
+  year: 1985
+  title: "Energy-level quantization in the zero-voltage state of a current-biased Josephson junction"
+  venue: "Physical Review Letters 55, 1543–1546"
+  url: "https://doi.org/10.1103/PhysRevLett.55.1543"
+  note: "電気回路の巨視的な自由度（接合の位相差）のエネルギー準位が離散的であることを示した。2025 年ノーベル物理学賞の対象となった研究の一つ。"
+- key: devoret1985
+  label: "Devoret, Martinis & Clarke 1985"
+  authors: "M. H. Devoret, J. M. Martinis, J. Clarke"
+  year: 1985
+  title: "Measurements of macroscopic quantum tunneling out of the zero-voltage state of a current-biased Josephson junction"
+  venue: "Physical Review Letters 55, 1908–1911"
+  url: "https://doi.org/10.1103/PhysRevLett.55.1908"
+  note: "電気回路の巨視的な自由度のトンネル効果を測定した。2025 年ノーベル物理学賞の対象となった研究の一つ。"
+- key: nobel2025
+  label: "Nobel Prize 2025"
+  authors: "The Nobel Foundation"
+  year: 2025
+  title: "The Nobel Prize in Physics 2025"
+  venue: "NobelPrize.org"
+  url: "https://www.nobelprize.org/prizes/physics/2025/summary/"
+  note: "J. Clarke、M. H. Devoret、J. M. Martinis に、電気回路における巨視的な量子トンネル効果とエネルギーの量子化の発見に対して授与された。"
+- key: zurek2009
+  label: "Zurek 2009"
+  authors: "W. H. Zurek"
+  year: 2009
+  title: "Quantum Darwinism"
+  venue: "Nature Physics 5, 181–188"
+  url: "https://doi.org/10.1038/nphys1202"
+  note: "環境が系の指針状態の情報を多数の断片に重複して記録することで、古典的な客観性が生じるとする考えを述べた。arXiv:0903.5082。"
+- key: riedel2010
+  label: "Riedel & Zurek 2010"
+  authors: "C. J. Riedel, W. H. Zurek"
+  year: 2010
+  title: "Quantum Darwinism in an everyday environment: Huge redundancy in scattered photons"
+  venue: "Physical Review Letters 105, 020404"
+  url: "https://doi.org/10.1103/PhysRevLett.105.020404"
+  note: "光に照らされた物体の位置の情報が、散乱光子の中に膨大な重複度で記録されることを計算した。arXiv:1001.3419。"
+- key: unden2019
+  label: "Unden et al. 2019"
+  authors: "T. K. Unden, D. Louzon, M. Zwolak, W. H. Zurek, F. Jelezko"
+  year: 2019
+  title: "Revealing the emergence of classicality using nitrogen-vacancy centers"
+  venue: "Physical Review Letters 123, 140402"
+  url: "https://doi.org/10.1103/PhysRevLett.123.140402"
+  note: "ダイヤモンド中の窒素–空孔中心と周囲の核スピンで、量子ダーウィニズムの情報の重複を調べた実験。"
+- key: zhu2025
+  label: "Zhu et al. 2025"
+  authors: "Z. Zhu, K. Salice, A. Touil, Z. Bao, Z. Song, P. Zhang, et al."
+  year: 2025
+  title: "Observation of quantum Darwinism and the origin of classicality with superconducting circuits"
+  venue: "Science Advances 11(31), eadx6857"
+  url: "https://doi.org/10.1126/sciadv.adx6857"
+  note: "超伝導回路の量子ビットを系と環境として、情報の重複を観測した実験。arXiv:2504.00781。"
+- key: leggett1985
+  label: "Leggett & Garg 1985"
+  authors: "A. J. Leggett, A. Garg"
+  year: 1985
+  title: "Quantum mechanics versus macroscopic realism: Is the flux there when nobody looks?"
+  venue: "Physical Review Letters 54, 857–860"
+  url: "https://doi.org/10.1103/PhysRevLett.54.857"
+  note: "巨視的実在論と非侵襲的な測定可能性から、異なる時刻の相関についての不等式を導いた。"
+- key: emary2014
+  label: "Emary, Lambert & Nori 2014"
+  authors: "C. Emary, N. Lambert, F. Nori"
+  year: 2014
+  title: "Leggett–Garg inequalities"
+  venue: "Reports on Progress in Physics 77, 016001"
+  url: "https://doi.org/10.1088/0034-4885/77/1/016001"
+  note: "レゲット–ガーグ不等式の理論と実験の総説。arXiv:1304.5133。"
+- key: palacioslaloy2010
+  label: "Palacios-Laloy et al. 2010"
+  authors: "A. Palacios-Laloy, F. Mallet, F. Nguyen, P. Bertet, D. Vion, D. Esteve, A. N. Korotkov"
+  year: 2010
+  title: "Experimental violation of a Bell's inequality in time with weak measurement"
+  venue: "Nature Physics 6, 442–447"
+  url: "https://doi.org/10.1038/nphys1641"
+  note: "超伝導量子ビットで、レゲット–ガーグ型の不等式の破れを初めて観測した。"
+- key: knee2016
+  label: "Knee et al. 2016"
+  authors: "G. C. Knee, K. Kakuyanagi, M.-C. Yeh, Y. Matsuzaki, H. Toida, H. Yamaguchi, et al."
+  year: 2016
+  title: "A strict experimental test of macroscopic realism in a superconducting flux qubit"
+  venue: "Nature Communications 7, 13253"
+  url: "https://doi.org/10.1038/ncomms13253"
+  note: "超伝導磁束量子ビットで、測定の侵襲性を制御した条件のもとでレゲット–ガーグ不等式の破れを観測した。"
+- key: formaggio2016
+  label: "Formaggio et al. 2016"
+  authors: "J. A. Formaggio, D. I. Kaiser, M. M. Murskyj, T. E. Weiss"
+  year: 2016
+  title: "Violation of the Leggett-Garg inequality in neutrino oscillations"
+  venue: "Physical Review Letters 117, 050402"
+  url: "https://doi.org/10.1103/PhysRevLett.117.050402"
+  note: "ニュートリノ振動のデータからレゲット–ガーグ不等式の破れを示した。"
+- key: maroney2014
+  label: "Maroney & Timpson 2014"
+  authors: "O. J. E. Maroney, C. G. Timpson"
+  year: 2014
+  title: "Quantum- vs. macro- realism: What does the Leggett-Garg inequality actually test?"
+  venue: "arXiv:1412.6139"
+  url: "https://arxiv.org/abs/1412.6139"
+  note: "レゲット–ガーグ不等式の破れが排除するのは巨視的実在論の一部の型だけであることを論じた。"
+- key: camilleri2015
+  label: "Camilleri & Schlosshauer 2015"
+  authors: "K. Camilleri, M. Schlosshauer"
+  year: 2015
+  title: "Niels Bohr as philosopher of experiment: Does decoherence theory challenge Bohr's doctrine of classical concepts?"
+  venue: "Studies in History and Philosophy of Modern Physics 49, 73–83"
+  url: "https://doi.org/10.1016/j.shpsb.2015.01.005"
+  note: "ボーアの古典的概念の教義は実験の営みについての認識論的な主張であり、デコヒーレンスはそれを反駁も正当化もしないと論じた。arXiv:1502.06547。"
+- key: preskill2015
+  label: "Preskill 2015"
+  authors: "J. Preskill"
+  year: 2015
+  title: "Lecture Notes for Ph219/CS219: Quantum Information"
+  venue: "California Institute of Technology"
+  url: "https://www.preskill.caltech.edu/ph219/"
+  note: "第 3 章で、POVM、間接測定、デコヒーレンスを一続きに論じている。"
+- key: wick1952
+  label: "Wick, Wightman & Wigner 1952"
+  authors: "G. C. Wick, A. S. Wightman, E. P. Wigner"
+  year: 1952
+  title: "The intrinsic parity of elementary particles"
+  venue: "Physical Review 88, 101–105"
+  url: "https://doi.org/10.1103/PhysRev.88.101"
+  note: "ある種類の状態の重ね合わせが観測されないとする超選択則の考えを導入した論文。"
+- key: fuchs2012
+  label: "Fuchs & Schack 2012"
+  authors: "C. A. Fuchs, R. Schack"
+  year: 2012
+  title: "Bayesian Conditioning, the Reflection Principle, and Quantum Decoherence"
+  venue: "Y. Ben-Menahem, M. Hemmo (eds.), Probability in Physics, Springer, pp. 233–247. arXiv:1103.5950"
+  url: "https://doi.org/10.1007/978-3-642-21329-8_15"
+  note: "フォン・ノイマン連鎖で考えるデコヒーレンスを、物理過程ではなく、行為者の信念についての反省原理の適用として読み直す。"
+- key: dibiagio2021
+  label: "Di Biagio & Rovelli 2021"
+  authors: "A. Di Biagio, C. Rovelli"
+  year: 2021
+  title: "Stable Facts, Relative Facts"
+  venue: "Foundations of Physics 51, 30"
+  url: "https://doi.org/10.1007/s10701-021-00429-w"
+  note: "相対的な事実と、デコヒーレンスによって安定になる事実を区別する。"

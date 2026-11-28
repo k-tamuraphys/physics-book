@@ -1,0 +1,14 @@
+# bell1964 は ch01.yaml と重複している（内容は同じ。ビルド時に統合される）
+- key: bell1964
+  label: "Bell 1964"
+  authors: "J. S. Bell"
+  year: 1964
+  title: "On the Einstein Podolsky Rosen paradox"
+  venue: "Physics Physique Fizika 1, 195–200"
+  url: "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"

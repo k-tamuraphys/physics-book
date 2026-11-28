@@ -1,0 +1,40 @@
+- key: goldstein2002
+  label: "Goldstein, Poole & Safko 2002"
+  authors: "H. Goldstein, C. P. Poole, J. L. Safko"
+  year: 2002
+  title: "Classical Mechanics (3rd edition)"
+  venue: "Addison-Wesley, ISBN 0-201-65702-3"
+  url: ""
+  note: "解析力学の標準的な教科書。正準方程式、ポアソン括弧、リウヴィルの定理を扱う。"
+- key: peres1993
+  label: "Peres 1993"
+  authors: "A. Peres"
+  year: 1993
+  title: "Quantum Theory: Concepts and Methods"
+  venue: "Kluwer Academic Publishers"
+  url: "https://doi.org/10.1007/0-306-47120-5"
+  note: "操作的な立場から書かれた教科書。状態を準備手続きの同値類として扱う。"
+- key: hardy2001
+  label: "Hardy 2001"
+  authors: "L. Hardy"
+  year: 2001
+  title: "Quantum theory from five reasonable axioms"
+  venue: "arXiv:quant-ph/0101012"
+  url: "https://arxiv.org/abs/quant-ph/0101012"
+  note: "状態を測定結果の確率の一覧として操作的に定義し、古典確率論と量子論を同じ枠組みで比べたうえで、五つの公理から有限次元の量子論を導いた。"
+- key: howard1985
+  label: "Howard 1985"
+  authors: "D. Howard"
+  year: 1985
+  title: "Einstein on locality and separability"
+  venue: "Studies in History and Philosophy of Science 16, 171–201"
+  url: "https://doi.org/10.1016/0039-3681(85)90001-9"
+  note: "アインシュタインが分離可能性と局所性を区別して量子力学を批判していたことを示した歴史研究。"
+- key: barrett2007
+  label: "Barrett 2007"
+  authors: "J. Barrett"
+  year: 2007
+  title: "Information processing in generalized probabilistic theories"
+  venue: "Physical Review A 75, 032304"
+  url: "https://doi.org/10.1103/PhysRevA.75.032304"
+  note: "古典論・量子論を含む一般確率論の枠組み。混合状態の分解の非一意性や複製不可能性が、古典論以外の理論に共通の性質であることを示した。"

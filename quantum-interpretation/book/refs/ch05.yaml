@@ -1,0 +1,56 @@
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511976667"
+  note: "量子情報の標準的教科書。2.4 節で密度演算子とアンサンブルの非一意性を扱う。"
+- key: preskill2015
+  label: "Preskill 2015"
+  authors: "J. Preskill"
+  year: 2015
+  title: "Lecture Notes for Ph219/CS219: Quantum Information"
+  venue: "California Institute of Technology"
+  url: "https://www.preskill.caltech.edu/ph219/"
+  note: "密度演算子、ブロッホ球、アンサンブルの解釈を論じた講義ノート。"
+- key: fano1957
+  label: "Fano 1957"
+  authors: "U. Fano"
+  year: 1957
+  title: "Description of States in Quantum Mechanics by Density Matrix and Operator Techniques"
+  venue: "Reviews of Modern Physics 29, 74–93"
+  url: "https://doi.org/10.1103/RevModPhys.29.74"
+  note: "密度行列の方法の古典的な総説。"
+- key: peres1993
+  label: "Peres 1993"
+  authors: "A. Peres"
+  year: 1993
+  title: "Quantum Theory: Concepts and Methods"
+  venue: "Kluwer Academic Publishers"
+  url: "https://doi.org/10.1007/0-306-47120-5"
+  note: "操作的な立場から書かれた教科書。状態を準備手続きの同値類として扱う。"
+- key: james2001
+  label: "James et al. 2001"
+  authors: "D. F. V. James, P. G. Kwiat, W. J. Munro, A. G. White"
+  year: 2001
+  title: "Measurement of qubits"
+  venue: "Physical Review A 64, 052312"
+  url: "https://doi.org/10.1103/PhysRevA.64.052312"
+  note: "光子の偏光量子ビットの状態トモグラフィーの手続きと、統計的な推定の方法。"
+- key: hughston1993
+  label: "Hughston, Jozsa & Wootters 1993"
+  authors: "L. P. Hughston, R. Jozsa, W. K. Wootters"
+  year: 1993
+  title: "A complete classification of quantum ensembles having a given density matrix"
+  venue: "Physics Letters A 183, 14–18"
+  url: "https://doi.org/10.1016/0375-9601(93)90880-9"
+  note: "同じ密度行列を与えるアンサンブルの完全な分類。"
+- key: schrodinger1936
+  label: "Schrödinger 1936"
+  authors: "E. Schrödinger"
+  year: 1936
+  title: "Probability relations between separated systems"
+  venue: "Mathematical Proceedings of the Cambridge Philosophical Society 32, 446–452"
+  url: "https://doi.org/10.1017/S0305004100019137"
+  note: "一方の系の測定によって他方の系のアンサンブルを選べること（ステアリング）を論じた。"

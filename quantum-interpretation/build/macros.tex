@@ -1,0 +1,23 @@
+% ============================================================================
+% 本書の数式マクロ（meta/FORMAT.md §3）
+%
+% このファイルは HTML 版（KaTeX）と PDF 版（LuaLaTeX）の両方が読み込む唯一の
+% マクロ定義である。HTML 側は build/qibook/core.py の load_macros() がこの
+% ファイルを機械的に読むので、書式は次の 2 種類に限ること（1 行 1 定義）。
+%
+%   \newcommand{\名前}[引数の数]{本体}      （[引数の数] は省略可）
+%   \DeclareMathOperator{\名前}{立体で組む文字列}
+%
+% 本体には KaTeX と LaTeX(amsmath, amssymb) の両方で使える命令だけを書く。
+% \Pr は LaTeX / KaTeX の標準命令なので定義しない。
+% ============================================================================
+\newcommand{\ket}[1]{\lvert #1 \rangle}
+\newcommand{\bra}[1]{\langle #1 \rvert}
+\newcommand{\braket}[2]{\langle #1 \vert #2 \rangle}
+\newcommand{\ketbra}[2]{\lvert #1 \rangle\langle #2 \rvert}
+\newcommand{\expval}[1]{\langle #1 \rangle}
+\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\abs}[1]{\lvert #1 \rvert}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\vb}[1]{\boldsymbol{#1}}
+\newcommand{\dd}{\mathrm{d}}

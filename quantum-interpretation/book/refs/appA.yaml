@@ -1,0 +1,32 @@
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511976667"
+  note: "量子情報の標準的教科書。第 2 章に、量子力学に必要な線形代数のまとめがある。"
+- key: fine1982
+  label: "Fine 1982"
+  authors: "A. Fine"
+  year: 1982
+  title: "Hidden Variables, Joint Probability, and the Bell Inequalities"
+  venue: "Physical Review Letters 48, 291–295"
+  url: "https://doi.org/10.1103/PhysRevLett.48.291"
+  note: "2 者・2 設定・2 結果の場合に、決定論的な局所模型、確率的な局所模型、同時確率分布の存在、CHSH 型不等式の成立が同値であることを示した。"
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+  note: "量子力学の数学的定式化の古典。無限次元のヒルベルト空間と、その上の演算子のスペクトル分解を厳密に扱う。"
+- key: hall2013
+  label: "Hall 2013"
+  authors: "B. C. Hall"
+  year: 2013
+  title: "Quantum Theory for Mathematicians"
+  venue: "Graduate Texts in Mathematics 267, Springer, New York"
+  url: "https://doi.org/10.1007/978-1-4614-7116-5"
+  note: "無限次元のヒルベルト空間での量子力学を、演算子の定義域、自己共役性、スペクトル定理を含めて数学的に厳密に述べた教科書。"

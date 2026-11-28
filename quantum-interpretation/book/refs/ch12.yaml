@@ -1,0 +1,128 @@
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+  note: "量子力学の数学的定式化の古典。測定による状態変化（過程 1）とシュレーディンガー方程式による変化（過程 2）を区別した。"
+- key: myrvold2022
+  label: "Myrvold 2022"
+  authors: "W. Myrvold"
+  year: 2022
+  title: "Philosophical Issues in Quantum Theory"
+  venue: "The Stanford Encyclopedia of Philosophy（初版 2016 年、2022 年 3 月 23 日改訂）"
+  url: "https://plato.stanford.edu/entries/qt-issues/"
+  note: "観測問題の定式化の中で、固有値・固有状態リンクを適用すると測定装置の指針が確定した値を持たないことを論じている。"
+- key: schrodinger1935b
+  label: "Schrödinger 1935b"
+  authors: "E. Schrödinger"
+  year: 1935
+  title: "Die gegenwärtige Situation in der Quantenmechanik"
+  venue: "Die Naturwissenschaften 23, 807–812, 823–828, 844–849（3 回分載）"
+  url: "https://doi.org/10.1007/BF01491891"
+  note: "Verschränkung の語と「猫」の議論を含む論文。"
+- key: adler2003
+  label: "Adler 2003"
+  authors: "S. L. Adler"
+  year: 2003
+  title: "Why decoherence has not solved the measurement problem: a response to P.W. Anderson"
+  venue: "Studies in History and Philosophy of Modern Physics 34, 135–142"
+  url: "https://doi.org/10.1016/S1355-2198(02)00086-2"
+  note: "アンダーソンの書評に応えて、観察される互いに直交する結果の状態は、同じ初期状態から決定論的なユニタリ発展では生じえず、この点はデコヒーレンスによって緩和されないと論じた。"
+- key: schlosshauer2004
+  label: "Schlosshauer 2004"
+  authors: "M. Schlosshauer"
+  year: 2004
+  title: "Decoherence, the measurement problem, and interpretations of quantum mechanics"
+  venue: "Reviews of Modern Physics 76(4), 1267–1305"
+  url: "https://doi.org/10.1103/RevModPhys.76.1267"
+  note: "デコヒーレンスと観測問題の関係を整理した総説。arXiv:quant-ph/0312059。"
+- key: shimizu2002
+  label: "清水 2002"
+  authors: "清水明"
+  year: 2002
+  title: "量子測定の原理とその問題点"
+  venue: "数理科学 No. 469（2002 年 7 月号）、サイエンス社"
+  url: "https://web.archive.org/web/20220814190321/https://as2.c.u-tokyo.ac.jp/archive/MathSci469(2002).pdf"
+  note: "射影仮説の二つの役割、Heisenberg cut の位置の任意性、POVM の導出を論じた解説。"
+- key: maudlin1995
+  label: "Maudlin 1995"
+  authors: "T. Maudlin"
+  year: 1995
+  title: "Three measurement problems"
+  venue: "Topoi 14, 7–15"
+  url: "https://doi.org/10.1007/BF00763473"
+  note: "波動関数の完全性・線形な発展・測定の確定した結果の三つが両立しないことを示し、観測問題を結果の問題・統計の問題・効果の問題に分けた。"
+- key: wigner1961
+  label: "Wigner 1961"
+  authors: "E. P. Wigner"
+  year: 1961
+  title: "Remarks on the Mind-Body Question"
+  venue: "I. J. Good (ed.), The Scientist Speculates, Heinemann, London。再録：The Collected Works of Eugene Paul Wigner, Vol. B/6, Springer, 1995, pp. 247–260"
+  url: "https://doi.org/10.1007/978-3-642-78374-6_20"
+  note: "ウィグナーの友人の思考実験の原典。意識を持つ観測者のところで線形な時間発展が破れる可能性を論じた。"
+- key: wigner1963
+  label: "Wigner 1963"
+  authors: "E. P. Wigner"
+  year: 1963
+  title: "The Problem of Measurement"
+  venue: "American Journal of Physics 31, 6–15"
+  url: "https://doi.org/10.1119/1.1969254"
+  note: "測定の問題を論じた論文。線形な時間発展から測定結果の混合が得られないことを論じている。"
+- key: fine1970
+  label: "Fine 1970"
+  authors: "A. Fine"
+  year: 1970
+  title: "Insolubility of the Quantum Measurement Problem"
+  venue: "Physical Review D 2, 2783–2787"
+  url: "https://doi.org/10.1103/PhysRevD.2.2783"
+  note: "装置の初期状態が混合状態でも、ユニタリな測定相互作用から結果の真の混合は得られないこと（不溶性定理）を一般的に示した。"
+- key: busch1996
+  label: "Busch, Lahti & Mittelstaedt 1996"
+  authors: "P. Busch, P. J. Lahti, P. Mittelstaedt"
+  year: 1996
+  title: "The Quantum Theory of Measurement (2nd ed.)"
+  venue: "Springer, Lecture Notes in Physics Monographs"
+  url: "https://doi.org/10.1007/978-3-540-37205-9"
+  note: "量子測定理論の教科書。測定問題（客観化の問題）の厳密な定式化と不溶性定理を扱う。"
+- key: bassi2000
+  label: "Bassi & Ghirardi 2000"
+  authors: "A. Bassi, G. C. Ghirardi"
+  year: 2000
+  title: "A general argument against the universal validity of the superposition principle"
+  venue: "Physics Letters A 275, 373–381（arXiv:quant-ph/0009020）"
+  url: "https://doi.org/10.1016/S0375-9601(00)00612-5"
+  note: "不完全な測定器や環境を含めても、線形な時間発展のもとでは巨視的に異なる状態の重ね合わせが生じることを一般的に論じた。"
+- key: bell1990
+  label: "Bell 1990"
+  authors: "J. S. Bell"
+  year: 1990
+  title: "Against 'measurement'"
+  venue: "Physics World 3(8), 33–41。再録：Speakable and Unspeakable in Quantum Mechanics, 2nd ed., Cambridge University Press, 2004"
+  url: "https://doi.org/10.1088/2058-7058/3/8/26"
+  note: "「測定」「装置」「観測者」などの語が基礎理論に現れることを批判し、教科書的な扱いを「実用上は十分（FAPP）」にとどまると論じた。"
+- key: lawrence2025
+  label: "Lawrence 2025"
+  authors: "J. Lawrence"
+  year: 2025
+  title: "The original Wigner's-Friend scenarios"
+  venue: "arXiv:2509.13470 [quant-ph]（プレプリント、2025 年 9 月 16 日投稿）"
+  url: "https://arxiv.org/abs/2509.13470"
+  note: "ウィグナーとエヴェレットのもとの友人の思考実験を整理した解説。ウィグナーが後にツェーの 1970 年の論文に説得されて意識による収縮の考えを改めたと述べ、典拠として M. Esfeld, Essay review: Wigner's view of physical reality, Studies in History and Philosophy of Modern Physics 30(1), 145–154 (1999) を挙げる。"
+- key: zeh1970
+  label: "Zeh 1970"
+  authors: "H. D. Zeh"
+  year: 1970
+  title: "On the interpretation of measurement in quantum theory"
+  venue: "Foundations of Physics 1, 69–76"
+  url: "https://doi.org/10.1007/BF00708656"
+  note: "巨視的な系は環境から孤立させられず、必ず環境とエンタングルすることを指摘した。デコヒーレンスの考えの出発点とされる論文。"
+- key: esfeld1999
+  label: "Esfeld 1999"
+  authors: "M. Esfeld"
+  year: 1999
+  title: "Essay Review: Wigner's View of Physical Reality"
+  venue: "Studies in History and Philosophy of Modern Physics 30(1), 145–154"
+  url: "https://doi.org/10.1016/S1355-2198(98)00031-8"
+  note: "ウィグナーの著作集（Collected Works, Part B, Vol. 6: Philosophical Reflections and Syntheses）の書評論文。"

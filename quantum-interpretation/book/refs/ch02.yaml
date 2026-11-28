@@ -1,0 +1,216 @@
+- key: gerlach1922
+  label: "Gerlach & Stern 1922"
+  authors: "W. Gerlach, O. Stern"
+  year: 1922
+  title: "Der experimentelle Nachweis der Richtungsquantelung im Magnetfeld"
+  venue: "Zeitschrift für Physik 9, 349–352"
+  url: "https://doi.org/10.1007/BF01326983"
+  note: "銀原子のビームが不均一磁場で 2 本に分かれることを示した原論文。"
+- key: friedrich2003
+  label: "Friedrich & Herschbach 2003"
+  authors: "B. Friedrich, D. Herschbach"
+  year: 2003
+  title: "Stern and Gerlach: How a bad cigar helped reorient atomic physics"
+  venue: "Physics Today 56(12), 53–59"
+  url: "https://doi.org/10.1063/1.1650229"
+  note: "シュテルン–ゲルラッハ実験の歴史的経緯（方向量子化の検証という当初の動機と、のちのスピンの発見との関係）の解説。"
+- key: uhlenbeck1925
+  label: "Uhlenbeck & Goudsmit 1925"
+  authors: "G. E. Uhlenbeck, S. Goudsmit"
+  year: 1925
+  title: "Ersetzung der Hypothese vom unmechanischen Zwang durch eine Forderung bezüglich des inneren Verhaltens jedes einzelnen Elektrons"
+  venue: "Die Naturwissenschaften 13(47), 953–954"
+  url: "https://doi.org/10.1007/BF01558878"
+  note: "電子の内部的な角運動量（スピン）の仮説を提案した論文。"
+- key: phipps1932
+  label: "Phipps & Stern 1932"
+  authors: "T. E. Phipps, O. Stern"
+  year: 1932
+  title: "Über die Einstellung der Richtungsquantelung"
+  venue: "Zeitschrift für Physik 73, 185–191"
+  url: "https://doi.org/10.1007/BF01351212"
+  note: "シュテルン–ゲルラッハ型の装置を直列に並べ、途中で磁場の向きが変わるときの原子の振る舞いを調べた原子線実験。"
+- key: frisch1933
+  label: "Frisch & Segrè 1933"
+  authors: "R. Frisch, E. Segrè"
+  year: 1933
+  title: "Über die Einstellung der Richtungsquantelung. II"
+  venue: "Zeitschrift für Physik 80, 610–616"
+  url: "https://doi.org/10.1007/BF01335699"
+  note: "Phipps–Stern の実験の続編。"
+- key: feynman1965
+  label: "Feynman, Leighton & Sands 1965"
+  authors: "R. P. Feynman, R. B. Leighton, M. Sands"
+  year: 1965
+  title: "The Feynman Lectures on Physics, Vol. III: Quantum Mechanics"
+  venue: "Addison-Wesley"
+  url: "https://www.feynmanlectures.caltech.edu/III_toc.html"
+  note: "第 5〜6 章で、理想化したシュテルン–ゲルラッハ装置を直列に並べる思考実験から量子力学の確率振幅を導入する。"
+- key: sakurai2020
+  label: "Sakurai & Napolitano 2020"
+  authors: "J. J. Sakurai, J. Napolitano"
+  year: 2020
+  title: "Modern Quantum Mechanics (3rd edition)"
+  venue: "Cambridge University Press, ISBN 978-1-108-47322-4"
+  url: "https://doi.org/10.1017/9781108587280"
+  note: "第 1 章で逐次シュテルン–ゲルラッハ実験から状態ベクトルを導入する標準的な大学院向け教科書（初版 1985 年）。"
+- key: bell1966
+  label: "Bell 1966"
+  authors: "J. S. Bell"
+  year: 1966
+  title: "On the Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Reviews of Modern Physics 38, 447–452"
+  url: "https://doi.org/10.1103/RevModPhys.38.447"
+  note: "フォン・ノイマンの隠れた変数の不可能性証明の前提を批判し、スピン 1/2 一つについては量子力学の予言を再現する隠れた変数の模型を構成した。第8章で扱う。"
+- key: englert1988
+  label: "Englert, Schwinger & Scully 1988"
+  authors: "B.-G. Englert, J. Schwinger, M. O. Scully"
+  year: 1988
+  title: "Is spin coherence like Humpty-Dumpty? I. Simplified treatment"
+  venue: "Foundations of Physics 18(10), 1045–1056"
+  url: "https://doi.org/10.1007/BF01909939"
+  note: "シュテルン–ゲルラッハ装置で分けたビームを再合流させてスピンの状態を元に戻すには、極めて高い精度が必要であることを示した理論的解析。"
+- key: machluf2013
+  label: "Machluf, Japha & Folman 2013"
+  authors: "S. Machluf, Y. Japha, R. Folman"
+  year: 2013
+  title: "Coherent Stern–Gerlach momentum splitting on an atom chip"
+  venue: "Nature Communications 4, 2424"
+  url: "https://doi.org/10.1038/ncomms3424"
+  note: "原子チップ上で冷却原子をシュテルン–ゲルラッハ型の磁場勾配で分離し、干渉を観測した実験。"
+- key: margalit2021
+  label: "Margalit et al. 2021"
+  authors: "Y. Margalit, O. Dobkowski, Z. Zhou, O. Amit, Y. Japha, S. Moukouri, D. Rohrlich, A. Mazumdar, S. Bose, C. Henkel, R. Folman"
+  year: 2021
+  title: "Realization of a complete Stern-Gerlach interferometer: Toward a test of quantum gravity"
+  venue: "Science Advances 7(22), eabg2879"
+  url: "https://doi.org/10.1126/sciadv.abg2879"
+  note: "分離と再合流をすべて磁場勾配で行う、完全なシュテルン–ゲルラッハ干渉計の実現。"
+- key: grangier1986
+  label: "Grangier, Roger & Aspect 1986"
+  authors: "P. Grangier, G. Roger, A. Aspect"
+  year: 1986
+  title: "Experimental evidence for a photon anticorrelation effect on a beam splitter: A new light on single-photon interferences"
+  venue: "Europhysics Letters 1(4), 173–179"
+  url: "https://doi.org/10.1209/0295-5075/1/4/004"
+  note: "1 個ずつの光子がビームスプリッターで分かれないこと（反相関）と、同じ光源の光子による MZ 干渉計の干渉を示した実験。"
+- key: rauch1974
+  label: "Rauch, Treimer & Bonse 1974"
+  authors: "H. Rauch, W. Treimer, U. Bonse"
+  year: 1974
+  title: "Test of a single crystal neutron interferometer"
+  venue: "Physics Letters A 47(5), 369–371"
+  url: "https://doi.org/10.1016/0375-9601(74)90132-7"
+  note: "単結晶を使った中性子干渉計の最初の実験。"
+- key: durr1998
+  label: "Dürr, Nonn & Rempe 1998"
+  authors: "S. Dürr, T. Nonn, G. Rempe"
+  year: 1998
+  title: "Origin of quantum-mechanical complementarity probed by a 'which-way' experiment in an atom interferometer"
+  venue: "Nature 395, 33–37"
+  url: "https://doi.org/10.1038/25653"
+  note: "原子干渉計で、経路を原子の内部状態に記録すると干渉縞が消えることを示した実験。"
+- key: tonomura1989
+  label: "Tonomura et al. 1989"
+  authors: "A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, H. Ezawa"
+  year: 1989
+  title: "Demonstration of single-electron buildup of an interference pattern"
+  venue: "American Journal of Physics 57(2), 117–120"
+  url: "https://doi.org/10.1119/1.16104"
+  note: "電子線バイプリズムを使い、電子が 1 個ずつ到着して干渉縞が積み上がる様子を記録した実験。"
+- key: hitachi2026
+  label: "日立製作所（Web）"
+  authors: "日立製作所 研究開発グループ"
+  year: 2026
+  title: "二重スリット実験（量子計測）"
+  venue: "日立製作所ウェブサイト（2026年11月閲覧）"
+  url: "https://www.hitachi.co.jp/rd/research/materials/quantum/doubleslit/index.html"
+  note: "外村らの実験の解説。加速電圧 5 万ボルト、速さは光速の約 40%（毎秒 12 万キロメートル）、長さ 1 m の電子顕微鏡を約 1 億分の 1 秒で通過、放出は毎秒 10 個程度、20 分後に明瞭な干渉縞、という数値はこのページによる。公開年は不明。"
+- key: merli1976
+  label: "Merli, Missiroli & Pozzi 1976"
+  authors: "P. G. Merli, G. F. Missiroli, G. Pozzi"
+  year: 1976
+  title: "On the statistical aspect of electron interference phenomena"
+  venue: "American Journal of Physics 44(3), 306–307"
+  url: "https://doi.org/10.1119/1.10184"
+  note: "電子線バイプリズムによる干渉縞が個々の電子の到着から統計的に形成されることを示した実験。"
+- key: arndt1999
+  label: "Arndt et al. 1999"
+  authors: "M. Arndt, O. Nairz, J. Vos-Andreae, C. Keller, G. van der Zouw, A. Zeilinger"
+  year: 1999
+  title: "Wave–particle duality of C60 molecules"
+  venue: "Nature 401, 680–682"
+  url: "https://doi.org/10.1038/44348"
+  note: "フラーレン C60（720 Da）の回折格子による干渉を観測した実験。"
+- key: fein2019
+  label: "Fein et al. 2019"
+  authors: "Y. Y. Fein, P. Geyer, P. Zwick, F. Kiałka, S. Pedalino, M. Mayor, S. Gerlich, M. Arndt"
+  year: 2019
+  title: "Quantum superposition of molecules beyond 25 kDa"
+  venue: "Nature Physics 15(12), 1242–1245"
+  url: "https://doi.org/10.1038/s41567-019-0663-9"
+  note: "質量 25,000 Da を超える分子で物質波の干渉を観測した実験。"
+- key: pedalino2026
+  label: "Pedalino et al. 2026"
+  authors: "S. Pedalino, B. E. Ramírez-Galindo, R. Ferstl, K. Hornberger, M. Arndt, S. Gerlich"
+  year: 2026
+  title: "Probing quantum mechanics with nanoparticle matter-wave interferometry"
+  venue: "Nature 649, 866–870"
+  url: "https://doi.org/10.1038/s41586-025-09917-9"
+  note: "7,000 個以上のナトリウム原子からなる 170,000 Da 超の微粒子（直径約 8 nm）で干渉を観測した実験。比較として抗体 IgG（約 150 kDa）を挙げる。arXiv:2507.21211（題名は異なる）。"
+- key: hackermuller2004
+  label: "Hackermüller et al. 2004"
+  authors: "L. Hackermüller, K. Hornberger, B. Brezger, A. Zeilinger, M. Arndt"
+  year: 2004
+  title: "Decoherence of matter waves by thermal emission of radiation"
+  venue: "Nature 427, 711–714"
+  url: "https://doi.org/10.1038/nature02276"
+  note: "加熱した C70 分子が放出する熱放射によって干渉縞の明瞭さが失われることを示した実験。第13章で扱う。"
+- key: spekkens2007
+  label: "Spekkens 2007"
+  authors: "R. W. Spekkens"
+  year: 2007
+  title: "Evidence for the epistemic view of quantum states: A toy theory"
+  venue: "Physical Review A 75, 032110"
+  url: "https://doi.org/10.1103/PhysRevA.75.032110"
+  note: "知りうることに制限を課した古典的な確率模型が、干渉や複製不可能性など量子力学の多くの特徴を再現することを示した。ベルの不等式の破れと文脈依存性は再現しない。"
+- key: catani2023
+  label: "Catani et al. 2023"
+  authors: "L. Catani, M. Leifer, D. Schmid, R. W. Spekkens"
+  year: 2023
+  title: "Why interference phenomena do not capture the essence of quantum theory"
+  venue: "Quantum 7, 1119"
+  url: "https://doi.org/10.22331/q-2023-09-25-1119"
+  note: "干渉現象の多くが、認識的な制限を課した古典的模型で再現できることを論じた論文。"
+- key: tonomura2010
+  label: "外村 2010"
+  authors: "外村彰"
+  year: 2010
+  title: "目で見る美しい量子力学"
+  venue: "サイエンス社, ISBN 978-4-7819-1263-9"
+  url: "https://www.saiensu.co.jp/search/?isbn=978-4-7819-1263-9&y=2010"
+  note: "電子線の干渉実験の写真と解説。"
+- key: arndt2014
+  label: "Arndt & Hornberger 2014"
+  authors: "M. Arndt, K. Hornberger"
+  year: 2014
+  title: "Testing the limits of quantum mechanical superpositions"
+  venue: "Nature Physics 10, 271–277"
+  url: "https://doi.org/10.1038/nphys2863"
+  note: "物質波干渉による量子力学の適用範囲の検証についての総説。"
+- key: tonomura2003
+  label: "Tonomura 2003"
+  authors: "A. Tonomura"
+  year: 2003
+  title: "The double-slit experiment with single electrons"
+  venue: "Physics World 16(5), 20–21"
+  url: "https://doi.org/10.1088/2058-7058/16/5/24"
+  note: "読者投稿欄に掲載された外村自身の説明（同じ欄にメルリらの投稿も載っている）。1989 年の実験では検出される電子が毎秒 1,000 個未満で、装置の中に 2 個以上の電子が同時にいる可能性はなく、干渉縞ができるまでに 20 分以上かかった、と述べている。"
+- key: rosa2012
+  label: "Rosa 2012"
+  authors: "R. Rosa"
+  year: 2012
+  title: "The Merli–Missiroli–Pozzi two-slit electron-interference experiment"
+  venue: "Physics in Perspective 14(2), 178–195"
+  url: "https://doi.org/10.1007/s00016-011-0079-0"
+  note: "メルリ、ミッシローリ、ポッツィの実験（1974 年に投稿、1976 年に発表）の経緯と、それ以前の電子の干渉実験（メレンシュテットとデュカーのバイプリズム、ヨンソンの二重スリット）との関係を述べた歴史研究。"

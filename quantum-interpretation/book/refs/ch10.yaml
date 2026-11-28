@@ -1,0 +1,352 @@
+- key: barnum2007
+  label: "Barnum et al. 2007"
+  authors: "H. Barnum, J. Barrett, M. Leifer, A. Wilce"
+  year: 2007
+  title: "Generalized No-Broadcasting Theorem"
+  venue: "Physical Review Letters 99, 240501"
+  url: "https://doi.org/10.1103/PhysRevLett.99.240501"
+  note: "一般確率論で、放送可能な理論は古典論に限られることを示した。"
+- key: barrett2007
+  label: "Barrett 2007"
+  authors: "J. Barrett"
+  year: 2007
+  title: "Information processing in generalized probabilistic theories"
+  venue: "Physical Review A 75, 032304"
+  url: "https://doi.org/10.1103/PhysRevA.75.032304"
+  note: "古典論・量子論を含む一般確率論の枠組み。混合状態の分解の非一意性や複製不可能性が、古典論以外の理論に共通の性質であることを示した。"
+- key: bennett1984
+  label: "Bennett & Brassard 1984"
+  authors: "C. H. Bennett, G. Brassard"
+  year: 1984
+  title: "Quantum cryptography: Public key distribution and coin tossing"
+  venue: "Proceedings of the IEEE International Conference on Computers, Systems and Signal Processing, Bangalore (1984)。再録 Theoretical Computer Science 560, 7–11 (2014)"
+  url: "https://doi.org/10.1016/j.tcs.2014.05.025"
+  note: "量子鍵配送 BB84 の原論文。原典の会議録の書誌は再録版の記載による。"
+- key: bennett1992
+  label: "Bennett & Wiesner 1992"
+  authors: "C. H. Bennett, S. J. Wiesner"
+  year: 1992
+  title: "Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states"
+  venue: "Physical Review Letters 69, 2881–2884"
+  url: "https://doi.org/10.1103/PhysRevLett.69.2881"
+  note: "超高密度符号の提案。"
+- key: bennett1993
+  label: "Bennett et al. 1993"
+  authors: "C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters"
+  year: 1993
+  title: "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels"
+  venue: "Physical Review Letters 70, 1895–1899"
+  url: "https://doi.org/10.1103/PhysRevLett.70.1895"
+  note: "量子テレポーテーションの提案。"
+- key: bouwmeester1997
+  label: "Bouwmeester et al. 1997"
+  authors: "D. Bouwmeester, J.-W. Pan, K. Mattle, M. Eibl, H. Weinfurter, A. Zeilinger"
+  year: 1997
+  title: "Experimental quantum teleportation"
+  venue: "Nature 390, 575–579"
+  url: "https://doi.org/10.1038/37539"
+  note: "光子の偏光を使った量子テレポーテーションの最初期の実験。"
+- key: cerf1997
+  label: "Cerf & Adami 1997"
+  authors: "N. J. Cerf, C. Adami"
+  year: 1997
+  title: "Negative Entropy and Information in Quantum Mechanics"
+  venue: "Physical Review Letters 79, 5194–5197"
+  url: "https://doi.org/10.1103/PhysRevLett.79.5194"
+  note: "量子の条件付きエントロピーが負になりうることを論じた。"
+- key: chen2022
+  label: "Chen et al. 2022"
+  authors: "M.-C. Chen et al."
+  year: 2022
+  title: "Ruling Out Real-Valued Standard Formalism of Quantum Theory"
+  venue: "Physical Review Letters 128, 040403"
+  url: "https://doi.org/10.1103/PhysRevLett.128.040403"
+  note: "超伝導量子ビットを使い、実数量子論の上限を標準偏差の 43 倍上回る結果を報告した。"
+- key: chiribella2011
+  label: "Chiribella, D'Ariano & Perinotti 2011"
+  authors: "G. Chiribella, G. M. D'Ariano, P. Perinotti"
+  year: 2011
+  title: "Informational derivation of quantum theory"
+  venue: "Physical Review A 84, 012311"
+  url: "https://doi.org/10.1103/PhysRevA.84.012311"
+  note: "純粋化の公準を含む情報論的な公理から量子力学を導いた。"
+- key: coffman2000
+  label: "Coffman, Kundu & Wootters 2000"
+  authors: "V. Coffman, J. Kundu, W. K. Wootters"
+  year: 2000
+  title: "Distributed entanglement"
+  venue: "Physical Review A 61, 052306"
+  url: "https://doi.org/10.1103/PhysRevA.61.052306"
+  note: "3 量子ビットでのエンタングルメントのモノガミーの不等式。"
+- key: dakic2011
+  label: "Dakić & Brukner 2011"
+  authors: "B. Dakić, Č. Brukner"
+  year: 2011
+  title: "Quantum Theory and Beyond: Is Entanglement Special?"
+  venue: "H. Halvorson (ed.), Deep Beauty, Cambridge University Press, 365–392（arXiv:0911.0695）"
+  url: "https://arxiv.org/abs/0911.0695"
+  note: "情報の容量・局所性・可逆性の 3 つの公理から量子力学を導いた。"
+- key: dieks1982
+  label: "Dieks 1982"
+  authors: "D. Dieks"
+  year: 1982
+  title: "Communication by EPR devices"
+  venue: "Physics Letters A 92, 271–272"
+  url: "https://doi.org/10.1016/0375-9601(82)90084-6"
+  note: "ウッターズ–ズーレクと独立に、未知の量子状態を複製できないことを示し、ハーバートの超光速通信の提案を論駁した。"
+- key: gross2010
+  label: "Gross et al. 2010"
+  authors: "D. Gross, M. Müller, R. Colbeck, O. C. O. Dahlsten"
+  year: 2010
+  title: "All Reversible Dynamics in Maximally Nonlocal Theories are Trivial"
+  venue: "Physical Review Letters 104, 080402"
+  url: "https://doi.org/10.1103/PhysRevLett.104.080402"
+  note: "ボックスワールドの可逆な変換が自明なものに限られることを示した。"
+- key: hardy2001
+  label: "Hardy 2001"
+  authors: "L. Hardy"
+  year: 2001
+  title: "Quantum theory from five reasonable axioms"
+  venue: "arXiv:quant-ph/0101012"
+  url: "https://arxiv.org/abs/quant-ph/0101012"
+  note: "状態を測定結果の確率の一覧として操作的に定義し、古典確率論と量子論を同じ枠組みで比べたうえで、五つの公理から有限次元の量子論を導いた。"
+- key: helstrom1976
+  label: "Helstrom 1976"
+  authors: "C. W. Helstrom"
+  year: 1976
+  title: "Quantum Detection and Estimation Theory"
+  venue: "Academic Press（Mathematics in Science and Engineering 123）"
+  url: ""
+  note: "量子状態の最適な識別（ヘルストロム限界）を含む量子検出理論の古典的な教科書。"
+- key: herbert1982
+  label: "Herbert 1982"
+  authors: "N. Herbert"
+  year: 1982
+  title: "FLASH—A superluminal communicator based upon a new kind of quantum measurement"
+  venue: "Foundations of Physics 12, 1171–1179"
+  url: "https://doi.org/10.1007/BF00729622"
+  note: "エンタングルメントと状態の増幅を組み合わせた超光速通信の提案（誤り）。複製不可能定理の発見のきっかけになった。"
+- key: hoffreumon2026
+  label: "Hoffreumon & Woods 2026"
+  authors: "T. Hoffreumon, M. P. Woods"
+  year: 2026
+  title: "Locality of quantum theory does not require complex numbers"
+  venue: "Physical Review Letters（2026）。arXiv:2504.02808"
+  url: "https://doi.org/10.1103/s5z8-5v7x"
+  note: "合成則などを変えれば、実数だけで局所性を保つ定式化が可能だと主張し、実数量子論の反証の解釈に異論を唱えた。"
+- key: holevo1973
+  label: "Holevo 1973"
+  authors: "A. S. Holevo"
+  year: 1973
+  title: "Bounds for the quantity of information transmitted by a quantum communication channel"
+  venue: "Problemy Peredachi Informatsii 9(3), 3–11（英訳 Problems of Information Transmission 9(3), 177–183）"
+  url: "https://www.mathnet.ru/eng/ppi903"
+  note: "量子系から取り出せる古典的な情報の上限（ホレボ限界）を示した論文。現代的な証明は Nielsen & Chuang 2010 の第 12 章にある。"
+- key: horodecki2005
+  label: "Horodecki, Oppenheim & Winter 2005"
+  authors: "M. Horodecki, J. Oppenheim, A. Winter"
+  year: 2005
+  title: "Partial quantum information"
+  venue: "Nature 436, 673–676（arXiv 版の題名は Quantum information can be negative）"
+  url: "https://doi.org/10.1038/nature03909"
+  note: "負の条件付きエントロピーに、状態併合という操作的な意味を与えた。"
+- key: horodecki2009
+  label: "Horodecki et al. 2009"
+  authors: "R. Horodecki, P. Horodecki, M. Horodecki, K. Horodecki"
+  year: 2009
+  title: "Quantum entanglement"
+  venue: "Reviews of Modern Physics 81, 865–942"
+  url: "https://doi.org/10.1103/RevModPhys.81.865"
+  note: "エンタングルメントの包括的な総説。"
+- key: ishizaka2024
+  label: "石坂ほか 2024"
+  authors: "石坂智・小川朋宏・河内亮周・木村元・林正人"
+  year: 2024
+  title: "量子情報科学入門（第 2 版）"
+  venue: "共立出版, 2024（第 2 版。ISBN 978-4-320-12579-7。初版 2012）"
+  url: "https://www.kyoritsu-pub.co.jp/book/b10080739.html"
+  note: "量子情報科学の日本語の標準的な入門書。量子ビット系の量子力学から、量子系の情報量、エンタングルメント、量子通信路符号化、量子誤り訂正、量子暗号までを扱う。"
+- key: li2022
+  label: "Li et al. 2022"
+  authors: "Z.-D. Li et al."
+  year: 2022
+  title: "Testing Real Quantum Theory in an Optical Quantum Network"
+  venue: "Physical Review Letters 128, 040402"
+  url: "https://doi.org/10.1103/PhysRevLett.128.040402"
+  note: "光子を使った実数量子論の検証実験。"
+- key: liao2017
+  label: "Liao et al. 2017"
+  authors: "S.-K. Liao et al."
+  year: 2017
+  title: "Satellite-to-ground quantum key distribution"
+  venue: "Nature 549, 43–47"
+  url: "https://doi.org/10.1038/nature23655"
+  note: "人工衛星と地上局の間の量子鍵配送の実証。"
+- key: massar1995
+  label: "Massar & Popescu 1995"
+  authors: "S. Massar, S. Popescu"
+  year: 1995
+  title: "Optimal Extraction of Information from Finite Quantum Ensembles"
+  venue: "Physical Review Letters 74, 1259–1263"
+  url: "https://doi.org/10.1103/PhysRevLett.74.1259"
+  note: "未知の量子状態の N 個のコピーを測定して状態を推定するときの、最適な平均忠実度 (N+1)/(N+2) を求めた。N = 1 の値 2/3 は、測定して作り直すだけの方法でテレポーテーションを真似たときの上限にあたる。"
+- key: masanes2011
+  label: "Masanes & Müller 2011"
+  authors: "Ll. Masanes, M. P. Müller"
+  year: 2011
+  title: "A derivation of quantum theory from physical requirements"
+  venue: "New Journal of Physics 13, 063001"
+  url: "https://doi.org/10.1088/1367-2630/13/6/063001"
+  note: "局所トモグラフィーなどの物理的な要請から量子力学を導いた。"
+- key: mattle1996
+  label: "Mattle et al. 1996"
+  authors: "K. Mattle, H. Weinfurter, P. G. Kwiat, A. Zeilinger"
+  year: 1996
+  title: "Dense Coding in Experimental Quantum Communication"
+  venue: "Physical Review Letters 76, 4656–4659"
+  url: "https://doi.org/10.1103/PhysRevLett.76.4656"
+  note: "光子による超高密度符号の実験。"
+- key: navascues2015
+  label: "Navascués et al. 2015"
+  authors: "M. Navascués, Y. Guryanova, M. J. Hoban, A. Acín"
+  year: 2015
+  title: "Almost quantum correlations"
+  venue: "Nature Communications 6, 6288"
+  url: "https://doi.org/10.1038/ncomms7288"
+  note: "既知の物理的原理をほぼすべて満たすが量子力学より大きい相関の集合を示した。"
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511976667"
+  note: "量子情報の標準的教科書。第 2 章で量子ビットを題材に量子力学の要請を導入する。"
+- key: pawlowski2009
+  label: "Pawłowski et al. 2009"
+  authors: "M. Pawłowski, T. Paterek, D. Kaszlikowski, V. Scarani, A. Winter, M. Żukowski"
+  year: 2009
+  title: "Information causality as a physical principle"
+  venue: "Nature 461, 1101–1104"
+  url: "https://doi.org/10.1038/nature08400"
+  note: "情報因果律を提案し、PR 箱がそれを破ることを示した。"
+- key: peres2003
+  label: "Peres 2003"
+  authors: "A. Peres"
+  year: 2003
+  title: "How the no-cloning theorem got its name"
+  venue: "Fortschritte der Physik 51, 458–461（arXiv:quant-ph/0205076）"
+  url: "https://doi.org/10.1002/prop.200310062"
+  note: "ハーバートの論文の査読者として掲載を認めた経緯と、複製不可能定理の誕生を振り返った回想。"
+- key: plavala2023
+  label: "Plávala 2023"
+  authors: "M. Plávala"
+  year: 2023
+  title: "General probabilistic theories: An introduction"
+  venue: "Physics Reports 1033, 1–64"
+  url: "https://doi.org/10.1016/j.physrep.2023.09.001"
+  note: "一般確率論の自己完結的な入門総説。"
+- key: popescu1994
+  label: "Popescu & Rohrlich 1994"
+  authors: "S. Popescu, D. Rohrlich"
+  year: 1994
+  title: "Quantum nonlocality as an axiom"
+  venue: "Foundations of Physics 24, 379–385"
+  url: "https://doi.org/10.1007/BF02058098"
+  note: "信号不可能性を満たしつつ S = 4 に達する仮想的な相関（PR 箱）を示した。"
+- key: preskill2015
+  label: "Preskill 2015"
+  authors: "J. Preskill"
+  year: 2015
+  title: "Lecture Notes for Ph219/CS219: Quantum Information"
+  venue: "California Institute of Technology"
+  url: "https://www.preskill.caltech.edu/ph219/"
+  note: "密度演算子、ブロッホ球、アンサンブルの解釈を論じた講義ノート。"
+- key: ren2017
+  label: "Ren et al. 2017"
+  authors: "J.-G. Ren et al."
+  year: 2017
+  title: "Ground-to-satellite quantum teleportation"
+  venue: "Nature 549, 70–73（arXiv:1707.00934）"
+  url: "https://doi.org/10.1038/nature23675"
+  note: "地上から低軌道衛星へ、最大 1400 km の距離での量子テレポーテーション。平均忠実度 0.80±0.01（arXiv 要旨による）。"
+- key: renou2021
+  label: "Renou et al. 2021"
+  authors: "M.-O. Renou, D. Trillo, M. Weilenmann, T. P. Le, A. Tavakoli, N. Gisin, A. Acín, M. Navascués"
+  year: 2021
+  title: "Quantum theory based on real numbers can be experimentally falsified"
+  venue: "Nature 600, 625–629"
+  url: "https://doi.org/10.1038/s41586-021-04160-4"
+  note: "独立な 2 つの源を持つネットワークで、実数量子論（通常のテンソル積による合成）と複素数の量子力学の予言が異なることを示した。"
+- key: schrodinger1935b
+  label: "Schrödinger 1935b"
+  authors: "E. Schrödinger"
+  year: 1935
+  title: "Die gegenwärtige Situation in der Quantenmechanik"
+  venue: "Die Naturwissenschaften 23, 807–812, 823–828, 844–849（3 回分載）"
+  url: "https://doi.org/10.1007/BF01491891"
+  note: "Verschränkung の語と「猫」の議論を含む論文。"
+- key: schumacher1995
+  label: "Schumacher 1995"
+  authors: "B. Schumacher"
+  year: 1995
+  title: "Quantum coding"
+  venue: "Physical Review A 51, 2738–2747"
+  url: "https://doi.org/10.1103/PhysRevA.51.2738"
+  note: "量子データ圧縮（フォン・ノイマンエントロピーの操作的意味）を示した。"
+- key: shannon1948
+  label: "Shannon 1948"
+  authors: "C. E. Shannon"
+  year: 1948
+  title: "A Mathematical Theory of Communication"
+  venue: "Bell System Technical Journal 27, 379–423, 623–656"
+  url: "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+  note: "情報理論の創始。エントロピーと情報源符号化定理、通信路容量を導入した。"
+- key: spekkens2007
+  label: "Spekkens 2007"
+  authors: "R. W. Spekkens"
+  year: 2007
+  title: "Evidence for the epistemic view of quantum states: A toy theory"
+  venue: "Physical Review A 75, 032110"
+  url: "https://doi.org/10.1103/PhysRevA.75.032110"
+  note: "知りうることに制限を課した古典的な確率模型が、干渉や複製不可能性など量子力学の多くの特徴を再現することを示した。ベルの不等式の破れと文脈依存性は再現しない。"
+- key: wootters1982
+  label: "Wootters & Zurek 1982"
+  authors: "W. K. Wootters, W. H. Zurek"
+  year: 1982
+  title: "A single quantum cannot be cloned"
+  venue: "Nature 299, 802–803"
+  url: "https://doi.org/10.1038/299802a0"
+  note: "未知の量子状態を複製する装置が存在しないことを示した論文（複製不可能定理）。"
+- key: catani2023
+  label: "Catani et al. 2023"
+  authors: "L. Catani, M. Leifer, D. Schmid, R. W. Spekkens"
+  year: 2023
+  title: "Why interference phenomena do not capture the essence of quantum theory"
+  venue: "Quantum 7, 1119"
+  url: "https://doi.org/10.22331/q-2023-09-25-1119"
+  note: "各経路のモードが占有数と位相を常に持ち、その両方を同時には知りえないとする古典的な離散的な場の統計模型が、マッハ–ツェンダー干渉計、爆弾検査、遅延選択、量子消しゴムなどの干渉の基本的な現象を再現することを示した。"
+- key: catani2023b
+  label: "Catani et al. 2023b"
+  authors: "L. Catani, M. Leifer, G. Scala, D. Schmid, R. W. Spekkens"
+  year: 2023
+  title: "Aspects of the phenomenology of interference that are genuinely nonclassical"
+  venue: "Physical Review A 108, 022207（arXiv:2211.09850）"
+  url: "https://doi.org/10.1103/PhysRevA.108.022207"
+  note: "経路の区別のしやすさと干渉縞の明瞭さの間の量子力学の関係（波動と粒子の二重性の関係）が、非文脈的な存在論的モデルでは再現できないことを示した。"
+- key: shor2000
+  label: "Shor & Preskill 2000"
+  authors: "P. W. Shor, J. Preskill"
+  year: 2000
+  title: "Simple Proof of Security of the BB84 Quantum Key Distribution Protocol"
+  venue: "Physical Review Letters 85, 441–444（arXiv:quant-ph/0003004）"
+  url: "https://doi.org/10.1103/PhysRevLett.85.441"
+  note: "理想的な装置を仮定して、任意の盗聴に対する BB84 の安全性を簡潔に証明した。"
+- key: lydersen2010
+  label: "Lydersen et al. 2010"
+  authors: "L. Lydersen, C. Wiechers, C. Wittmann, D. Elser, J. Skaar, V. Makarov"
+  year: 2010
+  title: "Hacking commercial quantum cryptography systems by tailored bright illumination"
+  venue: "Nature Photonics 4, 686–689"
+  url: "https://doi.org/10.1038/nphoton.2010.214"
+  note: "市販の量子鍵配送装置 2 種の検出器が、外から当てた明るい光で完全に制御できることを実験で示し、これを使えば痕跡を残さずに鍵の全体を得られると指摘した。"

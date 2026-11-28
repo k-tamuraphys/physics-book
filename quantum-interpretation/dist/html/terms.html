@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light" data-drawer="closed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="qibook (pandoc + KaTeX)">
+<title>定義・定理の索引 — 量子力学の解釈問題</title>
+<script>(function(){var r=document.documentElement,g=function(k){try{return localStorage.getItem('qi-'+k)}catch(e){return null}};var t=g('theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}r.setAttribute('data-theme',t);var f=g('font');if(f)r.setAttribute('data-font',f);var s=g('sidebar');if(s)r.setAttribute('data-sidebar',s);r.setAttribute('data-drawer','closed');})();</script>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/book.css">
+</head>
+<body id="top">
+<header class="topbar">
+<button class="icon-btn" id="btn-menu" type="button" aria-label="目次を開閉" title="目次"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<a class="book-title" href="index.html">量子力学の解釈問題<span class="here">定義・定理の索引</span></a>
+<button class="icon-btn" id="btn-search" type="button" aria-label="検索" title="検索（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+<button class="icon-btn" id="btn-font" type="button" aria-label="本文の書体を切り替える" title="明朝／ゴシック">あ</button>
+<button class="icon-btn" id="btn-theme" type="button" aria-label="明暗を切り替える" title="ライト／ダーク"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="目次">
+<div class="search" role="search"><input id="search-input" type="search" placeholder="本文を検索（/）" aria-label="本文を検索" autocomplete="off"><button class="search-clear" type="button" aria-label="検索語を消す">×</button></div>
+<p class="search-status" aria-live="polite"></p>
+<ul class="search-results"></ul>
+<ul class="toc">
+<li class="toc-top"><a href="index.html">表紙・目次</a></li>
+<li class="toc-part">
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch00.html"><span class="toc-num">序章</span><span>本書の問いと地図</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch00.html#sec:00-question"><span class="toc-num">0.1</span><span>本書の問い</span></a></li>
+<li><a href="ch00.html#sec:00-three-layers"><span class="toc-num">0.2</span><span>三つの層</span></a></li>
+<li><a href="ch00.html#sec:00-goals"><span class="toc-num">0.3</span><span>到達目標</span></a></li>
+<li><a href="ch00.html#sec:00-map"><span class="toc-num">0.4</span><span>本書の地図</span></a></li>
+<li><a href="ch00.html#sec:00-howto"><span class="toc-num">0.5</span><span>読み方と約束事</span></a></li>
+<li><a href="ch00.html#sec:00-reading"><span class="toc-num">0.6</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第I部　古典的世界観</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch01.html"><span class="toc-num">1</span><span>古典力学における状態・物理量・測定・確率</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch01.html#sec:01-operational"><span class="toc-num">1.1</span><span>準備と測定という言葉</span></a></li>
+<li><a href="ch01.html#sec:01-state"><span class="toc-num">1.2</span><span>古典力学の状態と物理量</span></a></li>
+<li><a href="ch01.html#sec:01-measurement"><span class="toc-num">1.3</span><span>古典力学の測定</span></a></li>
+<li><a href="ch01.html#sec:01-probability"><span class="toc-num">1.4</span><span>古典的な確率と統計的状態</span></a></li>
+<li><a href="ch01.html#sec:01-composite"><span class="toc-num">1.5</span><span>複合系と相関</span></a></li>
+<li><a href="ch01.html#sec:01-information"><span class="toc-num">1.6</span><span>古典的な情報</span></a></li>
+<li><a href="ch01.html#sec:01-summary-table"><span class="toc-num">1.7</span><span>古典的世界観の 5 つの特徴</span></a></li>
+<li><a href="ch01.html#sec:01-reading"><span class="toc-num">1.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第II部　量子力学の形式</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch02.html"><span class="toc-num">2</span><span>素朴な古典的説明が行き詰まる実験</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch02.html#sec:02-sg"><span class="toc-num">2.1</span><span>シュテルン–ゲルラッハ実験</span></a></li>
+<li><a href="ch02.html#sec:02-sg-sequence"><span class="toc-num">2.2</span><span>逐次測定</span></a></li>
+<li><a href="ch02.html#sec:02-mz"><span class="toc-num">2.3</span><span>干渉計の実験</span></a></li>
+<li><a href="ch02.html#sec:02-double-slit"><span class="toc-num">2.4</span><span>二重スリットと「1 個ずつ」</span></a></li>
+<li><a href="ch02.html#sec:02-lessons"><span class="toc-num">2.5</span><span>実験から読み取れること</span></a></li>
+<li><a href="ch02.html#sec:02-reading"><span class="toc-num">2.6</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch03.html"><span class="toc-num">3</span><span>量子状態と測定の規則 — 量子ビット</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch03.html#sec:03-amplitude"><span class="toc-num">3.1</span><span>確率振幅という考え方</span></a></li>
+<li><a href="ch03.html#sec:03-state-vector"><span class="toc-num">3.2</span><span>状態ベクトル</span></a></li>
+<li><a href="ch03.html#sec:03-born"><span class="toc-num">3.3</span><span>測定とボルンの規則</span></a></li>
+<li><a href="ch03.html#sec:03-projection"><span class="toc-num">3.4</span><span>測定後の状態</span></a></li>
+<li><a href="ch03.html#sec:03-bloch"><span class="toc-num">3.5</span><span>任意の方向のスピンとブロッホ球</span></a></li>
+<li><a href="ch03.html#sec:03-superposition"><span class="toc-num">3.6</span><span>重ね合わせは「どちらか分からない」ではない</span></a></li>
+<li><a href="ch03.html#sec:03-unitary"><span class="toc-num">3.7</span><span>時間発展</span></a></li>
+<li><a href="ch03.html#sec:03-summary"><span class="toc-num">3.8</span><span>まとめ</span></a></li>
+<li><a href="ch03.html#sec:03-reading"><span class="toc-num">3.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch04.html"><span class="toc-num">4</span><span>物理量とは何か — エルミート演算子と非可換性</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch04.html#sec:04-observable"><span class="toc-num">4.1</span><span>物理量をエルミート演算子で表す</span></a></li>
+<li><a href="ch04.html#sec:04-general-postulates"><span class="toc-num">4.2</span><span>要請2・3 の一般形</span></a></li>
+<li><a href="ch04.html#sec:04-pauli"><span class="toc-num">4.3</span><span>スピンの物理量とパウリ行列</span></a></li>
+<li><a href="ch04.html#sec:04-commutator"><span class="toc-num">4.4</span><span>非可換性と両立しない物理量</span></a></li>
+<li><a href="ch04.html#sec:04-uncertainty"><span class="toc-num">4.5</span><span>不確定性関係</span></a></li>
+<li><a href="ch04.html#sec:04-values"><span class="toc-num">4.6</span><span>物理量は測定前に値を持つか</span></a></li>
+<li><a href="ch04.html#sec:04-position-momentum"><span class="toc-num">4.7</span><span>位置と運動量</span></a></li>
+<li><a href="ch04.html#sec:04-summary"><span class="toc-num">4.8</span><span>まとめ</span></a></li>
+<li><a href="ch04.html#sec:04-reading"><span class="toc-num">4.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch05.html"><span class="toc-num">5</span><span>混合状態と密度演算子</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch05.html#sec:05-motivation"><span class="toc-num">5.1</span><span>二つの「確率 1/2」</span></a></li>
+<li><a href="ch05.html#sec:05-density"><span class="toc-num">5.2</span><span>密度演算子</span></a></li>
+<li><a href="ch05.html#sec:05-bloch-ball"><span class="toc-num">5.3</span><span>ブロッホ球の内部</span></a></li>
+<li><a href="ch05.html#sec:05-nonunique"><span class="toc-num">5.4</span><span>混合の分解は一意でない</span></a></li>
+<li><a href="ch05.html#sec:05-dynamics"><span class="toc-num">5.5</span><span>密度演算子の時間発展と測定</span></a></li>
+<li><a href="ch05.html#sec:05-summary"><span class="toc-num">5.6</span><span>まとめ</span></a></li>
+<li><a href="ch05.html#sec:05-reading"><span class="toc-num">5.7</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch06.html"><span class="toc-num">6</span><span>複合系とエンタングルメント</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch06.html#sec:06-tensor"><span class="toc-num">6.1</span><span>テンソル積</span></a></li>
+<li><a href="ch06.html#sec:06-entanglement"><span class="toc-num">6.2</span><span>積状態とエンタングルした状態</span></a></li>
+<li><a href="ch06.html#sec:06-local-measurement"><span class="toc-num">6.3</span><span>部分系の測定</span></a></li>
+<li><a href="ch06.html#sec:06-reduced"><span class="toc-num">6.4</span><span>部分系の状態：縮約密度演算子</span></a></li>
+<li><a href="ch06.html#sec:06-improper"><span class="toc-num">6.5</span><span>真の混合と見かけの混合</span></a></li>
+<li><a href="ch06.html#sec:06-no-signaling"><span class="toc-num">6.6</span><span>信号不可能性</span></a></li>
+<li><a href="ch06.html#sec:06-summary"><span class="toc-num">6.7</span><span>第II部のまとめ</span></a></li>
+<li><a href="ch06.html#sec:06-reading"><span class="toc-num">6.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第III部　古典的な説明の限界</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch07.html"><span class="toc-num">7</span><span>EPR の議論とベルの定理</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch07.html#sec:07-epr"><span class="toc-num">7.1</span><span>EPR の議論</span></a></li>
+<li><a href="ch07.html#sec:07-lhv"><span class="toc-num">7.2</span><span>局所的な隠れた変数理論</span></a></li>
+<li><a href="ch07.html#sec:07-chsh"><span class="toc-num">7.3</span><span>CHSH 不等式</span></a></li>
+<li><a href="ch07.html#sec:07-quantum"><span class="toc-num">7.4</span><span>量子力学の予言</span></a></li>
+<li><a href="ch07.html#sec:07-game"><span class="toc-num">7.5</span><span>数式を使わない説明</span></a></li>
+<li><a href="ch07.html#sec:07-experiments"><span class="toc-num">7.6</span><span>実験</span></a></li>
+<li><a href="ch07.html#sec:07-implications"><span class="toc-num">7.7</span><span>何が否定されたのか</span></a></li>
+<li><a href="ch07.html#sec:07-beyond"><span class="toc-num">7.8</span><span>量子力学より強い相関</span></a></li>
+<li><a href="ch07.html#sec:07-summary"><span class="toc-num">7.9</span><span>まとめ</span></a></li>
+<li><a href="ch07.html#sec:07-reading"><span class="toc-num">7.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch08.html"><span class="toc-num">8</span><span>文脈依存性 — コッヘン–シュペッカーの定理</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch08.html#sec:08-question"><span class="toc-num">8.1</span><span>問いの設定</span></a></li>
+<li><a href="ch08.html#sec:08-von-neumann"><span class="toc-num">8.2</span><span>フォン・ノイマンの議論とその弱点</span></a></li>
+<li><a href="ch08.html#sec:08-mermin-square"><span class="toc-num">8.3</span><span>マーミン–ペレスの魔方陣</span></a></li>
+<li><a href="ch08.html#sec:08-meaning"><span class="toc-num">8.4</span><span>文脈依存性の意味</span></a></li>
+<li><a href="ch08.html#sec:08-ks-gleason"><span class="toc-num">8.5</span><span>もとのコッヘン–シュペッカーの定理とグリーソンの定理</span></a></li>
+<li><a href="ch08.html#sec:08-ghz"><span class="toc-num">8.6</span><span>GHZ の議論</span></a></li>
+<li><a href="ch08.html#sec:08-experiments"><span class="toc-num">8.7</span><span>実験と応用</span></a></li>
+<li><a href="ch08.html#sec:08-summary"><span class="toc-num">8.8</span><span>まとめ</span></a></li>
+<li><a href="ch08.html#sec:08-reading"><span class="toc-num">8.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch09.html"><span class="toc-num">9</span><span>量子状態は実在か知識か — PBR 定理</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch09.html#sec:09-two-views"><span class="toc-num">9.1</span><span>状態についての二つの見方</span></a></li>
+<li><a href="ch09.html#sec:09-toy"><span class="toc-num">9.2</span><span>スペッケンズのトイモデル</span></a></li>
+<li><a href="ch09.html#sec:09-ontological"><span class="toc-num">9.3</span><span>存在論的モデル</span></a></li>
+<li><a href="ch09.html#sec:09-ks-model"><span class="toc-num">9.4</span><span>量子ビットの ψ認識的モデル</span></a></li>
+<li><a href="ch09.html#sec:09-pbr"><span class="toc-num">9.5</span><span>PBR 定理</span></a></li>
+<li><a href="ch09.html#sec:09-implications"><span class="toc-num">9.6</span><span>PBR 定理の意味と限界</span></a></li>
+<li><a href="ch09.html#sec:09-summary"><span class="toc-num">9.7</span><span>まとめ</span></a></li>
+<li><a href="ch09.html#sec:09-reading"><span class="toc-num">9.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch10.html"><span class="toc-num">10</span><span>情報理論から見た量子力学</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch10.html#sec:10-classical-info"><span class="toc-num">10.1</span><span>古典情報理論の最小限</span></a></li>
+<li><a href="ch10.html#sec:10-qubit-vs-bit"><span class="toc-num">10.2</span><span>量子ビットは何ビットを運ぶか</span></a></li>
+<li><a href="ch10.html#sec:10-no-cloning"><span class="toc-num">10.3</span><span>複製不可能定理</span></a></li>
+<li><a href="ch10.html#sec:10-entanglement-resource"><span class="toc-num">10.4</span><span>資源としてのエンタングルメント</span></a></li>
+<li><a href="ch10.html#sec:10-entropy"><span class="toc-num">10.5</span><span>フォン・ノイマンエントロピーと負の条件付きエントロピー</span></a></li>
+<li><a href="ch10.html#sec:10-gpt"><span class="toc-num">10.6</span><span>一般確率論から見た量子力学</span></a></li>
+<li><a href="ch10.html#sec:10-what-is-quantum"><span class="toc-num">10.7</span><span>量子力学に特有の構造は何か</span></a></li>
+<li><a href="ch10.html#sec:10-summary"><span class="toc-num">10.8</span><span>まとめ</span></a></li>
+<li><a href="ch10.html#sec:10-reading"><span class="toc-num">10.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第IV部　測定とは何か</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch11.html"><span class="toc-num">11</span><span>測定過程の量子力学 — 測定理論とハイゼンベルク切断</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch11.html#sec:11-open-box"><span class="toc-num">11.1</span><span>箱を開ける</span></a></li>
+<li><a href="ch11.html#sec:11-von-neumann"><span class="toc-num">11.2</span><span>フォン・ノイマンの測定模型</span></a></li>
+<li><a href="ch11.html#sec:11-chain"><span class="toc-num">11.3</span><span>フォン・ノイマン連鎖と切断の移動</span></a></li>
+<li><a href="ch11.html#sec:11-which-path"><span class="toc-num">11.4</span><span>経路情報と干渉</span></a></li>
+<li><a href="ch11.html#sec:11-general"><span class="toc-num">11.5</span><span>一般の測定</span></a></li>
+<li><a href="ch11.html#sec:11-what-is-measurement"><span class="toc-num">11.6</span><span>測定とは何か：操作的な答え</span></a></li>
+<li><a href="ch11.html#sec:11-error-disturbance"><span class="toc-num">11.7</span><span>コラム：三つの「不確定性」</span></a></li>
+<li><a href="ch11.html#sec:11-summary"><span class="toc-num">11.8</span><span>まとめ</span></a></li>
+<li><a href="ch11.html#sec:11-reading"><span class="toc-num">11.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch12.html"><span class="toc-num">12</span><span>観測問題</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch12.html#sec:12-two-laws"><span class="toc-num">12.1</span><span>二つの時間発展</span></a></li>
+<li><a href="ch12.html#sec:12-statement"><span class="toc-num">12.2</span><span>問題の定式化</span></a></li>
+<li><a href="ch12.html#sec:12-cat-friend"><span class="toc-num">12.3</span><span>シュレーディンガーの猫とウィグナーの友人</span></a></li>
+<li><a href="ch12.html#sec:12-non-solutions"><span class="toc-num">12.4</span><span>解決にならない応答</span></a></li>
+<li><a href="ch12.html#sec:12-three-problems"><span class="toc-num">12.5</span><span>問題の分解</span></a></li>
+<li><a href="ch12.html#sec:12-exits"><span class="toc-num">12.6</span><span>三つの出口</span></a></li>
+<li><a href="ch12.html#sec:12-summary"><span class="toc-num">12.7</span><span>まとめ</span></a></li>
+<li><a href="ch12.html#sec:12-reading"><span class="toc-num">12.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch13.html"><span class="toc-num">13</span><span>デコヒーレンス</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch13.html#sec:13-idea"><span class="toc-num">13.1</span><span>基本的な考え</span></a></li>
+<li><a href="ch13.html#sec:13-model"><span class="toc-num">13.2</span><span>最小模型</span></a></li>
+<li><a href="ch13.html#sec:13-timescales"><span class="toc-num">13.3</span><span>どれくらい速いか</span></a></li>
+<li><a href="ch13.html#sec:13-pointer"><span class="toc-num">13.4</span><span>指針基底の選択</span></a></li>
+<li><a href="ch13.html#sec:13-experiments"><span class="toc-num">13.5</span><span>実験</span></a></li>
+<li><a href="ch13.html#sec:13-solves"><span class="toc-num">13.6</span><span>デコヒーレンスが解決すること・しないこと</span></a></li>
+<li><a href="ch13.html#sec:13-darwinism"><span class="toc-num">13.7</span><span>コラム：量子ダーウィニズムと客観性</span></a></li>
+<li><a href="ch13.html#sec:13-macrorealism"><span class="toc-num">13.8</span><span>コラム：巨視的実在論の検証</span></a></li>
+<li><a href="ch13.html#sec:13-summary"><span class="toc-num">13.9</span><span>まとめ</span></a></li>
+<li><a href="ch13.html#sec:13-reading"><span class="toc-num">13.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第V部　解釈</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch14.html"><span class="toc-num">14</span><span>コペンハーゲン解釈</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch14.html#sec:14-what"><span class="toc-num">14.1</span><span>「コペンハーゲン解釈」という語は何を指すか</span></a></li>
+<li><a href="ch14.html#sec:14-core"><span class="toc-num">14.2</span><span>共通の核</span></a></li>
+<li><a href="ch14.html#sec:14-bohr"><span class="toc-num">14.3</span><span>ボーアの考え方</span></a></li>
+<li><a href="ch14.html#sec:14-cut"><span class="toc-num">14.4</span><span>ハイゼンベルク切断</span></a></li>
+<li><a href="ch14.html#sec:14-collapse"><span class="toc-num">14.5</span><span>状態の収縮の読み方</span></a></li>
+<li><a href="ch14.html#sec:14-responses"><span class="toc-num">14.6</span><span>三つ組・不可能性定理・試金石への応答</span></a></li>
+<li><a href="ch14.html#sec:14-criticism"><span class="toc-num">14.7</span><span>批判と擁護</span></a></li>
+<li><a href="ch14.html#sec:14-variants"><span class="toc-num">14.8</span><span>周辺の立場</span></a></li>
+<li><a href="ch14.html#sec:14-summary"><span class="toc-num">14.9</span><span>まとめ</span></a></li>
+<li><a href="ch14.html#sec:14-reading"><span class="toc-num">14.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch15.html"><span class="toc-num">15</span><span>実在論的な解釈 — 多世界・ボーム力学・客観的収縮</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch15.html#sec:15-overview"><span class="toc-num">15.1</span><span>三つの出口の再確認</span></a></li>
+<li><a href="ch15.html#sec:15-everett"><span class="toc-num">15.2</span><span>多世界解釈</span></a></li>
+<li><a href="ch15.html#sec:15-bohm"><span class="toc-num">15.3</span><span>ボーム力学</span></a></li>
+<li><a href="ch15.html#sec:15-collapse"><span class="toc-num">15.4</span><span>客観的収縮理論</span></a></li>
+<li><a href="ch15.html#sec:15-comparison"><span class="toc-num">15.5</span><span>三者の比較</span></a></li>
+<li><a href="ch15.html#sec:15-summary"><span class="toc-num">15.6</span><span>まとめ</span></a></li>
+<li><a href="ch15.html#sec:15-reading"><span class="toc-num">15.7</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch16.html"><span class="toc-num">16</span><span>認識論的・関係論的な解釈と拡張されたウィグナーの友人</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch16.html#sec:16-overview"><span class="toc-num">16.1</span><span>もう一つの方向</span></a></li>
+<li><a href="ch16.html#sec:16-qbism"><span class="toc-num">16.2</span><span>QBism</span></a></li>
+<li><a href="ch16.html#sec:16-rqm"><span class="toc-num">16.3</span><span>関係的量子力学</span></a></li>
+<li><a href="ch16.html#sec:16-others"><span class="toc-num">16.4</span><span>その他の立場</span></a></li>
+<li><a href="ch16.html#sec:16-fr"><span class="toc-num">16.5</span><span>フラウヒガー–レナーの議論</span></a></li>
+<li><a href="ch16.html#sec:16-lf"><span class="toc-num">16.6</span><span>局所的友好性の定理</span></a></li>
+<li><a href="ch16.html#sec:16-status"><span class="toc-num">16.7</span><span>現在の論点</span></a></li>
+<li><a href="ch16.html#sec:16-summary"><span class="toc-num">16.8</span><span>まとめ</span></a></li>
+<li><a href="ch16.html#sec:16-reading"><span class="toc-num">16.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch17.html"><span class="toc-num">17</span><span>総括 — 合意と論争の地図</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch17.html#sec:17-story"><span class="toc-num">17.1</span><span>本書の道筋の再確認</span></a></li>
+<li><a href="ch17.html#sec:17-consensus"><span class="toc-num">17.2</span><span>合意されていること</span></a></li>
+<li><a href="ch17.html#sec:17-controversy"><span class="toc-num">17.3</span><span>論争が続いていること</span></a></li>
+<li><a href="ch17.html#sec:17-table"><span class="toc-num">17.4</span><span>解釈の比較表</span></a></li>
+<li><a href="ch17.html#sec:17-surveys"><span class="toc-num">17.5</span><span>物理学者は何を考えているか</span></a></li>
+<li><a href="ch17.html#sec:17-frontier"><span class="toc-num">17.6</span><span>実験の最前線</span></a></li>
+<li><a href="ch17.html#sec:17-explain"><span class="toc-num">17.7</span><span>量子力学を知らない人に説明する</span></a></li>
+<li><a href="ch17.html#sec:17-misconceptions"><span class="toc-num">17.8</span><span>よくある誤解の一覧</span></a></li>
+<li><a href="ch17.html#sec:17-next"><span class="toc-num">17.9</span><span>この先へ</span></a></li>
+<li><a href="ch17.html#sec:17-reading"><span class="toc-num">17.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">付録</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="appA.html"><span class="toc-num">A</span><span>数学の準備</span></a></div>
+<ul class="toc-sections">
+<li><a href="appA.html#sec:A-complex"><span class="toc-num">A.1</span><span>複素数</span></a></li>
+<li><a href="appA.html#sec:A-vector"><span class="toc-num">A.2</span><span>複素ベクトル空間と内積</span></a></li>
+<li><a href="appA.html#sec:A-operator"><span class="toc-num">A.3</span><span>線形演算子</span></a></li>
+<li><a href="appA.html#sec:A-trace"><span class="toc-num">A.4</span><span>トレース・テンソル積・部分トレース</span></a></li>
+<li><a href="appA.html#sec:A-probability"><span class="toc-num">A.5</span><span>確率</span></a></li>
+<li><a href="appA.html#sec:A-infinite"><span class="toc-num">A.6</span><span>無限次元の場合</span></a></li>
+<li><a href="appA.html#sec:A-pauli"><span class="toc-num">A.7</span><span>パウリ行列の公式集</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="appB.html"><span class="toc-num">B</span><span>記号表と用語集</span></a></div>
+<ul class="toc-sections">
+<li><a href="appB.html#sec:B-notation"><span class="toc-num">B.1</span><span>記号表</span></a></li>
+<li><a href="appB.html#sec:B-labels"><span class="toc-num">B.2</span><span>通し記号の一覧</span></a></li>
+<li><a href="appB.html#sec:B-glossary"><span class="toc-num">B.3</span><span>用語集</span></a></li>
+<li><a href="appB.html#sec:B-names"><span class="toc-num">B.4</span><span>人名の表記</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="appC.html"><span class="toc-num">C</span><span>文献案内</span></a></div>
+<ul class="toc-sections">
+<li><a href="appC.html#sec:C-howto"><span class="toc-num">C.1</span><span>読み進め方</span></a></li>
+<li><a href="appC.html#sec:C-textbooks"><span class="toc-num">C.2</span><span>教科書</span></a></li>
+<li><a href="appC.html#sec:C-reviews"><span class="toc-num">C.3</span><span>総説と講義ノート</span></a></li>
+<li><a href="appC.html#sec:C-originals"><span class="toc-num">C.4</span><span>原論文</span></a></li>
+<li><a href="appC.html#sec:C-bibliography"><span class="toc-num">C.5</span><span>全章の文献リスト</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-extra-group"><ul>
+<li class="toc-extra"><a href="references.html">参考文献</a></li>
+<li class="toc-extra current"><a href="terms.html">定義・定理の索引</a></li>
+</ul></li></ul>
+</nav>
+<div class="sidebar-backdrop"></div>
+<div class="main-wrap">
+<main class="content">
+<article class="chapter" id="terms">
+<header class="chapter-head"><h1>定義・定理の索引</h1></header>
+<p>本書に現れる要請・定義・定理・例の一覧である。番号をたどって本文の該当箇所へ移動できる。</p>
+<input class="termfilter" type="search" placeholder="絞り込み（例：密度、3.2）" aria-label="索引の絞り込み">
+<h2>要請</h2>
+<ul class="termlist">
+<li><span class="term-num">要請 1</span><a href="ch03.html#post:1">状態</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">要請 2</span><a href="ch03.html#post:2">測定結果の確率（ボルンの規則：基底による測定）</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">要請 3</span><a href="ch03.html#post:3">測定後の状態（射影仮説：基底による測定）</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">要請 4</span><a href="ch03.html#post:4">時間発展（ユニタリ発展）</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">要請 2</span><a href="ch04.html#post:2-general">測定結果の確率（一般形）</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">要請 3</span><a href="ch04.html#post:3-general">測定後の状態（一般形）</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">要請 5</span><a href="ch06.html#post:5">複合系</a><span class="term-where">第6章</span></li>
+</ul>
+<h2>定義</h2>
+<ul class="termlist">
+<li><span class="term-num">定義 1.1</span><a href="ch01.html#def:01-operational">準備・測定・測定結果</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.2</span><a href="ch01.html#def:01-state">状態（操作的な定義）</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.3</span><a href="ch01.html#def:01-classical-state">古典力学の状態</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.4</span><a href="ch01.html#def:01-classical-observable">古典力学の物理量</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.5</span><a href="ch01.html#def:01-poisson">ポアソン括弧</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.6</span><a href="ch01.html#def:01-statistical-state">統計的状態</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.7</span><a href="ch01.html#def:01-pure-mixed">純粋状態と混合状態（古典）</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.8</span><a href="ch01.html#def:01-joint">同時分布・周辺分布・相関</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 1.9</span><a href="ch01.html#def:01-bit">ビット</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">定義 2.1</span><a href="ch02.html#def:02-distinguishable">経路を区別できる</a><span class="term-where">第2章</span></li>
+<li><span class="term-num">定義 4.1</span><a href="ch04.html#def:04-observable">物理量</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定義 5.1</span><a href="ch05.html#def:05-density">密度演算子</a><span class="term-where">第5章</span></li>
+<li><span class="term-num">定義 5.2</span><a href="ch05.html#def:05-positive">半正定値</a><span class="term-where">第5章</span></li>
+<li><span class="term-num">定義 5.3</span><a href="ch05.html#def:05-pure-mixed">純粋状態と混合状態</a><span class="term-where">第5章</span></li>
+<li><span class="term-num">定義 6.1</span><a href="ch06.html#def:06-entangled">積状態とエンタングルした状態</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定義 6.2</span><a href="ch06.html#def:06-separable">分離可能な状態</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定義 6.3</span><a href="ch06.html#def:06-partial-trace">部分トレースと縮約密度演算子</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定義 6.4</span><a href="ch06.html#def:06-improper">真の混合と見かけの混合</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定義 7.1</span><a href="ch07.html#def:07-hidden">隠れた変数</a><span class="term-where">第7章</span></li>
+<li><span class="term-num">定義 7.2</span><a href="ch07.html#def:07-lhv">局所的な隠れた変数理論</a><span class="term-where">第7章</span></li>
+<li><span class="term-num">定義 8.1</span><a href="ch08.html#def:08-context">文脈</a><span class="term-where">第8章</span></li>
+<li><span class="term-num">定義 8.2</span><a href="ch08.html#def:08-contextuality">文脈依存性</a><span class="term-where">第8章</span></li>
+<li><span class="term-num">定義 9.1</span><a href="ch09.html#def:09-ontic-epistemic">存在的状態と認識的状態</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">定義 9.2</span><a href="ch09.html#def:09-knowledge-balance">知識均衡原理</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">定義 9.3</span><a href="ch09.html#def:09-ontological-model">存在論的モデル</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">定義 9.4</span><a href="ch09.html#def:09-psi-ontic">ψ存在的モデルと ψ認識的モデル</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">定義 10.1</span><a href="ch10.html#def:10-shannon">シャノンエントロピー</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">定義 10.2</span><a href="ch10.html#def:10-conditional">条件付きエントロピーと相互情報量</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">定義 10.3</span><a href="ch10.html#def:10-von-neumann">フォン・ノイマンエントロピー</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">定義 11.1</span><a href="ch11.html#def:11-good-measurement">理想的な測定相互作用</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">定義 11.2</span><a href="ch11.html#def:11-cut">ハイゼンベルク切断</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">定義 11.3</span><a href="ch11.html#def:11-povm">測定演算子と POVM</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">定義 12.1</span><a href="ch12.html#def:12-measurement-problem">観測問題</a><span class="term-where">第12章</span></li>
+<li><span class="term-num">定義 13.1</span><a href="ch13.html#def:13-decoherence">デコヒーレンス</a><span class="term-where">第13章</span></li>
+<li><span class="term-num">定義 13.2</span><a href="ch13.html#def:13-pointer">指針状態（環境に対する）</a><span class="term-where">第13章</span></li>
+<li><span class="term-num">定義 14.1</span><a href="ch14.html#def:14-copenhagen">コペンハーゲン解釈（本書での定義）</a><span class="term-where">第14章</span></li>
+<li><span class="term-num">定義 14.2</span><a href="ch14.html#def:14-complementarity">相補性</a><span class="term-where">第14章</span></li>
+<li><span class="term-num">定義 14.3</span><a href="ch14.html#def:14-distinguishability">経路の識別可能性</a><span class="term-where">第14章</span></li>
+<li><span class="term-num">定義 15.1</span><a href="ch15.html#def:15-everett">多世界解釈</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">定義 15.2</span><a href="ch15.html#def:15-bohm">ボーム力学（1 粒子・1 次元）</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">定義 15.3</span><a href="ch15.html#def:15-grw">GRW 理論（1 次元で述べる）</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">定義 16.1</span><a href="ch16.html#def:16-subjective">主観的確率（賭けによる定義）</a><span class="term-where">第16章</span></li>
+<li><span class="term-num">定義 16.2</span><a href="ch16.html#def:16-lf-assumptions">局所的友好性の仮定</a><span class="term-where">第16章</span></li>
+<li><span class="term-num">定義 A.1</span><a href="appA.html#def:A-complex">複素数・複素共役・絶対値</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.2</span><a href="appA.html#def:A-vector-space">複素ベクトル空間</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.3</span><a href="appA.html#def:A-inner">内積・ノルム・直交</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.4</span><a href="appA.html#def:A-onb">正規直交基底</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.5</span><a href="appA.html#def:A-linear">線形演算子と行列要素</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.6</span><a href="appA.html#def:A-dagger">エルミート共役</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.7</span><a href="appA.html#def:A-special">エルミート・ユニタリ・射影・半正定値</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.8</span><a href="appA.html#def:A-eigen">固有値と固有ベクトル</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.9</span><a href="appA.html#def:A-function">エルミート演算子の関数</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.10</span><a href="appA.html#def:A-trace">トレース</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.11</span><a href="appA.html#def:A-tensor">テンソル積（クロネッカー積）</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.12</span><a href="appA.html#def:A-partial-trace">部分トレース</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.13</span><a href="appA.html#def:A-probability">標本空間・確率変数・同時分布</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定義 A.14</span><a href="appA.html#def:A-delta">ディラックのデルタ関数</a><span class="term-where">付録A</span></li>
+</ul>
+<h2>定理</h2>
+<ul class="termlist">
+<li><span class="term-num">定理 3.1</span><a href="ch03.html#thm:03-sum">確率の和は 1</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">定理 3.2</span><a href="ch03.html#thm:03-norm-unitary">ノルムを保つ線形演算子はユニタリである</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">定理 4.1</span><a href="ch04.html#thm:04-spectral">スペクトル分解</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定理 4.2</span><a href="ch04.html#thm:04-eigen-certain">測定結果が確定する条件</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定理 4.3</span><a href="ch04.html#thm:04-commuting">可換なエルミート演算子の同時固有基底</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定理 4.4</span><a href="ch04.html#thm:04-no-joint-eigen">σz と σx の同時固有状態は存在しない</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定理 4.5</span><a href="ch04.html#thm:04-qubit-noncommuting">量子ビットでは、非可換な物理量は同時固有状態を持たない</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定理 4.6</span><a href="ch04.html#thm:04-cauchy-schwarz">コーシー–シュワルツの不等式</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定理 4.7</span><a href="ch04.html#thm:04-robertson">ロバートソンの不等式</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">定理 5.1</span><a href="ch05.html#thm:05-trace-cyclic">トレースの巡回性</a><span class="term-where">第5章</span></li>
+<li><span class="term-num">定理 5.2</span><a href="ch05.html#thm:05-converse">密度演算子の特徴づけ</a><span class="term-where">第5章</span></li>
+<li><span class="term-num">定理 5.3</span><a href="ch05.html#thm:05-purity">純粋状態の判定</a><span class="term-where">第5章</span></li>
+<li><span class="term-num">定理 6.1</span><a href="ch06.html#thm:06-product-test">2 量子ビットの積状態の判定</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定理 6.2</span><a href="ch06.html#thm:06-separable-bound">分離可能な状態の相関の上限</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定理 6.3</span><a href="ch06.html#thm:06-schmidt">シュミット分解</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定理 6.4</span><a href="ch06.html#thm:06-product-pure">積状態と縮約状態の純粋性</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定理 6.5</span><a href="ch06.html#thm:06-purification">純粋化</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定理 6.6</span><a href="ch06.html#thm:06-no-signaling">信号不可能性</a><span class="term-where">第6章</span></li>
+<li><span class="term-num">定理 7.1</span><a href="ch07.html#thm:07-chsh">CHSH 不等式</a><span class="term-where">第7章</span></li>
+<li><span class="term-num">定理 7.2</span><a href="ch07.html#thm:07-tsirelson">ツィレルソン限界</a><span class="term-where">第7章</span></li>
+<li><span class="term-num">定理 8.1</span><a href="ch08.html#thm:08-square">魔方陣による非文脈的な値の割り当ての不可能性</a><span class="term-where">第8章</span></li>
+<li><span class="term-num">定理 8.2</span><a href="ch08.html#thm:08-ks">コッヘン–シュペッカーの定理</a><span class="term-where">第8章</span></li>
+<li><span class="term-num">定理 8.3</span><a href="ch08.html#thm:08-gleason">グリーソンの定理</a><span class="term-where">第8章</span></li>
+<li><span class="term-num">定理 9.1</span><a href="ch09.html#thm:09-toy-no-cloning">トイモデルの複製不可能性</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">定理 9.2</span><a href="ch09.html#thm:09-ks">コッヘン–シュペッカー模型はボルンの規則を再現する</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">定理 9.3</span><a href="ch09.html#thm:09-pbr">PBR 定理</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">定理 10.1</span><a href="ch10.html#thm:10-source-coding">情報源符号化定理（主張のみ）</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">定理 10.2</span><a href="ch10.html#thm:10-nonorthogonal">直交しない状態の識別</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">定理 10.3</span><a href="ch10.html#thm:10-no-cloning">複製不可能定理</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">定理 11.1</span><a href="ch11.html#thm:11-unitary-extension">正規直交な組を移す対応はユニタリ演算子に拡張できる</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">定理 11.2</span><a href="ch11.html#thm:11-linearity">ユニタリな相互作用は一つの結果を選べない</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">定理 11.3</span><a href="ch11.html#thm:11-cut">切断の移動可能性</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">定理 11.4</span><a href="ch11.html#thm:11-indirect">間接測定模型から得られる測定演算子</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">定理 12.1</span><a href="ch12.html#thm:12-trilemma">三つ組の不整合</a><span class="term-where">第12章</span></li>
+<li><span class="term-num">定理 13.1</span><a href="ch13.html#thm:13-pointer">相互作用と可換な物理量の固有状態は安定である</a><span class="term-where">第13章</span></li>
+<li><span class="term-num">定理 15.1</span><a href="ch15.html#thm:15-equivariance">同変性</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">定理 16.1</span><a href="ch16.html#thm:16-lf">局所的友好性の定理（各側 2 設定の場合）</a><span class="term-where">第16章</span></li>
+<li><span class="term-num">定理 A.1</span><a href="appA.html#thm:A-completeness">展開係数と完全性関係</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.2</span><a href="appA.html#thm:A-gram-schmidt">正規直交基底の存在</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.3</span><a href="appA.html#thm:A-dagger">エルミート共役の性質</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.4</span><a href="appA.html#thm:A-special">四種類の演算子の基本的な性質</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.5</span><a href="appA.html#thm:A-hermitian-eigen">エルミート演算子の固有値と固有ベクトル</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.6</span><a href="appA.html#thm:A-spectral">スペクトル分解（一般の次元）</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.7</span><a href="appA.html#thm:A-eigenspace">固有空間と、その射影演算子の一意性</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.8</span><a href="appA.html#thm:A-spectral-cor">スペクトル分解からの帰結</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.9</span><a href="appA.html#thm:A-simultaneous">可換なエルミート演算子の同時固有基底（一般の次元）</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.10</span><a href="appA.html#thm:A-exp-involution">2 乗が恒等演算子になる演算子の指数関数</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.11</span><a href="appA.html#thm:A-trace">トレースの性質</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.12</span><a href="appA.html#thm:A-tensor">テンソル積の性質</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.13</span><a href="appA.html#thm:A-partial-trace">部分トレースの性質</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.14</span><a href="appA.html#thm:A-schmidt">シュミット分解（一般の次元）</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.15</span><a href="appA.html#thm:A-probability">期待値と分散の性質</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.16</span><a href="appA.html#thm:A-no-finite-ccr">正準交換関係は有限次元では成り立たない</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.17</span><a href="appA.html#thm:A-pauli-product">パウリ行列の積</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.18</span><a href="appA.html#thm:A-pauli-expansion">パウリ行列による展開</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">定理 A.19</span><a href="appA.html#thm:A-pauli-rotation">ブロッホベクトルの回転</a><span class="term-where">付録A</span></li>
+</ul>
+<h2>例</h2>
+<ul class="termlist">
+<li><span class="term-num">例 1.1</span><a href="ch01.html#ex:01-slope">斜面を転がる球</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">例 1.2</span><a href="ch01.html#ex:01-coin">コイン投げ</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">例 1.3</span><a href="ch01.html#ex:01-oscillator">1 次元調和振動子の相空間</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">例 1.4</span><a href="ch01.html#ex:01-pointer">古典的な測定の模型</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">例 1.5</span><a href="ch01.html#ex:01-two-speeds">初速が 2 通りの球</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">例 1.6</span><a href="ch01.html#ex:01-simplex">2 状態系と 3 状態系の状態空間</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">例 1.7</span><a href="ch01.html#ex:01-gloves">手袋の例</a><span class="term-where">第1章</span></li>
+<li><span class="term-num">例 3.1</span><a href="ch03.html#ex:03-inner">内積の計算</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">例 3.2</span><a href="ch03.html#ex:03-born">3 種類の SG 装置による測定</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">例 3.3</span><a href="ch03.html#ex:03-sg-sequence">逐次 SG 実験の計算</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">例 3.4</span><a href="ch03.html#ex:03-cos2">さまざまな角度での確率</a><span class="term-where">第3章</span></li>
+<li><span class="term-num">例 4.1</span><a href="ch04.html#ex:04-spectral">2×2 エルミート行列のスペクトル分解</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">例 4.2</span><a href="ch04.html#ex:04-expval">期待値と標準偏差の計算</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">例 4.3</span><a href="ch04.html#ex:04-order">測定の順序で同時分布が変わる</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">例 4.4</span><a href="ch04.html#ex:04-sum">σx+σz の値は σx と σz の値の和にならない</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">例 4.5</span><a href="ch04.html#ex:04-de-broglie">ド・ブロイ波長の大きさ</a><span class="term-where">第4章</span></li>
+<li><span class="term-num">例 7.1</span><a href="ch07.html#ex:07-glove">手袋の例は局所的な隠れた変数理論である</a><span class="term-where">第7章</span></li>
+<li><span class="term-num">例 7.2</span><a href="ch07.html#ex:07-two-glove">2 方向の指示書：一重項状態の 4 つの相関を再現する</a><span class="term-where">第7章</span></li>
+<li><span class="term-num">例 7.3</span><a href="ch07.html#ex:07-bell-model">ベルの模型</a><span class="term-where">第7章</span></li>
+<li><span class="term-num">例 9.1</span><a href="ch09.html#ex:09-zero-plus"><span class="math inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mn>0</mn><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\ket0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord">0</span><span class="mclose">⟩</span></span></span></span></span> と <span class="math inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mo>+</mo><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\ket+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord">+</span><span class="mclose">⟩</span></span></span></span></span> は確実には区別できない</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">例 9.2</span><a href="ch09.html#ex:09-toy-field">干渉計を再現する古典的な場の模型</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">例 9.3</span><a href="ch09.html#ex:09-trivial">量子状態そのものを存在的状態とするモデル</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">例 9.4</span><a href="ch09.html#ex:09-ks">コッヘン–シュペッカー模型</a><span class="term-where">第9章</span></li>
+<li><span class="term-num">例 10.1</span><a href="ch10.html#ex:10-code">4 つの記号の符号化</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">例 10.2</span><a href="ch10.html#ex:10-gloves-entropy">手袋の例のエントロピー</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">例 10.3</span><a href="ch10.html#ex:10-helstrom"><span class="math inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mn>0</mn><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\ket0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord">0</span><span class="mclose">⟩</span></span></span></span></span> と <span class="math inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">∣</mo><mo>+</mo><mo stretchy="false">⟩</mo></mrow><annotation encoding="application/x-tex">\ket+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">∣</span><span class="mord">+</span><span class="mclose">⟩</span></span></span></span></span> の最適な識別</a><span class="term-where">第10章</span></li>
+<li><span class="term-num">例 11.1</span><a href="ch11.html#ex:11-chain-numeric">3 段の連鎖</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">例 11.2</span><a href="ch11.html#ex:11-weak">強さを調節できる測定</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">例 11.3</span><a href="ch11.html#ex:11-discrimination">3 つの結果を持つ POVM による誤りのない識別</a><span class="term-where">第11章</span></li>
+<li><span class="term-num">例 12.1</span><a href="ch12.html#ex:12-wigner">重ね合わせと混合を区別する W の測定</a><span class="term-where">第12章</span></li>
+<li><span class="term-num">例 14.1</span><a href="ch14.html#ex:14-dv">部分的な記録での識別可能性と明瞭度</a><span class="term-where">第14章</span></li>
+<li><span class="term-num">例 14.2</span><a href="ch14.html#ex:14-sg-cuts">SG の連鎖での三つの切断</a><span class="term-where">第14章</span></li>
+<li><span class="term-num">例 14.3</span><a href="ch14.html#ex:14-recombine">SG の再合流実験で切断を誤った位置に置く</a><span class="term-where">第14章</span></li>
+<li><span class="term-num">例 15.1</span><a href="ch15.html#ex:15-branch-count">分岐を数えるとボルンの規則にならない</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">例 15.2</span><a href="ch15.html#ex:15-gauss">自由なガウス波束のボーム軌道</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">例 15.3</span><a href="ch15.html#ex:15-double-slit">二重スリットのボーム軌道（数値計算）</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">例 15.4</span><a href="ch15.html#ex:15-sg-context">SG 装置のボーム模型と、磁場を反転した装置</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">例 15.5</span><a href="ch15.html#ex:15-grw-one">1 個の粒子の局在化</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">例 15.6</span><a href="ch15.html#ex:15-grw-two">2 粒子の指針の局在化</a><span class="term-where">第15章</span></li>
+<li><span class="term-num">例 A.1</span><a href="appA.html#ex:A-complex">複素数の計算</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.2</span><a href="appA.html#ex:A-vector">内積と直交化の計算</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.3</span><a href="appA.html#ex:A-special">2×2 行列での例</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.4</span><a href="appA.html#ex:A-degenerate">縮退のあるスペクトル分解</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.5</span><a href="appA.html#ex:A-simultaneous">同時固有基底の例</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.6</span><a href="appA.html#ex:A-rotation">パウリ行列の指数関数</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.7</span><a href="appA.html#ex:A-tensor">テンソル積の計算</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.8</span><a href="appA.html#ex:A-partial-trace">ベル状態の部分トレース</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.9</span><a href="appA.html#ex:A-schmidt">シュミット分解の計算</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.10</span><a href="appA.html#ex:A-dice">さいころ</a><span class="term-where">付録A</span></li>
+<li><span class="term-num">例 A.11</span><a href="appA.html#ex:A-discretized">離散化した位置と運動量</a><span class="term-where">付録A</span></li>
+</ul>
+</article>
+<nav class="prevnext" aria-label="前後のページ">
+<a class="prev" href="references.html"><span class="dir">← 前へ</span>参考文献</a>
+</nav>
+</main>
+
+</div>
+</div>
+<script>window.QI_CONFIG={"single": false, "searchIndex": "assets/search-index.js"};</script>
+<script src="assets/book.js" defer></script>
+</body>
+</html>

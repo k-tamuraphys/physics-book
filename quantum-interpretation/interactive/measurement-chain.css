@@ -1,0 +1,357 @@
+/* フォン・ノイマン連鎖と三通りの切断の位置（図 fig:11-chain）。
+   色は静止図と同じ：青＝量子的に記述する部分、灰＝箱として扱う部分、赤い破線＝切断。
+   暗いテーマでは、暗い背景で見分けやすい段階（同じ色相）に替える。文字は本文の文字色で書く。 */
+.qi-measurement-chain {
+  --qn-blue: #2a78d6;
+  --qn-fill-blue: #cde2fb;
+  --qn-gray: #8a8985;
+  --qn-fill-gray: #f0efec;
+  --qn-red: #e34948;
+  --qn-surface: var(--surface, #fff);
+  --qn-math: KaTeX_Main, "Times New Roman", var(--font-ui, sans-serif);
+  --qn-mathit: KaTeX_Math, KaTeX_Main, "Times New Roman", serif;
+  margin: 0 auto;
+  padding: 0.7rem 0.8rem 0.8rem;
+  border: 1px solid var(--border, #e2e0d9);
+  border-radius: 0.4rem;
+  background: var(--qn-surface);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+:root[data-theme="dark"] .qi-measurement-chain {
+  --qn-blue: #3987e5;
+  --qn-fill-blue: rgba(57, 135, 229, 0.22);
+  --qn-gray: #8f8c85;
+  --qn-fill-gray: rgba(143, 140, 133, 0.14);
+  --qn-red: #e66767;
+}
+
+.qi-measurement-chain i {
+  font-family: var(--qn-mathit);
+  font-style: italic;
+}
+.qi-measurement-chain-math {
+  font-family: var(--qn-math);
+}
+/* プライム：KaTeX_Main の ′ は上付きに置く前提の字形なので、小さくして上げる */
+.qi-measurement-chain-prime {
+  display: inline-block;
+  font-family: KaTeX_Main, "Times New Roman", serif;
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: 0.42em;
+}
+.qi-measurement-chain sub,
+.qi-measurement-chain sup {
+  font-size: 0.72em;
+  line-height: 0;
+}
+
+/* ---- スライダー ---- */
+.qi-measurement-chain-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+.qi-measurement-chain-row-name {
+  flex: 0 0 auto;
+  font-size: 1.1em;
+}
+.qi-measurement-chain-row input[type="range"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  accent-color: var(--accent, #1d4f91);
+}
+.qi-measurement-chain-row-value {
+  flex: 0 0 2.6em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.qi-measurement-chain-amp {
+  margin: 0.15rem 0 0.5rem;
+  font-size: 1.04em;
+  font-variant-numeric: tabular-nums;
+}
+.qi-measurement-chain-aside {
+  margin-left: 0.4em;
+  color: var(--text-2, #55534e);
+  white-space: nowrap;
+}
+.qi-measurement-chain input:focus-visible {
+  outline: 2px solid var(--accent, #1d4f91);
+  outline-offset: 2px;
+}
+
+/* ---- 凡例 ---- */
+.qi-measurement-chain-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+}
+.qi-measurement-chain-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+.qi-measurement-chain-swatch {
+  display: inline-block;
+  flex: none;
+  width: 1.2em;
+  height: 0.85em;
+  border: 1.2px solid var(--qn-gray);
+  border-radius: 0.2em;
+  background: var(--qn-fill-gray);
+}
+.qi-measurement-chain-swatch-q {
+  border-color: var(--qn-blue);
+  background: var(--qn-fill-blue);
+}
+.qi-measurement-chain-swatch-cut {
+  width: 0;
+  height: 1.1em;
+  border: 0;
+  border-left: 2px dashed var(--qn-red);
+  border-radius: 0;
+  background: none;
+  margin: 0 0.3em;
+}
+
+/* ---- 3 行の連鎖 ---- */
+.qi-measurement-chain-rows {
+  margin-top: 0.4rem;
+}
+.qi-measurement-chain-chainrow {
+  margin: 0.3rem 0;
+  padding: 0.35rem 0.5rem 0.3rem;
+  border: 1px solid transparent;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+.qi-measurement-chain-chainrow:hover {
+  border-color: var(--border-strong, #c9c6bd);
+}
+.qi-measurement-chain-chainrow.qi-measurement-chain-selected {
+  border-color: var(--text-2, #55534e);
+  background: var(--bg, #fbfaf7);
+}
+.qi-measurement-chain-rowhead {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  cursor: pointer;
+}
+.qi-measurement-chain-rowhead input {
+  margin: 0;
+  accent-color: var(--accent, #1d4f91);
+}
+.qi-measurement-chain-selected .qi-measurement-chain-rowhead {
+  font-weight: 700;
+}
+.qi-measurement-chain-rowbody {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.2rem 1rem;
+  margin-top: 0.55rem;
+}
+.qi-measurement-chain-chain {
+  display: flex;
+  flex: 1 1 19rem;
+  align-items: stretch;
+  min-width: 0;
+  margin-bottom: 1.45rem; /* 「切断」の文字の分 */
+}
+.qi-measurement-chain-box {
+  display: flex;
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  gap: 0 0.3em;
+  min-width: 0;
+  min-height: 2.5rem;
+  padding: 0.15rem 0.2rem;
+  border: 1.3px solid var(--qn-gray);
+  border-radius: 0.4rem;
+  background: var(--qn-fill-gray);
+  font-size: 0.84rem;
+  line-height: 1.3;
+  text-align: center;
+}
+.qi-measurement-chain-box .qi-measurement-chain-math {
+  font-size: 1.12em;
+}
+.qi-measurement-chain-box-q {
+  border-color: var(--qn-blue);
+  background: var(--qn-fill-blue);
+}
+/* 箱と箱の間の矢印 */
+.qi-measurement-chain-gap {
+  position: relative;
+  flex: 0 0 clamp(1rem, 6%, 2.2rem);
+}
+.qi-measurement-chain-gap::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 4px;
+  top: 50%;
+  border-top: 1.3px solid var(--text-2, #55534e);
+  transform: translateY(-50%);
+}
+.qi-measurement-chain-gap::after {
+  content: "";
+  position: absolute;
+  right: 1px;
+  top: 50%;
+  border: 4px solid transparent;
+  border-right: 0;
+  border-left: 7px solid var(--text-2, #55534e);
+  transform: translateY(-50%);
+}
+/* 切断（赤い破線） */
+.qi-measurement-chain-cut {
+  position: absolute;
+  left: 50%;
+  top: -0.45rem;
+  bottom: -0.45rem;
+  width: 0;
+  border-left: 2px dashed var(--qn-red);
+  transform: translateX(-1px);
+  z-index: 1;
+}
+.qi-measurement-chain-cut-label {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  color: var(--text, #23221f);
+  font-size: 0.74rem;
+  line-height: 1.3;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+.qi-measurement-chain-pred {
+  flex: 0 0 auto;
+  min-width: 9.5rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.qi-measurement-chain-pred-label {
+  color: var(--text-2, #55534e);
+  font-size: 0.74rem;
+}
+.qi-measurement-chain-pred-line {
+  white-space: nowrap;
+}
+
+/* ---- 選んだ切断の計算 ---- */
+.qi-measurement-chain-detail {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-measurement-chain-detail-title {
+  font-weight: 700;
+}
+.qi-measurement-chain dl.qi-measurement-chain-dl {
+  display: grid;
+  grid-template-columns: minmax(8.5em, 11.5em) minmax(0, 1fr);
+  gap: 0.35rem 0.9rem;
+  margin: 0.35rem 0 0;
+}
+.qi-measurement-chain dl.qi-measurement-chain-dl dt {
+  margin: 0;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.7;
+}
+.qi-measurement-chain dl.qi-measurement-chain-dl dd {
+  margin: 0;
+  min-width: 0;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.qi-measurement-chain dd .qi-measurement-chain-math {
+  font-size: 1.05em;
+  font-variant-numeric: tabular-nums;
+}
+.qi-measurement-chain-prob {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.7em;
+}
+.qi-measurement-chain-prob-text {
+  flex: 0 0 auto;
+  min-width: 10.2em;
+}
+.qi-measurement-chain-meter {
+  display: block;
+  flex: 1 1 5rem;
+  max-width: 12rem;
+  height: 0.55rem;
+  border-radius: 2px;
+  background: var(--border, #e2e0d9);
+  overflow: hidden;
+}
+.qi-measurement-chain-meter-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--text-2, #55534e);
+}
+
+/* ---- 注意 ---- */
+.qi-measurement-chain-notes {
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+  color: var(--text-2, #55534e);
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+.qi-measurement-chain-notes p {
+  margin: 0;
+  text-indent: 0;
+}
+.qi-measurement-chain-notes p + p {
+  margin-top: 0.3rem;
+}
+
+@media (max-width: 480px) {
+  .qi-measurement-chain {
+    padding: 0.5rem 0.5rem 0.6rem;
+  }
+  .qi-measurement-chain-chainrow {
+    padding: 0.3rem 0.3rem 0.25rem;
+  }
+  .qi-measurement-chain-box {
+    font-size: 0.76rem;
+  }
+  .qi-measurement-chain-gap {
+    flex-basis: 0.95rem;
+  }
+  .qi-measurement-chain-pred {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 0.8em;
+  }
+  .qi-measurement-chain dl.qi-measurement-chain-dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.05rem 0;
+  }
+  .qi-measurement-chain dl.qi-measurement-chain-dl dd {
+    margin-bottom: 0.35rem;
+  }
+}

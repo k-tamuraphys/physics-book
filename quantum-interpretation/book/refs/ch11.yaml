@@ -1,0 +1,224 @@
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+  note: "量子力学の数学的定式化の古典。測定による状態変化（過程 1）とシュレーディンガー方程式による変化（過程 2）を区別した。"
+- key: durr1998
+  label: "Dürr, Nonn & Rempe 1998"
+  authors: "S. Dürr, T. Nonn, G. Rempe"
+  year: 1998
+  title: "Origin of quantum-mechanical complementarity probed by a 'which-way' experiment in an atom interferometer"
+  venue: "Nature 395, 33–37"
+  url: "https://doi.org/10.1038/25653"
+  note: "原子干渉計で、経路を原子の内部状態に記録すると干渉縞が消えることを示した実験。"
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511976667"
+  note: "量子情報の標準的教科書。第 2 章で量子ビットを題材に量子力学の要請を導入する。"
+- key: peres1993
+  label: "Peres 1993"
+  authors: "A. Peres"
+  year: 1993
+  title: "Quantum Theory: Concepts and Methods"
+  venue: "Kluwer Academic Publishers"
+  url: "https://doi.org/10.1007/0-306-47120-5"
+  note: "操作的な立場から書かれた教科書。状態を準備手続きの同値類として扱う。"
+- key: preskill2015
+  label: "Preskill 2015"
+  authors: "J. Preskill"
+  year: 2015
+  title: "Lecture Notes for Ph219/CS219: Quantum Information"
+  venue: "California Institute of Technology"
+  url: "https://www.preskill.caltech.edu/ph219/"
+  note: "密度演算子、ブロッホ球、アンサンブルの解釈を論じた講義ノート。"
+- key: shimizu2004
+  label: "清水 2004"
+  authors: "清水明"
+  year: 2004
+  title: "新版 量子論の基礎 — その本質のやさしい理解のために"
+  venue: "サイエンス社, ISBN 978-4-7819-1062-8"
+  url: "https://www.saiensu.co.jp/search/?isbn=978-4-7819-1062-8&y=2004"
+  note: "要請から量子論を組み立て、ベルの不等式まで扱う学部生向けの教科書。"
+- key: busch2007
+  label: "Busch, Heinonen & Lahti 2007"
+  authors: "P. Busch, T. Heinonen, P. Lahti"
+  year: 2007
+  title: "Heisenberg's uncertainty principle"
+  venue: "Physics Reports 452, 155–176"
+  url: "https://doi.org/10.1016/j.physrep.2007.05.006"
+  note: "不確定性原理の三つの形（分布の幅、同時測定の不正確さ、不正確さと擾乱のトレードオフ）を区別した総説。"
+- key: kennard1927
+  label: "Kennard 1927"
+  authors: "E. H. Kennard"
+  year: 1927
+  title: "Zur Quantenmechanik einfacher Bewegungstypen"
+  venue: "Zeitschrift für Physik 44, 326–352"
+  url: "https://doi.org/10.1007/BF01391200"
+  note: "位置と運動量の標準偏差について Δx Δp ≥ ħ/2 を初めて厳密に証明した。"
+- key: robertson1929
+  label: "Robertson 1929"
+  authors: "H. P. Robertson"
+  year: 1929
+  title: "The Uncertainty Principle"
+  venue: "Physical Review 34, 163–164"
+  url: "https://doi.org/10.1103/PhysRev.34.163"
+  note: "任意の二つの物理量について標準偏差の積の下限を与える不等式を示した。"
+- key: heisenberg1927
+  label: "Heisenberg 1927"
+  authors: "W. Heisenberg"
+  year: 1927
+  title: "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik"
+  venue: "Zeitschrift für Physik 43, 172–198"
+  url: "https://doi.org/10.1007/BF01397280"
+  note: "不確定性原理の原論文。γ線顕微鏡の思考実験による半定量的な議論で、測定の誤差と擾乱の話と状態の幅の話が区別されていない。"
+- key: faye2024
+  label: "Faye 2024"
+  authors: "J. Faye"
+  year: 2024
+  title: "Copenhagen Interpretation of Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（2024 年 5 月 31 日改訂版）"
+  url: "https://plato.stanford.edu/entries/qm-copenhagen/"
+  note: "コペンハーゲン解釈についての事典項目。ボーア、ハイゼンベルク、フォン・ノイマンの切断の扱いの違いに触れている。"
+- key: schlosshauer2011
+  label: "Schlosshauer & Camilleri 2011"
+  authors: "M. Schlosshauer, K. Camilleri"
+  year: 2011
+  title: "What classicality? Decoherence and Bohr's classical concepts"
+  venue: "AIP Conference Proceedings 1327, 26–35（arXiv:1009.4072）"
+  url: "https://doi.org/10.1063/1.3567426"
+  note: "ハイゼンベルク切断の出典（1934〜35 年の講演・論考と EPR への未公刊の応答原稿）と、ボーア・ハイゼンベルク・フォン・ノイマンの切断の考えの違いを整理している。"
+- key: shimizu2002
+  label: "清水 2002"
+  authors: "清水明"
+  year: 2002
+  title: "量子測定の原理とその問題点"
+  venue: "数理科学 No. 469（2002 年 7 月号）、サイエンス社"
+  url: "https://web.archive.org/web/20220814190321/https://as2.c.u-tokyo.ac.jp/archive/MathSci469(2002).pdf"
+  note: "射影仮説の二つの役割、Heisenberg cut の位置の任意性、POVM の導出を論じた解説。"
+- key: schlosshauer2004
+  label: "Schlosshauer 2004"
+  authors: "M. Schlosshauer"
+  year: 2004
+  title: "Decoherence, the measurement problem, and interpretations of quantum mechanics"
+  venue: "Reviews of Modern Physics 76(4), 1267–1305"
+  url: "https://doi.org/10.1103/RevModPhys.76.1267"
+  note: "デコヒーレンスと観測問題の関係を整理した総説。arXiv:quant-ph/0312059。"
+- key: scully1991
+  label: "Scully, Englert & Walther 1991"
+  authors: "M. O. Scully, B.-G. Englert, H. Walther"
+  year: 1991
+  title: "Quantum optical tests of complementarity"
+  venue: "Nature 351, 111–116"
+  url: "https://doi.org/10.1038/351111a0"
+  note: "運動量をほとんど乱さない経路検出器でも干渉が消えることを論じ、相補性を擾乱ではなく経路情報の記録で説明した。"
+- key: scully1982
+  label: "Scully & Drühl 1982"
+  authors: "M. O. Scully, K. Drühl"
+  year: 1982
+  title: "Quantum eraser: A proposed photon correlation experiment concerning observation and \"delayed choice\" in quantum mechanics"
+  venue: "Physical Review A 25, 2208–2213"
+  url: "https://doi.org/10.1103/PhysRevA.25.2208"
+  note: "量子消去の提案。"
+- key: walborn2002
+  label: "Walborn et al. 2002"
+  authors: "S. P. Walborn, M. O. Terra Cunha, S. Pádua, C. H. Monken"
+  year: 2002
+  title: "Double-slit quantum eraser"
+  venue: "Physical Review A 65, 033818"
+  url: "https://doi.org/10.1103/PhysRevA.65.033818"
+  note: "光子の二重スリットでの量子消去の実験。"
+- key: ozawa1984
+  label: "Ozawa 1984"
+  authors: "M. Ozawa"
+  year: 1984
+  title: "Quantum measuring processes of continuous observables"
+  venue: "Journal of Mathematical Physics 25, 79–87"
+  url: "https://doi.org/10.1063/1.526000"
+  note: "物理的に実現可能な測定（間接測定模型）と、数学的に許される測定の記述（完全正値インストルメント）が一対一に対応することを、連続的な物理量を含めて示した。"
+- key: aharonov1988
+  label: "Aharonov, Albert & Vaidman 1988"
+  authors: "Y. Aharonov, D. Z. Albert, L. Vaidman"
+  year: 1988
+  title: "How the result of a measurement of a component of the spin of a spin-1/2 particle can turn out to be 100"
+  venue: "Physical Review Letters 60, 1351–1354"
+  url: "https://doi.org/10.1103/PhysRevLett.60.1351"
+  note: "弱い測定と事後選択による「弱値」を提案した論文。"
+- key: ivanovic1987
+  label: "Ivanovic 1987"
+  authors: "I. D. Ivanovic"
+  year: 1987
+  title: "How to differentiate between non-orthogonal states"
+  venue: "Physics Letters A 123, 257–259"
+  url: "https://doi.org/10.1016/0375-9601(87)90222-2"
+  note: "直交しない状態の誤りのない識別を論じた。"
+- key: dieks1988
+  label: "Dieks 1988"
+  authors: "D. Dieks"
+  year: 1988
+  title: "Overlap and distinguishability of quantum states"
+  venue: "Physics Letters A 126, 303–306"
+  url: "https://doi.org/10.1016/0375-9601(88)90840-7"
+  note: "誤りのない識別の成功確率と状態の重なりの関係。"
+- key: peres1988
+  label: "Peres 1988"
+  authors: "A. Peres"
+  year: 1988
+  title: "How to differentiate between non-orthogonal states"
+  venue: "Physics Letters A 128, 19"
+  url: "https://doi.org/10.1016/0375-9601(88)91034-1"
+  note: "誤りのない識別の最適な成功確率 1−|⟨ψ|φ⟩| を示した。"
+- key: huttner1996
+  label: "Huttner et al. 1996"
+  authors: "B. Huttner, A. Muller, J. D. Gautier, H. Zbinden, N. Gisin"
+  year: 1996
+  title: "Unambiguous quantum measurement of nonorthogonal states"
+  venue: "Physical Review A 54, 3783–3789"
+  url: "https://doi.org/10.1103/PhysRevA.54.3783"
+  note: "光子の偏光状態で誤りのない識別を実現した実験。"
+- key: ozawa2003
+  label: "Ozawa 2003"
+  authors: "M. Ozawa"
+  year: 2003
+  title: "Universally valid reformulation of the Heisenberg uncertainty principle on noise and disturbance in measurement"
+  venue: "Physical Review A 67, 042105"
+  url: "https://doi.org/10.1103/PhysRevA.67.042105"
+  note: "誤差と擾乱についての小澤の不等式を示した。"
+- key: erhart2012
+  label: "Erhart et al. 2012"
+  authors: "J. Erhart, S. Sponar, G. Sulyok, G. Badurek, M. Ozawa, Y. Hasegawa"
+  year: 2012
+  title: "Experimental demonstration of a universally valid error–disturbance uncertainty relation in spin measurements"
+  venue: "Nature Physics 8, 185–189"
+  url: "https://doi.org/10.1038/nphys2194"
+  note: "中性子スピンの逐次測定で、小澤の不等式が成り立ち積の形の関係が破れることを示した実験。"
+- key: rozema2012
+  label: "Rozema et al. 2012"
+  authors: "L. A. Rozema, A. Darabi, D. H. Mahler, A. Hayat, Y. Soudagar, A. M. Steinberg"
+  year: 2012
+  title: "Violation of Heisenberg's Measurement-Disturbance Relationship by Weak Measurements"
+  venue: "Physical Review Letters 109, 100404"
+  url: "https://doi.org/10.1103/PhysRevLett.109.100404"
+  note: "光子の偏光と弱い測定を用いた誤差・擾乱の評価。"
+- key: busch2013
+  label: "Busch, Lahti & Werner 2013"
+  authors: "P. Busch, P. Lahti, R. F. Werner"
+  year: 2013
+  title: "Proof of Heisenberg's Error-Disturbance Relation"
+  venue: "Physical Review Letters 111, 160405"
+  url: "https://doi.org/10.1103/PhysRevLett.111.160405"
+  note: "状態によらない誤差・擾乱の定義のもとで、位置と運動量についてハイゼンベルク型の関係を証明した。"
+- key: arthurs1965
+  label: "Arthurs & Kelly 1965"
+  authors: "E. Arthurs, J. L. Kelly"
+  year: 1965
+  title: "On the Simultaneous Measurement of a Pair of Conjugate Observables"
+  venue: "Bell System Technical Journal 44, 725–729"
+  url: "https://doi.org/10.1002/j.1538-7305.1965.tb01684.x"
+  note: "位置と運動量の近似的な同時測定の模型。"

@@ -1,0 +1,498 @@
+/* ブロッホ球（図 fig:03-bloch、図 fig:05-bloch-ball）。
+   色は静止図（figures/src/bookstyle.py）と同じ系列色を使う。暗いテーマでは、暗い背景で
+   見分けやすい段階（同じ色相）に替える。文字は本文の文字色で書き、系列色は図形だけに使う。 */
+.qi-bloch-sphere {
+  --qb-blue: #2a78d6;
+  --qb-orange: #eb6834;
+  --qb-aqua: #1baf7a;
+  --qb-fill-blue: #cde2fb;
+  --qb-ball: rgba(138, 137, 133, 0.1);
+  --qb-surface: var(--surface, #fff);
+  --qb-math: KaTeX_Main, "Times New Roman", var(--font-ui, sans-serif);
+  --qb-mathit: KaTeX_Math, KaTeX_Main, "Times New Roman", serif;
+  margin: 0 auto;
+  padding: 0.7rem 0.8rem 0.8rem;
+  border: 1px solid var(--border, #e2e0d9);
+  border-radius: 0.4rem;
+  background: var(--qb-surface);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+:root[data-theme="dark"] .qi-bloch-sphere {
+  --qb-blue: #3987e5;
+  --qb-orange: #d95926;
+  --qb-aqua: #199e70;
+  --qb-fill-blue: rgba(57, 135, 229, 0.17);
+  --qb-ball: rgba(143, 140, 133, 0.12);
+}
+
+/* ---- 配置 ---- */
+.qi-bloch-sphere-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  align-items: flex-start;
+}
+.qi-bloch-sphere-svgwrap {
+  flex: 1 1 17rem;
+  min-width: 0;
+  max-width: 24rem;
+  margin: 0 auto;
+}
+.qi-bloch-sphere-info {
+  flex: 1 1 15rem;
+  min-width: 0;
+}
+.qi-bloch-sphere-block + .qi-bloch-sphere-block {
+  margin-top: 0.5rem;
+  padding-top: 0.2rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-bloch-sphere-block-title {
+  margin: 0.5rem 0 0.1rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.qi-bloch-sphere-line {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.qi-bloch-sphere-note {
+  margin-top: 0.3rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.95em;
+}
+
+/* ---- 数式（KaTeX のフォントを借りる） ---- */
+.qi-bloch-sphere-math,
+.qi-bloch-sphere-math-inline i,
+.qi-bloch-sphere-math-inline b {
+  font-family: var(--qb-math);
+}
+.qi-bloch-sphere-line.qi-bloch-sphere-math,
+.qi-bloch-sphere-block-title .qi-bloch-sphere-math,
+.qi-bloch-sphere-note.qi-bloch-sphere-math {
+  font-size: 1.06em;
+}
+.qi-bloch-sphere-block-title .qi-bloch-sphere-math {
+  font-weight: 400;
+  color: var(--text, #23221f);
+}
+.qi-bloch-sphere .qi-bloch-sphere-math i,
+.qi-bloch-sphere .qi-bloch-sphere-math-inline i {
+  font-family: var(--qb-mathit);
+  font-style: italic;
+}
+/* ベクトルは本文（\vb = \boldsymbol）と同じ太字の斜体 */
+.qi-bloch-sphere .qi-bloch-sphere-math b,
+.qi-bloch-sphere .qi-bloch-sphere-math-inline b {
+  font-family: var(--qb-mathit);
+  font-style: italic;
+  font-weight: 700;
+}
+.qi-bloch-sphere-num {
+  font-variant-numeric: tabular-nums;
+}
+.qi-bloch-sphere sub,
+.qi-bloch-sphere sup {
+  font-size: 0.72em;
+  line-height: 0;
+}
+/* ハット：字の上に ^ を重ねる */
+.qi-bloch-sphere-hat {
+  position: relative;
+  display: inline-block;
+  font-family: KaTeX_Main, "Times New Roman", serif;
+}
+/* ^ は字と同じ基線に置く。KaTeX_Main の ^ は小文字の高さの字の真上に来る形なので、
+   大文字（Î）では字の高さの差だけ上げる。斜体の傾きの分だけ右へ寄せる。 */
+.qi-bloch-sphere-hat::before {
+  content: "^";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  font-family: KaTeX_Main, "Times New Roman", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1em;
+  text-align: center;
+  pointer-events: none;
+  transform: translate(0.05em, -0.02em);
+}
+.qi-bloch-sphere-hat-cap::before {
+  transform: translate(0.1em, -0.25em);
+}
+/* 分数 1/2 */
+.qi-bloch-sphere-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 0.12em;
+  font-size: 0.74em;
+  line-height: 1.08;
+  vertical-align: middle;
+}
+.qi-bloch-sphere-frac > span:first-child {
+  padding: 0 0.22em;
+  border-bottom: 1px solid currentColor;
+}
+/* 2×2 行列 */
+.qi-bloch-sphere-matrix {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  gap: 0 0.9em;
+  padding: 0.05em 0.45em;
+  border-left: 1.5px solid var(--text, #23221f);
+  border-right: 1.5px solid var(--text, #23221f);
+  border-radius: 0.5em / 50%;
+  line-height: 1.45;
+  text-align: right;
+  vertical-align: middle;
+}
+.qi-bloch-sphere-matrixline {
+  margin: 0.15rem 0 0.25rem;
+}
+
+/* ---- 確率の表と棒 ---- */
+.qi-bloch-sphere table.qi-bloch-sphere-table {
+  width: 100%;
+  margin: 0.2rem 0 0;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.qi-bloch-sphere table.qi-bloch-sphere-table th,
+.qi-bloch-sphere table.qi-bloch-sphere-table td {
+  padding: 0.22em 0.3em;
+  border: 0;
+  border-top: 1px solid var(--border, #e2e0d9);
+  font-weight: 400;
+  text-align: right;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.qi-bloch-sphere table.qi-bloch-sphere-table thead th {
+  border-top: 0;
+  color: var(--text-2, #55534e);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.92em;
+}
+.qi-bloch-sphere table.qi-bloch-sphere-table th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+.qi-bloch-sphere table.qi-bloch-sphere-table td.qi-bloch-sphere-barcell {
+  width: 26%;
+  min-width: 2.2rem;
+  padding-right: 0.4em;
+}
+.qi-bloch-sphere-meter {
+  display: block;
+  height: 0.55rem;
+  border-radius: 2px;
+  background: var(--border, #e2e0d9);
+  overflow: hidden;
+}
+.qi-bloch-sphere-meter-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--text-2, #55534e);
+}
+.qi-bloch-sphere-barline {
+  max-width: 16rem;
+  margin: 0.15rem 0 0.2rem;
+}
+
+/* ---- 操作部 ---- */
+.qi-bloch-sphere-controls {
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-bloch-sphere-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  margin: 0.15rem 0;
+}
+.qi-bloch-sphere-row-name {
+  flex: 0 0 9.2em;
+}
+.qi-bloch-sphere-row input[type="range"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  accent-color: var(--accent, #1d4f91);
+}
+.qi-bloch-sphere-row-value {
+  flex: 0 0 3.2em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.qi-bloch-sphere-subrows {
+  margin: 0 0 0.3rem 1.4em;
+}
+.qi-bloch-sphere-check {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  margin: 0.45rem 0 0.2rem;
+}
+.qi-bloch-sphere-check input {
+  margin: 0;
+  accent-color: var(--accent, #1d4f91);
+}
+.qi-bloch-sphere-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.4rem;
+  margin: 0.45rem 0;
+}
+.qi-bloch-sphere-buttons-label {
+  color: var(--text-2, #55534e);
+}
+.qi-bloch-sphere button.qi-bloch-sphere-btn {
+  min-height: 1.9rem;
+  padding: 0.12rem 0.65rem;
+  border: 1px solid var(--border-strong, #c9c6bd);
+  border-radius: 0.3rem;
+  background: var(--bg, #fbfaf7);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.84rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.qi-bloch-sphere button.qi-bloch-sphere-btn.qi-bloch-sphere-math {
+  font-family: var(--qb-math);
+  font-size: 0.95rem;
+}
+.qi-bloch-sphere button.qi-bloch-sphere-btn:hover {
+  border-color: var(--accent, #1d4f91);
+}
+.qi-bloch-sphere button.qi-bloch-sphere-btn:focus-visible,
+.qi-bloch-sphere input:focus-visible {
+  outline: 2px solid var(--accent, #1d4f91);
+  outline-offset: 2px;
+}
+.qi-bloch-sphere-hint {
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* ---- 図（SVG） ---- */
+.qi-bloch-sphere-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: pan-y;
+}
+.qi-bloch-sphere-sphere .qi-bloch-sphere-svg {
+  cursor: grab;
+}
+.qi-bloch-sphere-svg.qi-bloch-sphere-dragging,
+.qi-bloch-sphere-svg.qi-bloch-sphere-dragging .qi-bloch-sphere-handle {
+  cursor: grabbing;
+}
+.qi-bloch-sphere-handle {
+  fill: transparent;
+  cursor: grab;
+  touch-action: none;
+}
+.qi-bloch-sphere-svg text {
+  fill: var(--text, #23221f);
+  font-size: 13.5px;
+}
+.qi-bloch-sphere-svg text.qi-bloch-sphere-math {
+  font-family: KaTeX_Main, "Times New Roman", serif;
+}
+.qi-bloch-sphere-svg .qi-bloch-sphere-mi {
+  font-family: var(--qb-mathit);
+  font-style: italic;
+}
+.qi-bloch-sphere-svg .qi-bloch-sphere-mb {
+  font-family: var(--qb-mathit);
+  font-style: italic;
+  font-weight: 700;
+}
+.qi-bloch-sphere-svg text.qi-bloch-sphere-small .qi-bloch-sphere-mb {
+  font-size: 118%;
+}
+.qi-bloch-sphere-svg text.qi-bloch-sphere-small {
+  fill: var(--text-2, #55534e);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 10.5px;
+}
+.qi-bloch-sphere-svg text.qi-bloch-sphere-muted-text {
+  fill: var(--text-2, #55534e);
+}
+/* 球の図では、線と重なる文字を読めるように、背景色の縁をつける */
+.qi-bloch-sphere-sphere .qi-bloch-sphere-svg text.qi-bloch-sphere-math {
+  paint-order: stroke;
+  stroke: var(--qb-surface);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+.qi-bloch-sphere-svg text.qi-bloch-sphere-state-label {
+  font-size: 14.5px;
+}
+
+/* 第3章：球 */
+.qi-bloch-sphere-ball-fill {
+  fill: var(--qb-ball);
+}
+.qi-bloch-sphere-outline {
+  fill: none;
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 1.2;
+}
+.qi-bloch-sphere-circle-eq,
+.qi-bloch-sphere-circle-xz {
+  fill: none;
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 1;
+}
+.qi-bloch-sphere-circle-xz {
+  stroke: var(--border-strong, #c9c6bd);
+}
+.qi-bloch-sphere-dashed {
+  stroke-dasharray: 4 3;
+}
+.qi-bloch-sphere-axis {
+  stroke: var(--text-2, #55534e);
+  stroke-width: 1.1;
+}
+.qi-bloch-sphere-axis-head {
+  fill: var(--text-2, #55534e);
+}
+.qi-bloch-sphere-axis-neg {
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+.qi-bloch-sphere-meas-axis {
+  stroke: var(--text-2, #55534e);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+.qi-bloch-sphere-meas-head {
+  fill: var(--text-2, #55534e);
+}
+.qi-bloch-sphere-meas-dot {
+  fill: var(--text-2, #55534e);
+  stroke: var(--qb-surface);
+  stroke-width: 1.5;
+}
+.qi-bloch-sphere-meas-dot-back {
+  fill: var(--qb-surface);
+  stroke: var(--text-2, #55534e);
+  stroke-width: 1.4;
+}
+.qi-bloch-sphere-pt {
+  fill: var(--text, #23221f);
+  stroke: var(--qb-surface);
+  stroke-width: 1.5;
+}
+.qi-bloch-sphere-pt-back {
+  fill: var(--qb-surface);
+  stroke: var(--text, #23221f);
+  stroke-width: 1.2;
+}
+.qi-bloch-sphere-state-guide {
+  fill: none;
+  stroke: var(--qb-blue);
+  stroke-width: 1.1;
+  stroke-dasharray: 4 3;
+}
+.qi-bloch-sphere-angle-arc {
+  fill: none;
+  stroke: var(--text, #23221f);
+  stroke-width: 1;
+}
+.qi-bloch-sphere-state-arrow {
+  stroke: var(--qb-blue);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.qi-bloch-sphere-state-head {
+  fill: var(--qb-blue);
+}
+.qi-bloch-sphere-state-dot {
+  fill: var(--qb-blue);
+  stroke: var(--qb-surface);
+  stroke-width: 2;
+}
+.qi-bloch-sphere-state-dot-back {
+  fill: var(--qb-surface);
+  stroke: var(--qb-blue);
+  stroke-width: 2;
+}
+.qi-bloch-sphere-state-behind .qi-bloch-sphere-state-arrow {
+  stroke-dasharray: 5 4;
+}
+
+/* 第5章：断面 */
+.qi-bloch-sphere-disc {
+  fill: var(--qb-fill-blue);
+  stroke: var(--qb-blue);
+  stroke-width: 2;
+}
+.qi-bloch-sphere-axis2 {
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 0.9;
+}
+.qi-bloch-sphere-pure-pt {
+  fill: var(--qb-blue);
+  stroke: var(--qb-surface);
+  stroke-width: 1.5;
+}
+.qi-bloch-sphere-center-pt {
+  fill: var(--qb-aqua);
+  stroke: var(--qb-surface);
+  stroke-width: 1.5;
+}
+.qi-bloch-sphere-proj-line {
+  stroke: var(--qb-orange);
+  stroke-width: 1.5;
+  stroke-dasharray: 2 3;
+}
+.qi-bloch-sphere-proj-pt {
+  fill: var(--qb-orange);
+  stroke: var(--qb-surface);
+  stroke-width: 1.5;
+}
+.qi-bloch-sphere-r-arrow {
+  stroke: var(--qb-orange);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.qi-bloch-sphere-r-head {
+  fill: var(--qb-orange);
+}
+
+@media (max-width: 480px) {
+  .qi-bloch-sphere {
+    padding: 0.5rem 0.55rem 0.6rem;
+  }
+  .qi-bloch-sphere-row-name {
+    flex-basis: 7.6em;
+  }
+  .qi-bloch-sphere-ball .qi-bloch-sphere-row-name {
+    flex-basis: 9.4em;
+  }
+  .qi-bloch-sphere-subrows {
+    margin-left: 0.6em;
+  }
+}

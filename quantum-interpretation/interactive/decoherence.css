@@ -1,0 +1,477 @@
+/* デコヒーレンス因子 |r(t)| と、系の縮約密度行列・干渉縞（図 fig:13-factor）。
+   色は静止図（figures/src/bookstyle.py）と同じ系列色：N = 1, 5, 20, 100 が青・橙・緑・黄、
+   すべて g_k = g の場合が紫、それ以外の N を選んだときの曲線が桃色。
+   密度行列は青＝対角成分、橙＝非対角成分。
+   暗いテーマでは、暗い背景で見分けやすい段階（同じ色相）に替える。
+   文字は本文の文字色で書き、系列色は線と図形だけに使う。 */
+.qi-decoherence {
+  --qd-blue: #2a78d6;
+  --qd-orange: #eb6834;
+  --qd-aqua: #1baf7a;
+  --qd-yellow: #eda100;
+  --qd-magenta: #e87ba4;
+  --qd-violet: #6250d6;
+  --qd-grid: #e4e3df;
+  --qd-surface: var(--surface, #fff);
+  --qd-math: KaTeX_Main, KaTeX_AMS, "Times New Roman", var(--font-ui, sans-serif);
+  --qd-mathit: KaTeX_Math, KaTeX_Main, "Times New Roman", serif;
+  margin: 0 auto;
+  padding: 0.7rem 0.8rem 0.8rem;
+  border: 1px solid var(--border, #e2e0d9);
+  border-radius: 0.4rem;
+  background: var(--qd-surface);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+:root[data-theme="dark"] .qi-decoherence {
+  --qd-blue: #3987e5;
+  --qd-orange: #d95926;
+  --qd-aqua: #199e70;
+  --qd-yellow: #c98500;
+  --qd-magenta: #d55181;
+  --qd-violet: #9085e9;
+  --qd-grid: #2f3136;
+}
+
+.qi-decoherence i,
+.qi-decoherence .qi-decoherence-mi {
+  font-family: var(--qd-mathit);
+  font-style: italic;
+}
+.qi-decoherence-math,
+.qi-decoherence .qi-decoherence-mr {
+  font-family: var(--qd-math);
+}
+.qi-decoherence sub,
+.qi-decoherence sup {
+  font-size: 0.72em;
+  line-height: 0;
+}
+/* ハット：字の上に ^ を重ねる */
+.qi-decoherence-hat {
+  position: relative;
+  display: inline-block;
+  font-family: KaTeX_Main, "Times New Roman", serif;
+}
+.qi-decoherence-hat::before {
+  content: "^";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  font-family: KaTeX_Main, "Times New Roman", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1em;
+  text-align: center;
+  pointer-events: none;
+  transform: translate(0.05em, -0.02em);
+}
+
+/* ---- 操作部 ---- */
+.qi-decoherence-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.1rem 0.6em;
+  margin: 0.25rem 0;
+}
+.qi-decoherence-row-name {
+  flex: 0 0 auto;
+}
+.qi-decoherence-row input[type="range"] {
+  flex: 1 1 9rem;
+  min-width: 7rem;
+  min-height: 1.6rem;
+  margin: 0;
+  accent-color: var(--accent, #1d4f91);
+}
+.qi-decoherence-row-value {
+  flex: 0 0 4.2em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.qi-decoherence-row-value-wide {
+  flex-basis: 7.4em;
+}
+.qi-decoherence-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.45rem;
+  margin: 0.35rem 0;
+}
+.qi-decoherence-buttons-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.45rem;
+}
+.qi-decoherence-buttons-label {
+  color: var(--text-2, #55534e);
+}
+.qi-decoherence-status {
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+}
+.qi-decoherence button.qi-decoherence-btn {
+  min-height: 1.9rem;
+  padding: 0.12rem 0.7rem;
+  border: 1px solid var(--border-strong, #c9c6bd);
+  border-radius: 0.3rem;
+  background: var(--bg, #fbfaf7);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.84rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.qi-decoherence button.qi-decoherence-btn-num {
+  min-width: 2.3rem;
+  padding: 0.12rem 0.45rem;
+  font-variant-numeric: tabular-nums;
+}
+.qi-decoherence button.qi-decoherence-btn-play {
+  min-width: 4.2rem;
+  margin-right: 0.5rem;
+}
+.qi-decoherence button.qi-decoherence-btn:hover:not(:disabled) {
+  border-color: var(--accent, #1d4f91);
+}
+.qi-decoherence button.qi-decoherence-btn[aria-pressed="true"] {
+  border-color: var(--accent, #1d4f91);
+  box-shadow: inset 0 0 0 1px var(--accent, #1d4f91);
+  font-weight: 700;
+}
+.qi-decoherence button.qi-decoherence-btn:disabled {
+  color: var(--muted, #7d7b75);
+  cursor: default;
+  opacity: 0.6;
+}
+.qi-decoherence input:focus-visible,
+.qi-decoherence button:focus-visible {
+  outline: 2px solid var(--accent, #1d4f91);
+  outline-offset: 2px;
+}
+
+/* ---- g_k の分布 ---- */
+.qi-decoherence-strip {
+  max-width: 26rem;
+  margin: 0.1rem 0 0.2rem;
+}
+.qi-decoherence-strip-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.qi-decoherence-gtick {
+  stroke: var(--text-2, #55534e);
+  stroke-width: 1.2;
+  opacity: 0.7;
+}
+
+/* ---- 時間の範囲 ---- */
+.qi-decoherence-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.1rem;
+  min-width: 0;
+  margin: 0.5rem 0 0.5rem;
+  padding: 0.25rem 0.7rem 0.35rem;
+  border: 1px solid var(--border, #e2e0d9);
+  border-radius: 0.3rem;
+}
+.qi-decoherence-views legend {
+  padding: 0 0.3em;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+}
+.qi-decoherence-view {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 1.9rem;
+  cursor: pointer;
+}
+.qi-decoherence-view input {
+  flex: none;
+  margin: 0;
+  accent-color: var(--accent, #1d4f91);
+}
+
+/* ---- 凡例 ---- */
+.qi-decoherence-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+}
+.qi-decoherence-legend-center {
+  justify-content: center;
+}
+.qi-decoherence-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+.qi-decoherence-swatch {
+  display: inline-block;
+  flex: none;
+  width: 1.6em;
+  height: 0;
+  border-top: 2px solid var(--text, #23221f);
+}
+.qi-decoherence-sw-blue { border-top-color: var(--qd-blue); }
+.qi-decoherence-sw-orange { border-top-color: var(--qd-orange); }
+.qi-decoherence-sw-aqua { border-top-color: var(--qd-aqua); }
+.qi-decoherence-sw-yellow { border-top-color: var(--qd-yellow); }
+.qi-decoherence-sw-magenta { border-top-color: var(--qd-magenta); }
+.qi-decoherence-sw-violet { border-top-color: var(--qd-violet); }
+.qi-decoherence-sw-sel { border-top-width: 4px; }
+.qi-decoherence-sw-gauss { border-top: 2px dashed var(--text-2, #55534e); }
+.qi-decoherence-sw-typ { border-top: 2px dotted var(--muted, #7d7b75); }
+.qi-decoherence-swatch-fringe { border-top-color: var(--qd-blue); }
+.qi-decoherence-swatch-fringe0 { border-top: 2px dashed var(--muted, #7d7b75); }
+.qi-decoherence-box {
+  display: inline-block;
+  flex: none;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 1px;
+}
+.qi-decoherence-box-diag { background: var(--qd-blue); }
+.qi-decoherence-box-off { background: var(--qd-orange); }
+
+/* ---- グラフ ---- */
+.qi-decoherence-chart {
+  margin-top: 0.15rem;
+}
+.qi-decoherence-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  cursor: crosshair;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: pan-y;
+}
+.qi-decoherence svg text {
+  fill: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 12px;
+}
+.qi-decoherence svg text.qi-decoherence-tick {
+  fill: var(--text-2, #55534e);
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+}
+.qi-decoherence svg text.qi-decoherence-tick-math {
+  font-size: 11.5px;
+}
+.qi-decoherence svg text.qi-decoherence-axis-label {
+  fill: var(--text-2, #55534e);
+  font-size: 11.5px;
+}
+.qi-decoherence svg text.qi-decoherence-small {
+  fill: var(--text-2, #55534e);
+  font-size: 12px;
+}
+.qi-decoherence svg text .qi-decoherence-mi,
+.qi-decoherence svg text .qi-decoherence-mr {
+  font-size: 112%;
+}
+.qi-decoherence svg text tspan[font-size] {
+  font-size: 80%;
+}
+.qi-decoherence-axis {
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 1;
+}
+.qi-decoherence-grid {
+  stroke: var(--qd-grid);
+  stroke-width: 1;
+}
+.qi-decoherence-curve {
+  fill: none;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.qi-decoherence-curve-sel {
+  stroke-width: 3;
+}
+/* 長い時間の表示では振動が細かいので、選んでいる曲線を少し細くする */
+.qi-decoherence-curve-sel-long {
+  stroke-width: 2.2;
+}
+.qi-decoherence-c-blue { stroke: var(--qd-blue); }
+.qi-decoherence-c-orange { stroke: var(--qd-orange); }
+.qi-decoherence-c-aqua { stroke: var(--qd-aqua); }
+.qi-decoherence-c-yellow { stroke: var(--qd-yellow); }
+.qi-decoherence-c-magenta { stroke: var(--qd-magenta); }
+.qi-decoherence-c-violet { stroke: var(--qd-violet); }
+.qi-decoherence-f-blue { fill: var(--qd-blue); }
+.qi-decoherence-f-orange { fill: var(--qd-orange); }
+.qi-decoherence-f-aqua { fill: var(--qd-aqua); }
+.qi-decoherence-f-yellow { fill: var(--qd-yellow); }
+.qi-decoherence-f-magenta { fill: var(--qd-magenta); }
+.qi-decoherence-gauss {
+  fill: none;
+  stroke: var(--text-2, #55534e);
+  stroke-width: 1.3;
+  stroke-dasharray: 5 3.5;
+}
+.qi-decoherence-typ {
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 1.3;
+  stroke-dasharray: 1.5 3;
+}
+.qi-decoherence-tau-mark {
+  fill: var(--text-2, #55534e);
+}
+.qi-decoherence-cursor {
+  stroke: var(--text, #23221f);
+  stroke-width: 1;
+}
+.qi-decoherence-dot {
+  stroke: var(--qd-surface);
+  stroke-width: 2;
+}
+.qi-decoherence-hit {
+  fill: transparent;
+}
+
+/* ---- 数値の表示 ---- */
+.qi-decoherence-readout {
+  margin: 0.2rem 0 0.1rem;
+  line-height: 1.75;
+}
+.qi-decoherence-readout-main,
+.qi-decoherence-readout-sub {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.4em;
+  font-variant-numeric: tabular-nums;
+}
+.qi-decoherence-readout-main {
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.95rem;
+}
+.qi-decoherence-readout-sub {
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+}
+
+/* ---- 密度行列と干渉縞 ---- */
+.qi-decoherence-panels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.2rem;
+  align-items: flex-start;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-decoherence-panel {
+  min-width: 0;
+}
+.qi-decoherence-panel-matrix {
+  flex: 1 1 13rem;
+}
+.qi-decoherence-panel-fringe {
+  flex: 1.5 1 16rem;
+}
+.qi-decoherence-panel-title {
+  margin-bottom: 0.2rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.qi-decoherence-panel-title .qi-decoherence-math {
+  font-size: 1.08em;
+  font-weight: 400;
+}
+.qi-decoherence-msvg,
+.qi-decoherence-fsvg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+.qi-decoherence-msvg {
+  max-width: 15rem;
+}
+.qi-decoherence-fsvg {
+  max-width: 24rem;
+}
+.qi-decoherence-cell {
+  fill: var(--qd-surface);
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 0.8;
+}
+.qi-decoherence-sq-diag {
+  fill: var(--qd-blue);
+  opacity: 0.85;
+}
+.qi-decoherence-sq-off {
+  fill: var(--qd-orange);
+  opacity: 0.85;
+}
+.qi-decoherence-val-bg {
+  fill: var(--qd-surface);
+  opacity: 0.72;
+}
+.qi-decoherence svg text.qi-decoherence-val {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.qi-decoherence svg text.qi-decoherence-ket {
+  fill: var(--text-2, #55534e);
+  font-family: var(--qd-math);
+  font-size: 15px;
+}
+.qi-decoherence-fringe {
+  fill: none;
+  stroke: var(--qd-blue);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.qi-decoherence-fringe0 {
+  fill: none;
+  stroke: var(--muted, #7d7b75);
+  stroke-width: 1.2;
+  stroke-dasharray: 4 3;
+}
+.qi-decoherence-panel-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.2em;
+  margin-top: 0.15rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.qi-decoherence-nowrap {
+  white-space: nowrap;
+}
+.qi-decoherence-note {
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+.qi-decoherence-note-foot {
+  margin-top: 0.5rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+
+@media (max-width: 480px) {
+  .qi-decoherence {
+    padding: 0.5rem 0.55rem 0.6rem;
+  }
+}

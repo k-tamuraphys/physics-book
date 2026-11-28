@@ -1,0 +1,11 @@
+/* 色は本体の CSS 変数（--text, --muted, --border など）を使うと、明暗のテーマに自動で追従する */
+.qi-sample-slider { max-width: 30rem; margin: 0 auto; }
+.qi-sample-slider svg { width: 100%; height: auto; display: block; }
+.qi-sample-slider .axis { stroke: var(--muted, #888); stroke-width: 1; }
+.qi-sample-slider .bar-plus { fill: #2a78d6; }
+.qi-sample-slider .bar-minus { fill: #eb6834; }
+.qi-sample-slider text { font-size: 12px; text-anchor: middle; fill: var(--text, #222); }
+.qi-sample-slider text.value { font-variant-numeric: tabular-nums; }
+.qi-sample-slider-row { display: flex; gap: .8em; align-items: center; font-size: .9rem; margin-top: .4rem; }
+.qi-sample-slider-row span { min-width: 8.5em; font-variant-numeric: tabular-nums; }
+.qi-sample-slider-row input { flex: 1; }

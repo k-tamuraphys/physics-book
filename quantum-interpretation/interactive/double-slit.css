@@ -1,0 +1,235 @@
+/* 図 2.5 のインタラクティブ版（double-slit）。点は本文の文字色（静止図と同じ）。
+   曲線の色は第4章の fig-04-double-slit に合わせる：青＝干渉縞がある分布、橙＝縞のない分布。 */
+.qi-double-slit {
+  --qi-blue: #2a78d6;
+  --qi-orange: #eb6834;
+  --qi-bar: #c4c2bb;
+  --qi-frame: #8a8985;
+  margin: 0.4rem 0 0;
+  padding: 0.8rem 0.9rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  text-align: left;
+}
+:root[data-theme="dark"] .qi-double-slit {
+  --qi-blue: #3987e5;
+  --qi-orange: #d95926;
+  --qi-bar: #55585f;
+  --qi-frame: #8f8c85;
+}
+.qi-double-slit [hidden] {
+  display: none !important;
+}
+.qi-double-slit p {
+  margin: 0;
+}
+.qi-double-slit-var {
+  font-family: var(--font-body);
+  font-style: italic;
+}
+
+/* スリットの状態 */
+.qi-double-slit-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.1rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0.35rem 0.7rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+}
+.qi-double-slit-modes legend {
+  padding: 0 0.3em;
+  color: var(--text-2);
+  font-size: 0.8rem;
+}
+.qi-double-slit-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 1.9rem;
+  cursor: pointer;
+}
+.qi-double-slit-mode input {
+  flex: none;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+/* 4 コマとスクリーン */
+.qi-double-slit-stage {
+  margin: 0.8rem auto 0;
+}
+.qi-double-slit-thumbs {
+  display: flex;
+  justify-content: space-between;
+}
+.qi-double-slit-thumb {
+  display: block;
+  padding: 0;
+  border: 1px solid var(--qi-frame);
+  border-radius: 0.2rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  line-height: 0;
+  cursor: pointer;
+  overflow: hidden;
+}
+.qi-double-slit-thumb:hover {
+  border-color: var(--accent);
+}
+.qi-double-slit-thumb-cap {
+  display: block;
+  padding: 0.15rem 0 0.1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
+}
+.qi-double-slit-thumb-canvas {
+  display: block;
+}
+.qi-double-slit-hint {
+  margin-top: 0.4rem !important;
+  color: var(--text-2);
+  font-size: 0.78rem;
+}
+.qi-double-slit-status {
+  margin-top: 0.8rem !important;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.qi-double-slit-nowrap {
+  white-space: nowrap;
+}
+.qi-double-slit-status-sub {
+  color: var(--text-2);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+.qi-double-slit-screen {
+  position: relative;
+  margin-top: 0.35rem;
+  box-shadow: 0 0 0 1px var(--qi-frame);
+}
+.qi-double-slit-screen-canvas,
+.qi-double-slit-hist {
+  display: block;
+}
+.qi-double-slit-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+}
+.qi-double-slit-hist {
+  margin-top: 0.5rem;
+}
+.qi-double-slit-xlabel {
+  margin-top: 0.15rem !important;
+  font-size: 0.8rem;
+  text-align: center;
+}
+.qi-double-slit-legend {
+  margin-top: 0.3rem !important;
+  color: var(--text-2);
+  font-size: 0.78rem;
+  text-align: left;
+}
+.qi-double-slit-key {
+  display: inline-block;
+  white-space: nowrap;
+}
+.qi-double-slit-key-bar,
+.qi-double-slit-key-line {
+  display: inline-block;
+  width: 1.4em;
+  margin-right: 0.35em;
+}
+.qi-double-slit-key-bar {
+  height: 0.75em;
+  background: var(--qi-bar);
+  vertical-align: -0.05em;
+}
+.qi-double-slit-key-line {
+  height: 2px;
+  vertical-align: 0.3em;
+}
+.qi-double-slit-key-blue {
+  background: var(--qi-blue);
+}
+.qi-double-slit-key-orange {
+  background: var(--qi-orange);
+}
+
+/* 操作 */
+.qi-double-slit-send {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border);
+}
+.qi-double-slit-btn {
+  min-height: 2.1rem;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 0.3rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  line-height: 1.3;
+  cursor: pointer;
+}
+.qi-double-slit-btn:hover {
+  border-color: var(--accent);
+}
+.qi-double-slit-btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  font-weight: 700;
+}
+.qi-double-slit-btn-run {
+  min-width: 5.5em;
+}
+.qi-double-slit-speed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.qi-double-slit select {
+  min-height: 2.1rem;
+  max-width: 100%;
+  padding: 0.2rem 0.3rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 0.3rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.qi-double-slit-btn:focus-visible,
+.qi-double-slit-thumb:focus-visible,
+.qi-double-slit select:focus-visible,
+.qi-double-slit input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.qi-double-slit-note {
+  margin-top: 0.7rem !important;
+}
+
+@media (max-width: 480px) {
+  .qi-double-slit {
+    padding: 0.6rem 0.55rem 0.7rem;
+  }
+}

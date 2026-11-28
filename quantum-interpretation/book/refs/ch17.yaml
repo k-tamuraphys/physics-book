@@ -1,0 +1,480 @@
+- key: bell1990
+  label: Bell 1990
+  authors: J. S. Bell
+  year: 1990
+  title: Against 'measurement'
+  venue: Physics World 3(8), 33–41。再録：Speakable and Unspeakable in Quantum Mechanics, 2nd ed., Cambridge University Press, 2004
+  url: https://doi.org/10.1088/2058-7058/3/8/26
+  note: 「測定」「装置」「観測者」などの語が基礎理論に現れることを批判し、教科書的な扱いを「実用上は十分（FAPP）」にとどまると論じた。
+- key: maudlin2014
+  label: Maudlin 2014
+  authors: T. Maudlin
+  year: 2014
+  title: What Bell did
+  venue: 'Journal of Physics A: Mathematical and Theoretical 47, 424010'
+  url: https://doi.org/10.1088/1751-8113/47/42/424010
+  note: EPR の議論と合わせれば、ベルの定理の前提は局所性だけであり、否定されたのは局所性であると論じた。
+- key: norsen2007
+  label: Norsen 2007
+  authors: T. Norsen
+  year: 2007
+  title: Against 'Realism'
+  venue: Foundations of Physics 37, 311–340
+  url: https://doi.org/10.1007/s10701-007-9104-1
+  note: 「局所性か実在論か」という二択は誤りであり、実在論は独立した仮定ではないと論じた。
+- key: werner2014
+  label: Werner 2014
+  authors: R. F. Werner
+  year: 2014
+  title: Comment on 'What Bell did'
+  venue: 'Journal of Physics A: Mathematical and Theoretical 47, 424011'
+  url: https://doi.org/10.1088/1751-8113/47/42/424011
+  note: モードリンへの反論。ベルの導出は古典的な隠れた変数による記述を仮定しており、操作的な量子論は局所性と両立すると論じた。
+- key: zukowski2014
+  label: Żukowski & Brukner 2014
+  authors: M. Żukowski, Č. Brukner
+  year: 2014
+  title: Quantum non-locality—it ain't necessarily so...
+  venue: 'Journal of Physics A: Mathematical and Theoretical 47, 424009'
+  url: https://doi.org/10.1088/1751-8113/47/42/424009
+  note: 「非局所性」という語は誤解を招くとし、ベルの定理の仮定に古典的な実在論が含まれると論じた。
+- key: wiseman2014
+  label: Wiseman 2014
+  authors: H. M. Wiseman
+  year: 2014
+  title: The two Bell's theorems of John Bell
+  venue: 'Journal of Physics A: Mathematical and Theoretical 47, 424001'
+  url: https://doi.org/10.1088/1751-8113/47/42/424001
+  note: ベルの 1964 年と 1976 年の定理の前提の違いを整理し、論争の両陣営が「局所性」を別の意味で使っていると論じた。
+- key: hossenfelder2020
+  label: Hossenfelder & Palmer 2020
+  authors: S. Hossenfelder, T. Palmer
+  year: 2020
+  title: Rethinking Superdeterminism
+  venue: Frontiers in Physics 8, 139
+  url: https://doi.org/10.3389/fphy.2020.00139
+  note: 超決定論を擁護する立場からの議論。
+- key: vaidman2026
+  label: Vaidman 2026
+  authors: L. Vaidman
+  year: 2026
+  title: Many-Worlds Interpretation of Quantum Mechanics
+  venue: Stanford Encyclopedia of Philosophy（初版 2002 年、2026 年 6 月 17 日改訂）
+  url: https://plato.stanford.edu/entries/qm-manyworlds/
+  note: 多世界解釈の事典項目。世界の定義、選好基底、確率の問題（非整合性の問題を最も深刻な困難とする）、局所性をめぐる論争、収縮理論との実験的な区別可能性を扱う。
+- key: cavalcanti2021
+  label: Cavalcanti 2021
+  authors: E. G. Cavalcanti
+  year: 2021
+  title: The View from a Wigner Bubble
+  venue: Foundations of Physics 51, 39. arXiv:2008.05100
+  url: https://doi.org/10.1007/s10701-021-00417-0
+  note: 局所的友好性の定理が QBism に対して持つ意味を論じる。QBism の局所性の議論は、どんな相関も非局所性の証拠にならないことになり、行き過ぎだと批判する。
+- key: goldstein2025
+  label: Goldstein 2025
+  authors: S. Goldstein
+  year: 2025
+  title: Bohmian Mechanics
+  venue: Stanford Encyclopedia of Philosophy（初版 2001 年、2025 年 9 月 20 日改訂）
+  url: https://plato.stanford.edu/entries/qm-bohm/
+  note: ボーム力学の事典項目。誘導方程式、同変性と量子平衡、二重スリット、スピンと文脈依存性（アルバートの SG の例）、非局所性、ローレンツ不変性、批判と応答（「多世界解釈の言い換え」という批判を含む）を扱う。
+- key: arnquist2022
+  label: Arnquist et al. 2022
+  authors: I. J. Arnquist et al. (Majorana Collaboration)
+  year: 2022
+  title: Search for Spontaneous Radiation from Wave Function Collapse in the Majorana Demonstrator
+  venue: 'Physical Review Letters 129, 080401（Erratum: 130, 239902 (2023)）'
+  url: https://doi.org/10.1103/PhysRevLett.129.080401
+  note: 地下のゲルマニウム検出器による CSL の X 線信号の探索（arXiv:2202.01343）。白色雑音・質量比例の CSL について、95% 信頼水準で λ/r_C² < 0.494 s⁻¹m⁻²（原子核の可干渉な放射を含める場合）、< 17.4 s⁻¹m⁻²（ほぼ自由な電子だけの場合）を与え、ディオシ–ペンローズ模型について R_0 > 2.54×10⁻¹⁰ m を得た。
+- key: carlesso2022
+  label: Carlesso et al. 2022
+  authors: M. Carlesso, S. Donadi, L. Ferialdi, M. Paternostro, H. Ulbricht, A. Bassi
+  year: 2022
+  title: Present status and future challenges of non-interferometric tests of collapse models
+  venue: Nature Physics 18(3), 243–250
+  url: https://doi.org/10.1038/s41567-021-01489-5
+  note: 干渉によらない収縮模型の検証の現状をまとめた総説。r_C=10⁻⁷ m での CSL の λ の上限を方法ごとに表にしている（arXiv:2203.04231）。
+- key: donadi2021
+  label: Donadi et al. 2021
+  authors: S. Donadi, K. Piscicchia, C. Curceanu, L. Diósi, M. Laubenstein, A. Bassi
+  year: 2021
+  title: Underground test of gravity-related wave function collapse
+  venue: Nature Physics 17(1), 74–78
+  url: https://doi.org/10.1038/s41567-020-1008-4
+  note: グランサッソ地下研究所のゲルマニウム検出器で自発放射を探し、パラメータのない最も単純なディオシ–ペンローズ模型を排除した（R0 > 0.54×10⁻¹⁰ m、95% 信頼水準）。
+- key: nurgalieva2020
+  label: Nurgalieva & Renner 2020
+  authors: N. Nurgalieva, R. Renner
+  year: 2020
+  title: Testing quantum theory with thought experiments
+  venue: Contemporary Physics 61, 193–216
+  url: https://doi.org/10.1080/00107514.2021.1880075
+  note: ウィグナーの友人からフラウヒガー–レナーまでの思考実験と、各解釈の扱いの解説。
+- key: schmid2023
+  label: Schmid, Yīng & Leifer 2023
+  authors: D. Schmid, Y. Yīng, M. Leifer
+  year: 2023
+  title: A review and analysis of six extended Wigner's friend arguments
+  venue: arXiv:2308.16220 [quant-ph]（プレプリント）
+  url: https://arxiv.org/abs/2308.16220
+  note: 六つの拡張されたウィグナーの友人の議論を統一的に分析し、局所的友好性の定理を最も動機づけが明確で検証可能なものと評価する。
+- key: pienaar2021
+  label: Pienaar 2021
+  authors: J. Pienaar
+  year: 2021
+  title: 'A Quintet of Quandaries: Five No-Go Theorems for Relational Quantum Mechanics'
+  venue: Foundations of Physics 51, 97
+  url: https://doi.org/10.1007/s10701-021-00500-6
+  note: 関係的量子力学の主張の組合せに困難があることを示す五つの不可能性定理。
+- key: adlam2023
+  label: Adlam & Rovelli 2023
+  authors: E. Adlam, C. Rovelli
+  year: 2023
+  title: 'Information is Physical: Cross-Perspective Links in Relational Quantum Mechanics'
+  venue: Philosophy of Physics 1(1)
+  url: https://doi.org/10.31389/pop.8
+  note: 観測者の情報は物理的な変数に蓄えられ、他の観測者が測定で読み出せるという「視点間のリンク」の公準を提案する。厳密には関係的でない事象の集まりを認める。
+- key: camilleri2015
+  label: Camilleri & Schlosshauer 2015
+  authors: K. Camilleri, M. Schlosshauer
+  year: 2015
+  title: 'Niels Bohr as philosopher of experiment: Does decoherence theory challenge Bohr''s doctrine of classical concepts?'
+  venue: Studies in History and Philosophy of Modern Physics 49, 73–83
+  url: https://doi.org/10.1016/j.shpsb.2015.01.005
+  note: ボーアの古典的概念の教義は実験の営みについての認識論的な主張であり、デコヒーレンスはそれを反駁も正当化もしないと論じた。arXiv:1502.06547。
+- key: hardy2001
+  label: Hardy 2001
+  authors: L. Hardy
+  year: 2001
+  title: Quantum theory from five reasonable axioms
+  venue: arXiv:quant-ph/0101012
+  url: https://arxiv.org/abs/quant-ph/0101012
+  note: 状態を測定結果の確率の一覧として操作的に定義し、古典確率論と量子論を同じ枠組みで比べたうえで、五つの公理から有限次元の量子論を導いた。
+- key: chiribella2011
+  label: Chiribella, D'Ariano & Perinotti 2011
+  authors: G. Chiribella, G. M. D'Ariano, P. Perinotti
+  year: 2011
+  title: Informational derivation of quantum theory
+  venue: Physical Review A 84, 012311
+  url: https://doi.org/10.1103/PhysRevA.84.012311
+  note: 純粋化の公準を含む情報論的な公理から量子力学を導いた。
+- key: masanes2011
+  label: Masanes & Müller 2011
+  authors: Ll. Masanes, M. P. Müller
+  year: 2011
+  title: A derivation of quantum theory from physical requirements
+  venue: New Journal of Physics 13, 063001
+  url: https://doi.org/10.1088/1367-2630/13/6/063001
+  note: 局所トモグラフィーなどの物理的な要請から量子力学を導いた。
+- key: gibney2025
+  label: Gibney 2025
+  authors: E. Gibney
+  year: 2025
+  title: Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows
+  venue: Nature 643, 1175–1179
+  url: https://doi.org/10.1038/d41586-025-02342-y
+  note: 量子力学の論文著者ら 1,101 人への調査。最多の立場（コペンハーゲン解釈）でも約 36% で、過半数を得た立場はない。数値は Nature が記事とともに公開した回答データ（Full survey results data）の集計による。2025 年 8 月 12 日の訂正で、多世界解釈と無矛盾歴史を一つの選択肢にまとめたのは誤りだったとされた。
+- key: schlosshauer2013
+  label: Schlosshauer, Kofler & Zeilinger 2013
+  authors: M. Schlosshauer, J. Kofler, A. Zeilinger
+  year: 2013
+  title: A snapshot of foundational attitudes toward quantum mechanics
+  venue: Studies in History and Philosophy of Modern Physics 44(3), 222–230
+  url: https://doi.org/10.1016/j.shpsb.2013.04.004
+  note: 基礎論の国際会議の参加者 33 人への調査。調査対象による結果の偏りについての議論も含む。
+- key: norsen2013
+  label: Norsen & Nelson 2013
+  authors: T. Norsen, S. Nelson
+  year: 2013
+  title: Yet another snapshot of foundational attitudes toward quantum mechanics
+  venue: arXiv:1306.4646
+  url: https://arxiv.org/abs/1306.4646
+  note: Schlosshauer らと同じ調査票を、別の基礎論の会議（Quantum Theory Without Observers III、2013 年）の参加者 76 人に配った結果。調査の結果が対象の選び方に強く依存することを論じる。
+- key: sivasundaram2016
+  label: Sivasundaram & Nielsen 2016
+  authors: S. Sivasundaram, K. H. Nielsen
+  year: 2016
+  title: Surveying the attitudes of physicists concerning foundational issues of quantum mechanics
+  venue: arXiv:1612.00676
+  url: https://arxiv.org/abs/1612.00676
+  note: 8 つの大学の物理学者 1,234 人に調査票を送り、149 人の回答を分析した調査。基礎論の専門家に限らない回答者を対象にしている。
+- key: arndt1999
+  label: Arndt et al. 1999
+  authors: M. Arndt, O. Nairz, J. Vos-Andreae, C. Keller, G. van der Zouw, A. Zeilinger
+  year: 1999
+  title: Wave–particle duality of C60 molecules
+  venue: Nature 401, 680–682
+  url: https://doi.org/10.1038/44348
+  note: フラーレン C60（720 Da）の回折格子による干渉を観測した実験。
+- key: fein2019
+  label: Fein et al. 2019
+  authors: Y. Y. Fein, P. Geyer, P. Zwick, F. Kiałka, S. Pedalino, M. Mayor, S. Gerlich, M. Arndt
+  year: 2019
+  title: Quantum superposition of molecules beyond 25 kDa
+  venue: Nature Physics 15(12), 1242–1245
+  url: https://doi.org/10.1038/s41567-019-0663-9
+  note: 質量 25,000 Da を超える分子で物質波の干渉を観測した実験。
+- key: pedalino2026
+  label: Pedalino et al. 2026
+  authors: S. Pedalino, B. E. Ramírez-Galindo, R. Ferstl, K. Hornberger, M. Arndt, S. Gerlich
+  year: 2026
+  title: Probing quantum mechanics with nanoparticle matter-wave interferometry
+  venue: Nature 649, 866–870
+  url: https://doi.org/10.1038/s41586-025-09917-9
+  note: 7,000 個以上のナトリウム原子からなる 170,000 Da 超の微粒子（直径約 8 nm）で干渉を観測した実験。比較として抗体 IgG（約 150 kDa）を挙げる。arXiv:2507.21211（題名は異なる）。
+- key: bild2023
+  label: Bild et al. 2023
+  authors: M. Bild, M. Fadel, Y. Yang, U. von Lüpke, P. Martin, A. Bruno, Y. Chu
+  year: 2023
+  title: Schrödinger cat states of a 16-microgram mechanical oscillator
+  venue: Science 380(6642), 274–278
+  url: https://doi.org/10.1126/science.adf7553
+  note: 有効質量 16.2 μg の力学的振動子を、逆の位相で振動する二つの状態の重ね合わせ（猫状態）に置き、そのデコヒーレンスを調べた。arXiv:2211.00449。
+- key: kovachy2015
+  label: Kovachy et al. 2015
+  authors: T. Kovachy, P. Asenbaum, C. Overstreet, C. A. Donnelly, S. M. Dickerson, A. Sugarbaker, J. M. Hogan, M. A. Kasevich
+  year: 2015
+  title: Quantum superposition at the half-metre scale
+  venue: Nature 528, 530–533
+  url: https://doi.org/10.1038/nature16155
+  note: 原子の波束を半メートル規模の距離だけ離した重ね合わせを作った原子干渉計の実験。
+- key: nobel2025
+  label: Nobel Prize 2025
+  authors: The Nobel Foundation
+  year: 2025
+  title: The Nobel Prize in Physics 2025
+  venue: NobelPrize.org
+  url: https://www.nobelprize.org/prizes/physics/2025/summary/
+  note: J. Clarke、M. H. Devoret、J. M. Martinis に、電気回路における巨視的な量子トンネル効果とエネルギーの量子化の発見に対して授与された。
+- key: brune1996
+  label: Brune et al. 1996
+  authors: M. Brune, E. Hagley, J. Dreyer, X. Maître, A. Maali, C. Wunderlich, J. M. Raimond, S. Haroche
+  year: 1996
+  title: Observing the progressive decoherence of the "meter" in a quantum measurement
+  venue: Physical Review Letters 77, 4887–4890
+  url: https://doi.org/10.1103/PhysRevLett.77.4887
+  note: 空洞の中の数個の光子からなる場の重ね合わせ（指針の重ね合わせ）を作り、デコヒーレンスが進む様子を観測した。
+- key: deleglise2008
+  label: Deléglise et al. 2008
+  authors: S. Deléglise, I. Dotsenko, C. Sayrin, J. Bernu, M. Brune, J.-M. Raimond, S. Haroche
+  year: 2008
+  title: Reconstruction of non-classical cavity field states with snapshots of their decoherence
+  venue: Nature 455, 510–514
+  url: https://doi.org/10.1038/nature07288
+  note: 空洞の中の光の「猫状態」を再構成し、デコヒーレンスで干渉の構造が消えていく様子を連続した画像として示した。
+- key: schlosshauer2019
+  label: Schlosshauer 2019
+  authors: M. Schlosshauer
+  year: 2019
+  title: Quantum decoherence
+  venue: Physics Reports 831, 1–57
+  url: https://doi.org/10.1016/j.physrep.2019.10.001
+  note: デコヒーレンスの理論・実験・基礎論への含意を網羅した総説。表 1 に散乱によるデコヒーレンスの時間の桁の見積もりがある。7.1 節で、観測問題はデコヒーレンスでは解決できないと述べる。arXiv:1911.06282。
+- key: hornberger2003
+  label: Hornberger et al. 2003
+  authors: K. Hornberger, S. Uttenthaler, B. Brezger, L. Hackermüller, M. Arndt, A. Zeilinger
+  year: 2003
+  title: Collisional decoherence observed in matter wave interferometry
+  venue: Physical Review Letters 90, 160401
+  url: https://doi.org/10.1103/PhysRevLett.90.160401
+  note: C70 分子の干渉計に気体を入れ、圧力とともに干渉縞の明瞭度が指数関数的に減ることを、散乱の理論と定量的に比較した。arXiv:quant-ph/0303093。
+- key: hackermuller2004
+  label: Hackermüller et al. 2004
+  authors: L. Hackermüller, K. Hornberger, B. Brezger, A. Zeilinger, M. Arndt
+  year: 2004
+  title: Decoherence of matter waves by thermal emission of radiation
+  venue: Nature 427, 711–714
+  url: https://doi.org/10.1038/nature02276
+  note: 加熱した C70 分子が放出する熱放射によって干渉縞の明瞭さが失われることを示した実験。第13章で扱う。
+- key: langer2005
+  label: Langer et al. 2005
+  authors: C. Langer, R. Ozeri, J. D. Jost, J. Chiaverini, B. DeMarco, A. Ben-Kish, et al.
+  year: 2005
+  title: Long-lived qubit memory using atomic ions
+  venue: Physical Review Letters 95, 060502
+  url: https://doi.org/10.1103/PhysRevLett.95.060502
+  note: Be+ イオンの超微細準位を量子ビットとし、(14.7 ± 1.6) 秒のコヒーレンス時間を得た（Schlosshauer 2019 の図による）。
+- key: hensen2015
+  label: Hensen et al. 2015
+  authors: B. Hensen et al.
+  year: 2015
+  title: Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres
+  venue: Nature 526, 682–686
+  url: https://doi.org/10.1038/nature15759
+  note: 1.3 km 離れた NV 中心の電子スピンのエンタングルメントによる、抜け穴なしのベル実験。
+- key: giustina2015
+  label: Giustina et al. 2015
+  authors: M. Giustina et al.
+  year: 2015
+  title: Significant-Loophole-Free Test of Bell's Theorem with Entangled Photons
+  venue: Physical Review Letters 115, 250401
+  url: https://doi.org/10.1103/PhysRevLett.115.250401
+  note: 光子による抜け穴なしのベル実験（ウィーン）。p ≤ 3.74 × 10⁻³¹（arXiv:1511.03190 の要旨）。
+- key: shalm2015
+  label: Shalm et al. 2015
+  authors: L. K. Shalm et al.
+  year: 2015
+  title: Strong Loophole-Free Test of Local Realism
+  venue: Physical Review Letters 115, 250402
+  url: https://doi.org/10.1103/PhysRevLett.115.250402
+  note: 光子による抜け穴なしのベル実験（NIST）。補正後の p 値 2.3 × 10⁻⁷（arXiv:1511.03189 の要旨）。
+- key: rosenfeld2017
+  label: Rosenfeld et al. 2017
+  authors: W. Rosenfeld et al.
+  year: 2017
+  title: Event-Ready Bell Test Using Entangled Atoms Simultaneously Closing Detection and Locality Loopholes
+  venue: Physical Review Letters 119, 010402
+  url: https://doi.org/10.1103/PhysRevLett.119.010402
+  note: 398 m 離れた原子による事象準備型のベル実験。S = 2.221 ± 0.033。
+- key: storz2023
+  label: Storz et al. 2023
+  authors: S. Storz et al.
+  year: 2023
+  title: Loophole-free Bell inequality violation with superconducting circuits
+  venue: Nature 617, 265–270
+  url: https://doi.org/10.1038/s41586-023-05885-0
+  note: 30 m の極低温マイクロ波回線で結んだ超伝導量子ビットによる抜け穴なしのベル実験。S = 2.0747 ± 0.0033、p < 10⁻¹⁰⁸。
+- key: nadlinger2022
+  label: Nadlinger et al. 2022
+  authors: D. P. Nadlinger et al.
+  year: 2022
+  title: Experimental quantum key distribution certified by Bell's theorem
+  venue: Nature 607, 682–686
+  url: https://doi.org/10.1038/s41586-022-04941-5
+  note: 装置に依存しない量子鍵配送の実証（捕捉イオン）。
+- key: zhang2022
+  label: Zhang et al. 2022
+  authors: W. Zhang et al.
+  year: 2022
+  title: A device-independent quantum key distribution system for distant users
+  venue: Nature 607, 687–691
+  url: https://doi.org/10.1038/s41586-022-04891-y
+  note: 離れた利用者の間での装置に依存しない量子鍵配送の実証（原子）。
+- key: kirchmair2009
+  label: Kirchmair et al. 2009
+  authors: G. Kirchmair et al.
+  year: 2009
+  title: State-independent experimental test of quantum contextuality
+  venue: Nature 460, 494–497
+  url: https://doi.org/10.1038/nature08172
+  note: 捕捉イオンで状態によらない文脈依存性を検証した。非文脈的な上限 4 に対し、一重項状態で 5.46(4)（arXiv:0904.1655 の要旨と本文）。
+- key: proietti2019
+  label: Proietti et al. 2019
+  authors: M. Proietti, A. Pickston, F. Graffitti, P. Barrow, D. Kundys, C. Branciard, M. Ringbauer, A. Fedrizzi
+  year: 2019
+  title: Experimental test of local observer independence
+  venue: Science Advances 5, eaaw9832
+  url: https://doi.org/10.1126/sciadv.aaw9832
+  note: ブルクナーの配置を 6 光子で実現し、CHSH 型の量 S = 2.416 ± 0.075 を得た。
+- key: bong2020
+  label: Bong et al. 2020
+  authors: K.-W. Bong, A. Utreras-Alarcón, F. Ghafari, Y.-C. Liang, N. Tischler, E. G. Cavalcanti, G. J. Pryde, H. M. Wiseman
+  year: 2020
+  title: A strong no-go theorem on the Wigner's friend paradox
+  venue: Nature Physics 16, 1199–1205
+  url: https://doi.org/10.1038/s41567-020-0990-x
+  note: 局所的友好性の定理の原論文。観測された事象の絶対性・局所性・超決定論の否定から不等式を導き、各側 2 設定ではベルの局所的な相関と一致、3 設定以上では真に大きいことを示した。光子の経路を友人とする原理実証実験を含む。
+- key: wiseman2023
+  label: Wiseman, Cavalcanti & Rieffel 2023
+  authors: H. M. Wiseman, E. G. Cavalcanti, E. G. Rieffel
+  year: 2023
+  title: 'A "thoughtful" Local Friendliness no-go theorem: a prospective experiment with new assumptions to suit'
+  venue: Quantum 7, 1112
+  url: https://doi.org/10.22331/q-2023-09-14-1112
+  note: 友人を量子計算機上の人間並みの人工知能とする将来の実験を提案し、思考を持つ系を観測者とみなす仮定を明示した。
+- key: bose2017
+  label: Bose et al. 2017
+  authors: S. Bose, A. Mazumdar, G. W. Morley, H. Ulbricht, M. Toroš, M. Paternostro, A. A. Geraci, P. F. Barker, M. S. Kim, G. Milburn
+  year: 2017
+  title: Spin entanglement witness for quantum gravity
+  venue: Physical Review Letters 119, 240401
+  url: https://doi.org/10.1103/PhysRevLett.119.240401
+  note: 二つの微小な質量を位置の重ね合わせに置き、重力だけで相互作用させてエンタングルメントを調べる実験の提案。
+- key: marletto2017
+  label: Marletto & Vedral 2017
+  authors: C. Marletto, V. Vedral
+  year: 2017
+  title: Gravitationally induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity
+  venue: Physical Review Letters 119, 240402
+  url: https://doi.org/10.1103/PhysRevLett.119.240402
+  note: 重力が二つの質量をエンタングルさせれば、重力は古典的な媒介ではありえないと論じた論文。
+- key: faye2024
+  label: Faye 2024
+  authors: J. Faye
+  year: 2024
+  title: Copenhagen Interpretation of Quantum Mechanics
+  venue: Stanford Encyclopedia of Philosophy（2024 年 5 月 31 日改訂版）
+  url: https://plato.stanford.edu/entries/qm-copenhagen/
+  note: コペンハーゲン解釈についての事典項目。ボーア、ハイゼンベルク、フォン・ノイマンの切断の扱いの違いに触れている。
+- key: ghirardi2025
+  label: Ghirardi & Bassi 2025
+  authors: G. C. Ghirardi, A. Bassi
+  year: 2025
+  title: Collapse Theories
+  venue: Stanford Encyclopedia of Philosophy（初版 2002 年、2025 年 9 月 30 日改訂）
+  url: https://plato.stanford.edu/entries/qm-collapse/
+  note: 客観的収縮理論の事典項目。GRW の局在化の定義（幅 d=10⁻⁵ cm のガウス関数、頻度 10⁻¹⁶ s⁻¹）、増幅の仕組み、CSL、実験的制約、尾の問題、閃光と質量密度の存在論、相対論的な模型を扱う。
+- key: healey2026
+  label: Healey 2026
+  authors: R. Healey
+  year: 2026
+  title: Quantum-Bayesian and Pragmatist Views of Quantum Theory
+  venue: Stanford Encyclopedia of Philosophy（初版 2016 年 12 月 8 日、2026 年 9 月 8 日改訂）
+  url: https://plato.stanford.edu/entries/quantum-bayesian/
+  note: QBism とプラグマティズムの主張・切断の扱い・批判を概観する事典項目。
+- key: rovelli2025
+  label: Rovelli 2025
+  authors: C. Rovelli
+  year: 2025
+  title: Relational Quantum Mechanics
+  venue: Stanford Encyclopedia of Philosophy（初版 2002 年 2 月 4 日、2025 年 2 月 4 日改訂）
+  url: https://plato.stanford.edu/entries/qm-relational/
+  note: 提唱者による事典項目。速度の相対性との類比、視点間のリンクの強い読みと弱い読み、批判と応答を扱う。
+- key: griffiths2024
+  label: Griffiths 2024
+  authors: R. B. Griffiths
+  year: 2024
+  title: The Consistent Histories Approach to Quantum Mechanics
+  venue: Stanford Encyclopedia of Philosophy（初版 2014 年 8 月 7 日、2024 年 6 月 19 日改訂）
+  url: https://plato.stanford.edu/entries/qm-consistent-histories/
+  note: 無矛盾歴史の族、整合条件、単一枠組みの規則を例とともに解説する事典項目。
+- key: myrvold2022
+  label: Myrvold 2022
+  authors: W. Myrvold
+  year: 2022
+  title: Philosophical Issues in Quantum Theory
+  venue: The Stanford Encyclopedia of Philosophy（初版 2016 年、2022 年 3 月 23 日改訂）
+  url: https://plato.stanford.edu/entries/qt-issues/
+  note: 観測問題の定式化の中で、固有値・固有状態リンクを適用すると測定装置の指針が確定した値を持たないことを論じている。
+- key: lydersen2010
+  label: "Lydersen et al. 2010"
+  authors: "L. Lydersen, C. Wiechers, C. Wittmann, D. Elser, J. Skaar, V. Makarov"
+  year: 2010
+  title: "Hacking commercial quantum cryptography systems by tailored bright illumination"
+  venue: "Nature Photonics 4, 686–689"
+  url: "https://doi.org/10.1038/nphoton.2010.214"
+  note: "市販の量子鍵配送装置 2 種の検出器が、外から当てた明るい光で完全に制御できることを実験で示し、これを使えば痕跡を残さずに鍵の全体を得られると指摘した。"
+- key: hance2022
+  label: "Hance & Hossenfelder 2022"
+  authors: "J. R. Hance, S. Hossenfelder"
+  year: 2022
+  title: "Comment on \"Why interference phenomena do not capture the essence of quantum theory\""
+  venue: "arXiv:2204.01768"
+  url: "https://arxiv.org/abs/2204.01768"
+  note: "カターニらの干渉計の古典的な場の模型に対する批判。経路検出器による位相の擾乱が測定の独立性を破ると読めること、模型が再現する現象の範囲が限られることなどを指摘した。"
+- key: catani2022
+  label: "Catani et al. 2022"
+  authors: "L. Catani, M. Leifer, D. Schmid, R. W. Spekkens"
+  year: 2022
+  title: "Reply to \"Comment on 'Why interference phenomena do not capture the essence of quantum theory'\""
+  venue: "arXiv:2207.11791"
+  url: "https://arxiv.org/abs/2207.11791"
+  note: "ハンスとホッセンフェルダーの批判への、カターニらの再反論。"
+- key: catani2023b
+  label: "Catani et al. 2023b"
+  authors: "L. Catani, M. Leifer, G. Scala, D. Schmid, R. W. Spekkens"
+  year: 2023
+  title: "Aspects of the phenomenology of interference that are genuinely nonclassical"
+  venue: "Physical Review A 108, 022207（arXiv:2211.09850）"
+  url: "https://doi.org/10.1103/PhysRevA.108.022207"
+  note: "経路の区別のしやすさと干渉縞の明瞭さの間の量子力学の関係（波動と粒子の二重性の関係）が、非文脈的な存在論的モデルでは再現できないことを示した。"

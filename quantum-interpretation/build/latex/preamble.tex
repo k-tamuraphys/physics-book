@@ -1,0 +1,251 @@
+% ============================================================================
+% 『量子力学の解釈問題』PDF 版のプリアンブル（LuaLaTeX + jlreq）
+%
+% build/qibook/latex.py が生成する main.tex から \input される。
+% 書名などは main.tex 側で \qititle / \qisubtitle / \qiauthor として与える。
+% ============================================================================
+\documentclass[book,paper=b5j,fontsize=10pt,jafontsize=10pt,openany,twoside]{jlreq}
+
+% ---- フォント --------------------------------------------------------------
+% 和文：原ノ味明朝／ゴシック（deluxe で太字・ゴシックの多ウェイトを使う）
+% 欧文：New Computer Modern（数式の Computer Modern と揃う）
+\usepackage[haranoaji,deluxe]{luatexja-preset}
+\setmainfont{NewCM10}[Extension=.otf,UprightFont=*-Book,ItalicFont=*-BookItalic,
+  BoldFont=*-Bold,BoldItalicFont=*-BoldItalic]
+\setsansfont{NewCMSans10}[Extension=.otf,UprightFont=*-Book,ItalicFont=*-BookOblique,
+  BoldFont=*-Bold,BoldItalicFont=*-BoldOblique]
+\setmonofont{NewCMMono10}[Extension=.otf,UprightFont=*-Book,ItalicFont=*-BookItalic,
+  BoldFont=*-Bold,BoldItalicFont=*-BoldOblique,Scale=MatchLowercase]
+% ギリシャ文字や ±×→ などは欧文フォントで組む（数式との見た目を揃える）
+\ltjsetparameter{jacharrange={-2,-8}}
+
+% ---- 数式 ------------------------------------------------------------------
+\usepackage{mathtools}
+\usepackage{amssymb}
+\usepackage{bm}
+\IfFileExists{mathrsfs.sty}{\usepackage{mathrsfs}}{}
+\allowdisplaybreaks[1]
+
+% ---- 図・表 ----------------------------------------------------------------
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\renewcommand{\arraystretch}{1.25}
+\setlength{\LTpre}{\medskipamount}
+\setlength{\LTpost}{\medskipamount}
+\setlength{\heavyrulewidth}{0.7pt}
+\setlength{\lightrulewidth}{0.4pt}
+
+% ---- pandoc の LaTeX 出力が使う補助命令 --------------------------------------
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none} % 番号なしの表（longtable）用
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% 大きすぎる画像を版面に収める
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi}
+\makeatother
+\providecommand{\passthrough}[1]{#1}
+
+% ---- 色 --------------------------------------------------------------------
+\definecolor{qiaccent}{HTML}{1D4F91}
+\definecolor{qidefinition}{HTML}{2A6FC4}
+\definecolor{qitheorem}{HTML}{5B4BC4}
+\definecolor{qipostulate}{HTML}{B5403A}
+\definecolor{qiexample}{HTML}{1A8A66}
+\definecolor{qiquestion}{HTML}{A87400}
+\definecolor{qikey}{HTML}{CF5522}
+\definecolor{qinote}{HTML}{77756F}
+\definecolor{qicolumn}{HTML}{9A8463}
+\definecolor{qiframe}{HTML}{8D99AB}
+\colorlet{qiroadmap}{qiaccent}
+\colorlet{qisummary}{qiaccent}
+\definecolor{qilink}{HTML}{1D4F91}
+
+% ---- ボックス（定義・定理など） ---------------------------------------------
+\usepackage[most]{tcolorbox}
+\tcbset{
+  qibase/.style={
+    enhanced, breakable, parbox=false,
+    boxrule=0pt, frame hidden, sharp corners,
+    left=3.2mm, right=3mm, top=2mm, bottom=2mm,
+    before skip=1.1\baselineskip plus 2pt, after skip=1.1\baselineskip plus 2pt,
+    colback=#1!5!white,
+    fonttitle=\gtfamily\sffamily\bfseries\small,
+    coltitle=#1!85!black,
+    attach title to upper, after title={\par\nobreak\vspace{1.2mm}},
+    before upper={\parindent=1\zw},
+  },
+  qileft/.style={qibase=#1, borderline west={2.2pt}{0pt}{#1}},
+  qikind/definition/.style={qileft=qidefinition},
+  qikind/theorem/.style={qileft=qitheorem},
+  qikind/postulate/.style={qileft=qipostulate},
+  qikind/example/.style={qileft=qiexample},
+  qikind/question/.style={qileft=qiquestion},
+  qikind/note/.style={qileft=qinote},
+  qikind/key/.style={qibase=qikey, colback=qikey!7!white, borderline={0.8pt}{0pt}{qikey}},
+  qikind/column/.style={qibase=qicolumn, colback=qicolumn!9!white,
+    borderline north={1pt}{0pt}{qicolumn}, borderline south={1pt}{0pt}{qicolumn}, fontupper=\small},
+  qikind/roadmap/.style={qibase=qiaccent, colback=qiframe!9!white,
+    borderline north={1.6pt}{0pt}{qiaccent}},
+  qikind/summary/.style={qikind/roadmap},
+}
+% \begin{qibox}{種類}{見出し} … \end{qibox}
+\newcommand{\qiboxtitle}[1]{%
+  \noindent{\gtfamily\sffamily\bfseries\small\color{qicur!85!black}#1}\par\nobreak\vspace{1.2mm}}
+\newenvironment{qibox}[2]{%
+  \colorlet{qicur}{qi#1}%
+  \begin{tcolorbox}[qikind/#1]\qiboxtitle{#2}\ignorespaces
+}{%
+  \end{tcolorbox}%
+}
+% 証明：枠なし。末尾に証明終わりの記号を置く
+\newenvironment{qiproof}[1]{%
+  \par\addvspace{0.6\baselineskip}\noindent{\gtfamily\sffamily\bfseries\small #1}\hspace{1\zw}\ignorespaces
+}{%
+  \ifhmode\unskip\nobreak\hfil\penalty50\hskip1\zw\hbox{}\nobreak\hfill\hbox{$\square$}%
+    {\parfillskip=0pt \finalhyphendemerits=0 \par}%
+  \else % 数式や箇条書きで終わった場合
+    \par\nobreak\vspace{-0.4\baselineskip}\noindent\hbox to\linewidth{\hfill$\square$}\par
+  \fi
+  \addvspace{0.6\baselineskip}%
+}
+% ボックス内に置かれた図（規約外だが止めない）：フロートにせず、その場に置く
+\makeatletter
+\newenvironment{qiherefigure}{\par\medskip\begin{center}\def\@captype{figure}}{\end{center}}
+\makeatother
+
+% ---- 段落の先頭に別行立て数式が来る場合（数式の上に空行ができるのを防ぐ） --------
+\newcommand{\qidisplaystart}{\ifvmode\nointerlineskip\noindent\makebox[.6\linewidth]{}\fi}
+
+% ---- 版面より広い別行立て数式は、収まる大きさに縮小する ------------------------
+% \qifit{式}：番号なし（行幅いっぱいまで）／\qifitn{式}：番号つき（式番号の幅を空ける）
+\makeatletter
+\newsavebox\qi@fitbox
+\newcommand{\qi@fit}[3]{% #1 = 式番号のために空ける幅, #2 = 式, #3 = N（番号つき）/ U（番号なし）
+  \sbox\qi@fitbox{$\displaystyle #2$}%
+  \@tempdima=\dimexpr\linewidth-#1\relax
+  \ifdim\wd\qi@fitbox>\@tempdima
+    \typeout{QIFIT: \the\wd\qi@fitbox\space -> \the\@tempdima\space [\thechapter][\theequation][#3]}%
+    \resizebox{\@tempdima}{!}{\usebox\qi@fitbox}%
+  \else
+    \usebox\qi@fitbox
+  \fi}
+\newcommand{\qifit}[1]{\qi@fit{0pt}{#1}{U}}
+\newcommand{\qifitn}[1]{\settowidth\@tempdimb{\normalfont(\theequation)}%
+  \qi@fit{\dimexpr\@tempdimb+1.5em\relax}{#1}{N}}
+\makeatother
+
+% ---- 参考文献 ----------------------------------------------------------------
+\newenvironment{qireflist}{\begingroup\small\setlength{\parindent}{0pt}\raggedright
+  \setlength{\emergencystretch}{3em}}{\par\endgroup}
+\newcommand{\qirefitem}[2]{\par\addvspace{0.55\baselineskip}\hangindent=2\zw\hangafter=1
+  \hypertarget{#1}{}{\gtfamily\sffamily\bfseries [#2]}\hspace{0.5\zw}}
+\newcommand{\qirefline}[1]{\par\nobreak\hangindent=2\zw\hangafter=0\relax{\footnotesize\color{black!70}#1\par}}
+\newcommand{\qirefnote}[1]{\qirefline{#1}}
+\newcommand{\qirefcited}[1]{\qirefline{引用している章：#1}}
+
+% ---- 扉 ----------------------------------------------------------------------
+% \qititlepage{書名}{副題}{著者}{版の情報}
+\newcommand{\qititlepage}[4]{%
+  \begin{titlepage}\centering
+  \vspace*{0.22\textheight}
+  {\fontsize{26pt}{36pt}\selectfont\gtfamily\sffamily\bfseries #1\par}
+  \vspace{1.2\baselineskip}
+  {\color{qiaccent}\rule{0.35\linewidth}{1.2pt}\par}
+  \vspace{1.0\baselineskip}
+  {\Large #2\par}
+  \vspace{3\baselineskip}
+  {\large #3\par}
+  \vfill
+  {\small #4\par}
+  \end{titlepage}}
+% 付録の部扉（番号なし）
+\newcommand{\qiappendixpart}[1]{%
+  \cleardoublepage\phantomsection\addcontentsline{toc}{part}{#1}\part*{#1}}
+
+% ---- 本文用の小さな命令 ------------------------------------------------------
+\DeclareRobustCommand{\qistrong}[1]{{\gtfamily\sffamily\bfseries #1}}
+% 式・図・表の番号は前処理（Python）が決めた値をそのまま使う
+\newcommand{\qieq}[1]{\gdef\theequation{#1}}
+\newcommand{\qifig}[1]{\gdef\thefigure{#1}}
+\newcommand{\qitbl}[1]{\gdef\thetable{#1}}
+\DeclareRobustCommand{\qiundefined}[1]{\textbf{#1}}
+\DeclareRobustCommand{\qiinteractivenote}{{\footnotesize\gtfamily\sffamily\color{qiaccent}〔HTML 版では操作できる図〕}}
+\DeclareRobustCommand{\qifigmissing}[1]{\fbox{\parbox{0.7\linewidth}{\centering\small 図のファイルがありません\\\texttt{\detokenize{#1}}}}}
+
+% ---- 見出し ----------------------------------------------------------------
+\ModifyHeading{chapter}{font={\huge\gtfamily\sffamily\bfseries},lines=5}
+\ModifyHeading{section}{font={\Large\gtfamily\sffamily\bfseries},lines=3,before_lines=1}
+\ModifyHeading{subsection}{font={\large\gtfamily\sffamily\bfseries},lines=2,before_lines=1}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+
+% ---- 柱とノンブル ------------------------------------------------------------
+\ModifyPageStyle{headings}{running_head_font={\footnotesize\gtfamily\sffamily\color{black!65}},
+  nombre_font={\small}}
+\pagestyle{headings}
+
+% ---- キャプション ------------------------------------------------------------
+\jlreqsetup{caption_font={\small},caption_label_font={\small\gtfamily\sffamily\bfseries}}
+\renewcommand{\figurename}{図}
+\renewcommand{\tablename}{表}
+\setlength{\abovecaptionskip}{6pt}
+% 表（longtable）のキャプションを図のキャプションと同じ体裁にする
+\setlength{\LTcapwidth}{\textwidth}
+\makeatletter
+\def\LT@makecaption#1#2#3{%
+  \LT@mcol\LT@cols c{\hbox to\z@{\hss\parbox[t]\LTcapwidth{\small
+    \sbox\@tempboxa{#1{{\gtfamily\sffamily\bfseries #2}\hspace{1\zw}}#3}%
+    \ifdim\wd\@tempboxa>\hsize
+      #1{{\gtfamily\sffamily\bfseries #2}\hspace{1\zw}}#3%
+    \else
+      \hbox to\hsize{\hfil\box\@tempboxa\hfil}%
+    \fi
+    \endgraf\vskip0.5\baselineskip}%
+  \hss}}}
+\makeatother
+
+% ---- 箇条書き ----------------------------------------------------------------
+\jlreqsetup{itemization_beforeafter_space={0.5\baselineskip}}
+
+% ---- ハイパーリンク ----------------------------------------------------------
+\usepackage[unicode,pdfusetitle,bookmarksnumbered,hypertexnames=false]{hyperref}
+\hypersetup{colorlinks=true,linkcolor=qilink,urlcolor=qilink,citecolor=qilink,
+  pdfencoding=auto,breaklinks=true}
+\urlstyle{same}
+
+% 相互参照（キャプションや見出しの中でも壊れないよう robust にする）
+\DeclareRobustCommand{\qiref}[2]{\hyperref[#1]{#2}}  % \label への参照（章・節・式・図・表）
+\DeclareRobustCommand{\qilink}[2]{\hyperlink{#1}{#2}} % \hypertarget への参照（ボックス・文献）
+\pdfstringdefDisableCommands{\def\qiref#1#2{#2}\def\qilink#1#2{#2}\def\qistrong#1{#1}%
+  \def\qiundefined#1{#1}\def\qiinteractivenote{}}
+
+% ---- フォントにない Unicode 文字（上付き・下付きの数字、山括弧）を組めるようにする ----
+\makeatletter
+\def\qi@uc#1#2{\catcode`#1=\active
+  \begingroup\lccode`\~=`#1\relax\lowercase{\endgroup\protected\def~}{#2}}
+\qi@uc{⁰}{\textsuperscript{0}}\qi@uc{¹}{\textsuperscript{1}}\qi@uc{²}{\textsuperscript{2}}
+\qi@uc{³}{\textsuperscript{3}}\qi@uc{⁴}{\textsuperscript{4}}\qi@uc{⁵}{\textsuperscript{5}}
+\qi@uc{⁶}{\textsuperscript{6}}\qi@uc{⁷}{\textsuperscript{7}}\qi@uc{⁸}{\textsuperscript{8}}
+\qi@uc{⁹}{\textsuperscript{9}}\qi@uc{⁺}{\textsuperscript{+}}\qi@uc{⁻}{\textsuperscript{\ensuremath{-}}}
+\qi@uc{ⁿ}{\textsuperscript{n}}
+\qi@uc{₀}{\textsubscript{0}}\qi@uc{₁}{\textsubscript{1}}\qi@uc{₂}{\textsubscript{2}}
+\qi@uc{₃}{\textsubscript{3}}\qi@uc{₄}{\textsubscript{4}}\qi@uc{₅}{\textsubscript{5}}
+\qi@uc{₆}{\textsubscript{6}}\qi@uc{₇}{\textsubscript{7}}\qi@uc{₈}{\textsubscript{8}}
+\qi@uc{₉}{\textsubscript{9}}
+\qi@uc{⟨}{\ensuremath{\langle}}\qi@uc{⟩}{\ensuremath{\rangle}}
+\makeatother
+
+% ---- 数式マクロ（HTML 版と共通） ---------------------------------------------
+\input{macros.tex}

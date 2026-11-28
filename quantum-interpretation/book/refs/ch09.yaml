@@ -1,0 +1,168 @@
+- key: spekkens2007
+  label: "Spekkens 2007"
+  authors: "R. W. Spekkens"
+  year: 2007
+  title: "Evidence for the epistemic view of quantum states: A toy theory"
+  venue: "Physical Review A 75, 032110"
+  url: "https://doi.org/10.1103/PhysRevA.75.032110"
+  note: "知りうることに制限を課した古典的な確率模型が、干渉や複製不可能性など量子力学の多くの特徴を再現することを示した。ベルの不等式の破れと文脈依存性は再現しない。"
+- key: catani2023
+  label: "Catani et al. 2023"
+  authors: "L. Catani, M. Leifer, D. Schmid, R. W. Spekkens"
+  year: 2023
+  title: "Why interference phenomena do not capture the essence of quantum theory"
+  venue: "Quantum 7, 1119"
+  url: "https://doi.org/10.22331/q-2023-09-25-1119"
+  note: "各経路のモードが占有数と位相を常に持ち、その両方を同時には知りえないとする古典的な離散的な場の統計模型が、マッハ–ツェンダー干渉計、爆弾検査、遅延選択、量子消しゴムなどの干渉の基本的な現象を再現することを示した。"
+- key: catani2023b
+  label: "Catani et al. 2023b"
+  authors: "L. Catani, M. Leifer, G. Scala, D. Schmid, R. W. Spekkens"
+  year: 2023
+  title: "Aspects of the phenomenology of interference that are genuinely nonclassical"
+  venue: "Physical Review A 108, 022207（arXiv:2211.09850）"
+  url: "https://doi.org/10.1103/PhysRevA.108.022207"
+  note: "経路の区別のしやすさと干渉縞の明瞭さの間の量子力学の関係（波動と粒子の二重性の関係）が、非文脈的な存在論的モデルでは再現できないことを示した。"
+- key: harrigan2010
+  label: "Harrigan & Spekkens 2010"
+  authors: "N. Harrigan, R. W. Spekkens"
+  year: 2010
+  title: "Einstein, incompleteness, and the epistemic view of quantum states"
+  venue: "Foundations of Physics 40, 125–157"
+  url: "https://doi.org/10.1007/s10701-009-9347-0"
+  note: "存在論的モデルの枠組みを整理し、ψ完全・ψ補完・ψ認識的の分類を導入した。"
+- key: kochen1967
+  label: "Kochen & Specker 1967"
+  authors: "S. Kochen, E. P. Specker"
+  year: 1967
+  title: "The Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Journal of Mathematics and Mechanics 17, 59–87（現 Indiana University Mathematics Journal）"
+  url: "https://doi.org/10.1512/iumj.1968.17.17004"
+  note: "コッヘン–シュペッカーの定理の原論文。量子ビット 1 個についての隠れた変数の模型（本章のコッヘン–シュペッカー模型）も含む。"
+- key: bell1966
+  label: "Bell 1966"
+  authors: "J. S. Bell"
+  year: 1966
+  title: "On the Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Reviews of Modern Physics 38, 447–452"
+  url: "https://doi.org/10.1103/RevModPhys.38.447"
+  note: "一つのスピン 1/2 について量子力学の予言を再現する隠れた変数の模型を示し、フォン・ノイマンの不可能性証明の仮定を批判した。"
+- key: lewis2012
+  label: "Lewis et al. 2012"
+  authors: "P. G. Lewis, D. Jennings, J. Barrett, T. Rudolph"
+  year: 2012
+  title: "Distinct Quantum States Can Be Compatible with a Single State of Reality"
+  venue: "Physical Review Letters 109, 150404"
+  url: "https://doi.org/10.1103/PhysRevLett.109.150404"
+  note: "準備の独立性を仮定しなければ、任意の有限次元で ψ認識的なモデルを構成できることを示した。"
+- key: aaronson2013
+  label: "Aaronson et al. 2013"
+  authors: "S. Aaronson, A. Bouland, L. Chua, G. Lowther"
+  year: 2013
+  title: "ψ-epistemic theories: The role of symmetry"
+  venue: "Physical Review A 88, 032111"
+  url: "https://doi.org/10.1103/PhysRevA.88.032111"
+  note: "任意の次元での ψ認識的な理論の構成と、対称性を課したときの制限を論じた。"
+- key: pusey2012
+  label: "Pusey, Barrett & Rudolph 2012"
+  authors: "M. F. Pusey, J. Barrett, T. Rudolph"
+  year: 2012
+  title: "On the reality of the quantum state"
+  venue: "Nature Physics 8, 475–478（arXiv:1111.3328）"
+  url: "https://doi.org/10.1038/nphys2309"
+  note: "PBR 定理の原論文。準備の独立性のもとで、量子力学の予言を再現するモデルは ψ存在的でなければならないことを示した。"
+- key: leifer2014
+  label: "Leifer 2014"
+  authors: "M. S. Leifer"
+  year: 2014
+  title: "Is the Quantum State Real? An Extended Review of ψ-ontology Theorems"
+  venue: "Quanta 3, 67–155（arXiv:1409.1570）"
+  url: "https://doi.org/10.12743/quanta.v3i1.22"
+  note: "ψ存在論の定理（PBR、ハーディ、コルベック–レナー）と関連する結果の標準的な総説。"
+- key: schlosshauer2012
+  label: "Schlosshauer & Fine 2012"
+  authors: "M. Schlosshauer, A. Fine"
+  year: 2012
+  title: "Implications of the Pusey-Barrett-Rudolph Quantum No-Go Theorem"
+  venue: "Physical Review Letters 108, 260404"
+  url: "https://doi.org/10.1103/PhysRevLett.108.260404"
+  note: "PBR 定理の準備の独立性の仮定を検討し、その妥当性に疑問を呈した。"
+- key: hardy2013
+  label: "Hardy 2013"
+  authors: "L. Hardy"
+  year: 2013
+  title: "Are quantum states real?"
+  venue: "International Journal of Modern Physics B 27, 1345012（arXiv:1205.1439）"
+  url: "https://doi.org/10.1142/S0217979213450124"
+  note: "準備の独立性の代わりに存在的無差別性（ontic indifference）を仮定して ψ存在性を導いた。"
+- key: colbeck2012
+  label: "Colbeck & Renner 2012"
+  authors: "R. Colbeck, R. Renner"
+  year: 2012
+  title: "Is a System's Wave Function in One-to-One Correspondence with Its Elements of Reality?"
+  venue: "Physical Review Letters 108, 150402"
+  url: "https://doi.org/10.1103/PhysRevLett.108.150402"
+  note: "測定設定の自由選択の仮定から、波動関数と実在の要素の一対一対応を主張した。仮定の強さに批判がある。"
+- key: barrett2014
+  label: "Barrett et al. 2014"
+  authors: "J. Barrett, E. G. Cavalcanti, R. Lal, O. J. E. Maroney"
+  year: 2014
+  title: "No ψ-Epistemic Model Can Fully Explain the Indistinguishability of Quantum States"
+  venue: "Physical Review Letters 112, 250403"
+  url: "https://doi.org/10.1103/PhysRevLett.112.250403"
+  note: "準備の独立性を使わずに、1 個の系の ψ認識的モデルの分布の重なりに上限があることを示した（3 次元以上）。"
+- key: nigg2016
+  label: "Nigg et al. 2016"
+  authors: "D. Nigg, T. Monz, P. Schindler, E. A. Martinez, M. Hennrich, R. Blatt, M. F. Pusey, T. Rudolph, J. Barrett"
+  year: 2016
+  title: "Can different quantum state vectors correspond to the same physical state? An experimental test"
+  venue: "New Journal of Physics 18, 013007"
+  url: "https://doi.org/10.1088/1367-2630/18/1/013007"
+  note: "捕捉イオンを使った PBR 型の検証実験。"
+- key: ringbauer2015
+  label: "Ringbauer et al. 2015"
+  authors: "M. Ringbauer, B. Duffus, C. Branciard, E. G. Cavalcanti, A. G. White, A. Fedrizzi"
+  year: 2015
+  title: "Measurements on the reality of the wavefunction"
+  venue: "Nature Physics 11, 249–254"
+  url: "https://doi.org/10.1038/nphys3233"
+  note: "光子を使い、ψ認識的モデルの分布の重なりに上限を与えた実験。"
+- key: yang2025
+  label: "Yang, Yuan & Barnes 2025"
+  authors: "S. Yang, H. Yuan, C. H. W. Barnes"
+  year: 2025
+  title: "Experimental Demonstration of the PBR Test on a Superconducting Processor"
+  venue: "arXiv:2510.11213（プレプリント）"
+  url: "https://arxiv.org/abs/2510.11213"
+  note: "超伝導量子プロセッサ上での PBR 型の検証の報告。"
+- key: jennings2016
+  label: "Jennings & Leifer 2016"
+  authors: "D. Jennings, M. Leifer"
+  year: 2016
+  title: "No return to classical reality"
+  venue: "Contemporary Physics 57, 60–82（オンライン公開 2015 年。arXiv:1501.03202）"
+  url: "https://doi.org/10.1080/00107514.2015.1063233"
+  note: "古典的な理解が可能な量子現象と不可能な量子現象を、ψ存在論の定理を含めて解説した総説。"
+- key: ghirardi2013
+  label: "Ghirardi & Romano 2013"
+  authors: "G. C. Ghirardi, R. Romano"
+  year: 2013
+  title: "About Possible Extensions of Quantum Theory"
+  venue: "Foundations of Physics 43, 881–894（arXiv:1301.5040）"
+  url: "https://doi.org/10.1007/s10701-013-9724-6"
+  note: "コルベック–レナーの議論の「自由選択」の仮定は信号不可能性の条件と取り違えたものであり、その結論を認めるとボーム力学が自由な選択と両立しないことになる、と批判した。"
+- key: hance2022
+  label: "Hance & Hossenfelder 2022"
+  authors: "J. R. Hance, S. Hossenfelder"
+  year: 2022
+  title: "Comment on \"Why interference phenomena do not capture the essence of quantum theory\""
+  venue: "arXiv:2204.01768"
+  url: "https://arxiv.org/abs/2204.01768"
+  note: "カターニらの干渉計の古典的な場の模型に対する批判。経路検出器による位相の擾乱が測定の独立性を破ると読めること、模型が再現する現象の範囲が限られることなどを指摘した。"
+- key: catani2022
+  label: "Catani et al. 2022"
+  authors: "L. Catani, M. Leifer, D. Schmid, R. W. Spekkens"
+  year: 2022
+  title: "Reply to \"Comment on 'Why interference phenomena do not capture the essence of quantum theory'\""
+  venue: "arXiv:2207.11791"
+  url: "https://arxiv.org/abs/2207.11791"
+  note: "ハンスとホッセンフェルダーの批判への、カターニらの再反論。"

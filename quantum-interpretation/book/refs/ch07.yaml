@@ -1,0 +1,400 @@
+- key: epr1935
+  label: "Einstein, Podolsky & Rosen 1935"
+  authors: "A. Einstein, B. Podolsky, N. Rosen"
+  year: 1935
+  title: "Can quantum-mechanical description of physical reality be considered complete?"
+  venue: "Physical Review 47, 777–780"
+  url: "https://doi.org/10.1103/PhysRev.47.777"
+  note: "量子力学の記述は不完全であると論じた論文（EPR 論文）。「実在の要素」の判定基準と完全性の定義を含む。"
+- key: bohr1935
+  label: "Bohr 1935"
+  authors: "N. Bohr"
+  year: 1935
+  title: "Can quantum-mechanical description of physical reality be considered complete?"
+  venue: "Physical Review 48, 696–702"
+  url: "https://doi.org/10.1103/PhysRev.48.696"
+  note: "EPR 論文へのボーアの応答。同じ題名で発表された。"
+- key: bohm1957
+  label: "Bohm & Aharonov 1957"
+  authors: "D. Bohm, Y. Aharonov"
+  year: 1957
+  title: "Discussion of Experimental Proof for the Paradox of Einstein, Rosen, and Podolsky"
+  venue: "Physical Review 108, 1070–1076"
+  url: "https://doi.org/10.1103/PhysRev.108.1070"
+  note: "スピン（偏光）の相関による EPR の議論と、その実験的検証の可能性を論じた。"
+- key: fine2017
+  label: "Fine 2017"
+  authors: "A. Fine"
+  year: 2017
+  title: "The Einstein-Podolsky-Rosen Argument in Quantum Theory"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2004 年、改訂 2017 年）"
+  url: "https://plato.stanford.edu/entries/qt-epr/"
+  note: "EPR 論文の論理、アインシュタイン自身の論証との違い、ボーアの応答を整理した事典項目。"
+- key: howard1985
+  label: "Howard 1985"
+  authors: "D. Howard"
+  year: 1985
+  title: "Einstein on locality and separability"
+  venue: "Studies in History and Philosophy of Science 16, 171–201"
+  url: "https://doi.org/10.1016/0039-3681(85)90001-9"
+  note: "アインシュタインが分離可能性と局所性を区別して量子力学を批判していたことを示した歴史研究。"
+- key: bell1964
+  label: "Bell 1964"
+  authors: "J. S. Bell"
+  year: 1964
+  title: "On the Einstein Podolsky Rosen paradox"
+  venue: "Physics Physique Fizika 1, 195–200"
+  url: "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+  note: "局所的な隠れた変数理論が量子力学の予言を再現できないことを初めて示した論文。単位ベクトルを隠れた変数とする模型も調べている。"
+- key: bell1981
+  label: "Bell 1981"
+  authors: "J. S. Bell"
+  year: 1981
+  title: "Bertlmann's socks and the nature of reality"
+  venue: "Journal de Physique Colloques 42, C2-41–C2-62"
+  url: "https://doi.org/10.1051/jphyscol:1981202"
+  note: "古典的な相関（靴下）と量子力学の相関の違いを、ベル自身が平易に解説した。"
+- key: chsh1969
+  label: "Clauser et al. 1969"
+  authors: "J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt"
+  year: 1969
+  title: "Proposed Experiment to Test Local Hidden-Variable Theories"
+  venue: "Physical Review Letters 23, 880–884"
+  url: "https://doi.org/10.1103/PhysRevLett.23.880"
+  note: "完全な相関を前提としない形のベル型不等式（CHSH 不等式）を導き、実験を提案した。"
+- key: clauser1974
+  label: "Clauser & Horne 1974"
+  authors: "J. F. Clauser, M. A. Horne"
+  year: 1974
+  title: "Experimental consequences of objective local theories"
+  venue: "Physical Review D 10, 526–535"
+  url: "https://doi.org/10.1103/PhysRevD.10.526"
+  note: "決定論を仮定しない確率的な局所理論（因子分解可能性）についてベル型不等式を導いた。"
+- key: fine1982
+  label: "Fine 1982"
+  authors: "A. Fine"
+  year: 1982
+  title: "Hidden Variables, Joint Probability, and the Bell Inequalities"
+  venue: "Physical Review Letters 48, 291–295"
+  url: "https://doi.org/10.1103/PhysRevLett.48.291"
+  note: "2 者・2 設定・2 結果の場合に、決定論的な局所模型、確率的な局所模型、同時確率分布の存在、CHSH 型不等式の成立が同値であることを示した。"
+- key: tsirelson1980
+  label: "Tsirelson 1980"
+  authors: "B. S. Cirel'son（Tsirelson）"
+  year: 1980
+  title: "Quantum generalizations of Bell's inequality"
+  venue: "Letters in Mathematical Physics 4, 93–100"
+  url: "https://doi.org/10.1007/BF00417500"
+  note: "量子力学で許される CHSH 量の上限が 2√2 であることを示した。"
+- key: norsen2011
+  label: "Norsen 2011"
+  authors: "T. Norsen"
+  year: 2011
+  title: "John S. Bell's concept of local causality"
+  venue: "American Journal of Physics 79, 1261–1275"
+  url: "https://doi.org/10.1119/1.3630940"
+  note: "ベルの局所因果性の概念と、それから因子分解可能性が導かれることを、学部生向けに丁寧に解説した。"
+- key: brunner2014
+  label: "Brunner et al. 2014"
+  authors: "N. Brunner, D. Cavalcanti, S. Pironio, V. Scarani, S. Wehner"
+  year: 2014
+  title: "Bell nonlocality"
+  venue: "Reviews of Modern Physics 86, 419–478"
+  url: "https://doi.org/10.1103/RevModPhys.86.419"
+  note: "ベル非局所性の標準的な総説。局所・量子・信号不可能な相関の集合、不等式、応用を網羅する。"
+- key: cleve2004
+  label: "Cleve et al. 2004"
+  authors: "R. Cleve, P. Høyer, B. Toner, J. Watrous"
+  year: 2004
+  title: "Consequences and limits of nonlocal strategies"
+  venue: "Proceedings of the 19th IEEE Annual Conference on Computational Complexity, 236–249"
+  url: "https://doi.org/10.1109/CCC.2004.1313847"
+  note: "CHSH 不等式などを協力ゲームとして定式化し、古典的戦略と量子的戦略の勝率を論じた。"
+- key: mermin1981
+  label: "Mermin 1981"
+  authors: "N. D. Mermin"
+  year: 1981
+  title: "Bringing home the atomic world: Quantum mysteries for anybody"
+  venue: "American Journal of Physics 49, 940–943"
+  url: "https://doi.org/10.1119/1.12594"
+  note: "3 つの設定と赤・緑のランプを持つ装置で、ベルの定理を数式なしに説明した。"
+- key: mermin1985
+  label: "Mermin 1985"
+  authors: "N. D. Mermin"
+  year: 1985
+  title: "Is the Moon There When Nobody Looks? Reality and the Quantum Theory"
+  venue: "Physics Today 38(4), 38–47"
+  url: "https://doi.org/10.1063/1.880968"
+  note: "上記の装置による説明を一般向けに展開した解説。"
+- key: larsson2014
+  label: "Larsson 2014"
+  authors: "J.-Å. Larsson"
+  year: 2014
+  title: "Loopholes in Bell inequality tests of local realism"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424003"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424003"
+  note: "ベル実験の抜け穴の分類と、それを閉じる条件の総説。"
+- key: myrvold2024
+  label: "Myrvold, Genovese & Shimony 2024"
+  authors: "W. Myrvold, M. Genovese, A. Shimony"
+  year: 2024
+  title: "Bell's Theorem"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2004 年、2024 年 1 月改訂）"
+  url: "https://plato.stanford.edu/entries/bell-theorem/"
+  note: "ベルの定理の仮定の分解、「局所実在論」という語の問題、実験の歴史、定理への応答の選択肢を整理した事典項目。"
+- key: freedman1972
+  label: "Freedman & Clauser 1972"
+  authors: "S. J. Freedman, J. F. Clauser"
+  year: 1972
+  title: "Experimental Test of Local Hidden-Variable Theories"
+  venue: "Physical Review Letters 28, 938–941"
+  url: "https://doi.org/10.1103/PhysRevLett.28.938"
+  note: "原子カスケードの光子対を使った最初のベル実験。"
+- key: aspect1982a
+  label: "Aspect, Grangier & Roger 1982"
+  authors: "A. Aspect, P. Grangier, G. Roger"
+  year: 1982
+  title: "Experimental Realization of Einstein-Podolsky-Rosen-Bohm Gedankenexperiment: A New Violation of Bell's Inequalities"
+  venue: "Physical Review Letters 49, 91–94"
+  url: "https://doi.org/10.1103/PhysRevLett.49.91"
+  note: "2 チャンネルの偏光子で ±1 の両方の結果を測り、CHSH 不等式を直接検証した。"
+- key: aspect1982b
+  label: "Aspect, Dalibard & Roger 1982"
+  authors: "A. Aspect, J. Dalibard, G. Roger"
+  year: 1982
+  title: "Experimental Test of Bell's Inequalities Using Time-Varying Analyzers"
+  venue: "Physical Review Letters 49, 1804–1807"
+  url: "https://doi.org/10.1103/PhysRevLett.49.1804"
+  note: "光子の飛行中に偏光子の設定を切り替え、局所性の抜け穴に初めて取り組んだ。"
+- key: weihs1998
+  label: "Weihs et al. 1998"
+  authors: "G. Weihs, T. Jennewein, C. Simon, H. Weinfurter, A. Zeilinger"
+  year: 1998
+  title: "Violation of Bell's Inequality under Strict Einstein Locality Conditions"
+  venue: "Physical Review Letters 81, 5039–5043"
+  url: "https://doi.org/10.1103/PhysRevLett.81.5039"
+  note: "400 m 離れた観測者と高速の乱数による設定選択で、局所性の抜け穴を閉じた。"
+- key: rowe2001
+  label: "Rowe et al. 2001"
+  authors: "M. A. Rowe et al."
+  year: 2001
+  title: "Experimental violation of a Bell's inequality with efficient detection"
+  venue: "Nature 409, 791–794"
+  url: "https://doi.org/10.1038/35057215"
+  note: "捕捉イオンを使い、検出の抜け穴を初めて閉じた。"
+- key: hensen2015
+  label: "Hensen et al. 2015"
+  authors: "B. Hensen et al."
+  year: 2015
+  title: "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"
+  venue: "Nature 526, 682–686"
+  url: "https://doi.org/10.1038/nature15759"
+  note: "1.3 km 離れた NV 中心の電子スピンによる、抜け穴なしのベル実験。245 試行、S = 2.42 ± 0.20、p = 0.039。"
+- key: giustina2015
+  label: "Giustina et al. 2015"
+  authors: "M. Giustina et al."
+  year: 2015
+  title: "Significant-Loophole-Free Test of Bell's Theorem with Entangled Photons"
+  venue: "Physical Review Letters 115, 250401"
+  url: "https://doi.org/10.1103/PhysRevLett.115.250401"
+  note: "光子による抜け穴なしのベル実験（ウィーン）。p ≤ 3.74 × 10⁻³¹。"
+- key: shalm2015
+  label: "Shalm et al. 2015"
+  authors: "L. K. Shalm et al."
+  year: 2015
+  title: "Strong Loophole-Free Test of Local Realism"
+  venue: "Physical Review Letters 115, 250402"
+  url: "https://doi.org/10.1103/PhysRevLett.115.250402"
+  note: "光子による抜け穴なしのベル実験（NIST）。補正後の p 値 2.3 × 10⁻⁷。"
+- key: rosenfeld2017
+  label: "Rosenfeld et al. 2017"
+  authors: "W. Rosenfeld et al."
+  year: 2017
+  title: "Event-Ready Bell Test Using Entangled Atoms Simultaneously Closing Detection and Locality Loopholes"
+  venue: "Physical Review Letters 119, 010402"
+  url: "https://doi.org/10.1103/PhysRevLett.119.010402"
+  note: "398 m 離れた原子による事象準備型のベル実験。S = 2.221 ± 0.033。"
+- key: handsteiner2017
+  label: "Handsteiner et al. 2017"
+  authors: "J. Handsteiner et al."
+  year: 2017
+  title: "Cosmic Bell Test: Measurement Settings from Milky Way Stars"
+  venue: "Physical Review Letters 118, 060401"
+  url: "https://doi.org/10.1103/PhysRevLett.118.060401"
+  note: "天の川銀河の星の光で設定を選んだベル実験。"
+- key: rauch2018
+  label: "Rauch et al. 2018"
+  authors: "D. Rauch et al."
+  year: 2018
+  title: "Cosmic Bell Test Using Random Measurement Settings from High-Redshift Quasars"
+  venue: "Physical Review Letters 121, 080403"
+  url: "https://doi.org/10.1103/PhysRevLett.121.080403"
+  note: "遠方のクエーサーの光で設定を選んだベル実験。局所的な説明の仕組みは約 78 億年前より過去に働く必要があるとした。"
+- key: bigbell2018
+  label: "BIG Bell Test 2018"
+  authors: "The BIG Bell Test Collaboration"
+  year: 2018
+  title: "Challenging local realism with human choices"
+  venue: "Nature 557, 212–216"
+  url: "https://doi.org/10.1038/s41586-018-0085-3"
+  note: "約 10 万人がオンラインで入力した選択を、13 のベル実験の設定に使った。"
+- key: storz2023
+  label: "Storz et al. 2023"
+  authors: "S. Storz et al."
+  year: 2023
+  title: "Loophole-free Bell inequality violation with superconducting circuits"
+  venue: "Nature 617, 265–270"
+  url: "https://doi.org/10.1038/s41586-023-05885-0"
+  note: "30 m の極低温マイクロ波回線で結んだ超伝導量子ビットによる抜け穴なしのベル実験。S = 2.0747 ± 0.0033、p < 10⁻¹⁰⁸。"
+- key: nobel2022
+  label: "Nobel Prize 2022"
+  authors: "The Nobel Foundation"
+  year: 2022
+  title: "The Nobel Prize in Physics 2022: Alain Aspect, John F. Clauser, Anton Zeilinger"
+  venue: "nobelprize.org"
+  url: "https://www.nobelprize.org/prizes/physics/2022/summary/"
+  note: "授賞理由は「エンタングルした光子の実験によってベルの不等式の破れを確立し、量子情報科学を開拓したこと」。"
+- key: atlas2024
+  label: "ATLAS 2024"
+  authors: "ATLAS Collaboration"
+  year: 2024
+  title: "Observation of quantum entanglement with top quarks at the ATLAS detector"
+  venue: "Nature 633, 542–547"
+  url: "https://doi.org/10.1038/s41586-024-07824-z"
+  note: "トップクォーク対のエンタングルメントの観測。ベル実験ではない。"
+- key: nadlinger2022
+  label: "Nadlinger et al. 2022"
+  authors: "D. P. Nadlinger et al."
+  year: 2022
+  title: "Experimental quantum key distribution certified by Bell's theorem"
+  venue: "Nature 607, 682–686"
+  url: "https://doi.org/10.1038/s41586-022-04941-5"
+  note: "装置に依存しない量子鍵配送の実証（捕捉イオン）。"
+- key: zhang2022
+  label: "Zhang et al. 2022"
+  authors: "W. Zhang et al."
+  year: 2022
+  title: "A device-independent quantum key distribution system for distant users"
+  venue: "Nature 607, 687–691"
+  url: "https://doi.org/10.1038/s41586-022-04891-y"
+  note: "離れた利用者の間での装置に依存しない量子鍵配送の実証（原子）。"
+- key: jarrett1984
+  label: "Jarrett 1984"
+  authors: "J. P. Jarrett"
+  year: 1984
+  title: "On the Physical Significance of the Locality Conditions in the Bell Arguments"
+  venue: "Noûs 18, 569–589"
+  url: "https://doi.org/10.2307/2214878"
+  note: "ベルの局所性の条件が二つの条件（後にパラメータ独立性・結果独立性と呼ばれる）の連言であることを示した。"
+- key: maudlin2014
+  label: "Maudlin 2014"
+  authors: "T. Maudlin"
+  year: 2014
+  title: "What Bell did"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424010"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424010"
+  note: "EPR の議論と合わせれば、ベルの定理の前提は局所性だけであり、否定されたのは局所性であると論じた。"
+- key: norsen2007
+  label: "Norsen 2007"
+  authors: "T. Norsen"
+  year: 2007
+  title: "Against 'Realism'"
+  venue: "Foundations of Physics 37, 311–340"
+  url: "https://doi.org/10.1007/s10701-007-9104-1"
+  note: "「局所性か実在論か」という二択は誤りであり、実在論は独立した仮定ではないと論じた。"
+- key: norsen2009
+  label: "Norsen 2009"
+  authors: "T. Norsen"
+  year: 2009
+  title: "Local Causality and Completeness: Bell vs. Jarrett"
+  venue: "Foundations of Physics 39, 273–294"
+  url: "https://doi.org/10.1007/s10701-009-9281-1"
+  note: "ジャレットによる局所性の条件の分解（パラメータ独立性・結果独立性）と、ベルの局所因果性の概念を比較し、結果独立性の破れが遠方への因果的な影響を含まないとは言えないことを論じた。モードリンの批判も整理している。"
+- key: norsen2015
+  label: "Norsen 2015"
+  authors: "T. Norsen"
+  year: 2015
+  title: "Are there really two different Bell's theorems?"
+  venue: "International Journal of Quantum Foundations 1, 65–84"
+  url: "https://arxiv.org/abs/1503.05017"
+  note: "ワイズマンの「二つのベルの定理」に対する反論。1964 年の論文は EPR の推論を含めて読むべきであり、前提は局所性だけだと論じた。"
+- key: werner2014
+  label: "Werner 2014"
+  authors: "R. F. Werner"
+  year: 2014
+  title: "Comment on 'What Bell did'"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424011"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424011"
+  note: "モードリンへの反論。ベルの導出は古典的な隠れた変数による記述を仮定しており、操作的な量子論は局所性と両立すると論じた。"
+- key: zukowski2014
+  label: "Żukowski & Brukner 2014"
+  authors: "M. Żukowski, Č. Brukner"
+  year: 2014
+  title: "Quantum non-locality—it ain't necessarily so..."
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424009"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424009"
+  note: "「非局所性」という語は誤解を招くとし、ベルの定理の仮定に古典的な実在論が含まれると論じた。"
+- key: wiseman2014
+  label: "Wiseman 2014"
+  authors: "H. M. Wiseman"
+  year: 2014
+  title: "The two Bell's theorems of John Bell"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424001"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424001"
+  note: "ベルの 1964 年と 1976 年の定理の前提の違いを整理し、論争の両陣営が「局所性」を別の意味で使っていると論じた。"
+- key: wood2015
+  label: "Wood & Spekkens 2015"
+  authors: "C. J. Wood, R. W. Spekkens"
+  year: 2015
+  title: "The lesson of causal discovery algorithms for quantum correlations: causal explanations of Bell-inequality violations require fine-tuning"
+  venue: "New Journal of Physics 17, 033002"
+  url: "https://doi.org/10.1088/1367-2630/17/3/033002"
+  note: "ベル不等式の破れを古典的な因果模型で説明すると、信号を送れないように細部を微調整する必要があることを示した。"
+- key: hossenfelder2020
+  label: "Hossenfelder & Palmer 2020"
+  authors: "S. Hossenfelder, T. Palmer"
+  year: 2020
+  title: "Rethinking Superdeterminism"
+  venue: "Frontiers in Physics 8, 139"
+  url: "https://doi.org/10.3389/fphy.2020.00139"
+  note: "超決定論を擁護する立場からの議論。"
+- key: popescu1994
+  label: "Popescu & Rohrlich 1994"
+  authors: "S. Popescu, D. Rohrlich"
+  year: 1994
+  title: "Quantum nonlocality as an axiom"
+  venue: "Foundations of Physics 24, 379–385"
+  url: "https://doi.org/10.1007/BF02058098"
+  note: "信号不可能性を満たしつつ S = 4 に達する仮想的な相関（PR 箱）を示した。"
+- key: brassard2006
+  label: "Brassard et al. 2006"
+  authors: "G. Brassard, H. Buhrman, N. Linden, A. A. Méthot, A. Tapp, F. Unger"
+  year: 2006
+  title: "Limit on Nonlocality in Any World in Which Communication Complexity Is Not Trivial"
+  venue: "Physical Review Letters 96, 250401"
+  url: "https://doi.org/10.1103/PhysRevLett.96.250401"
+  note: "量子力学より強い相関があると通信の問題が自明になることを論じた。"
+- key: pawlowski2009
+  label: "Pawłowski et al. 2009"
+  authors: "M. Pawłowski, T. Paterek, D. Kaszlikowski, V. Scarani, A. Winter, M. Żukowski"
+  year: 2009
+  title: "Information causality as a physical principle"
+  venue: "Nature 461, 1101–1104"
+  url: "https://doi.org/10.1038/nature08400"
+  note: "情報因果律を提案し、PR 箱がそれを破ることを示した。"
+- key: shimizu2004
+  label: "清水 2004"
+  authors: "清水明"
+  year: 2004
+  title: "新版 量子論の基礎 — その本質のやさしい理解のために"
+  venue: "サイエンス社, ISBN 978-4-7819-1062-8"
+  url: "https://www.saiensu.co.jp/search/?isbn=978-4-7819-1062-8&y=2004"
+  note: "要請から量子論を組み立て、ベルの不等式まで扱う学部生向けの教科書。"
+- key: shirai2012
+  label: "白井ほか 2012"
+  authors: "白井仁人・東克明・森田邦久・渡部鉄兵"
+  year: 2012
+  title: "量子という謎 — 量子力学の哲学入門"
+  venue: "勁草書房, ISBN 978-4-326-70075-2"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784326700752"
+  note: "観測問題、EPR とベルの不等式、コッヘン–シュペッカーの定理、主要な解釈を扱う日本語の入門書。"

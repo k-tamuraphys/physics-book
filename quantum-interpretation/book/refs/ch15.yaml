@@ -1,0 +1,452 @@
+# 第15章「実在論的な解釈 — 多世界・ボーム力学・客観的収縮」の文献。
+# DOI のあるものは Crossref API で書誌を照合した（2026-11-23）。SEP の項目は本文を取得して確認した。
+- key: everett1957
+  label: "Everett 1957"
+  authors: "H. Everett III"
+  year: 1957
+  title: "\"Relative State\" Formulation of Quantum Mechanics"
+  venue: "Reviews of Modern Physics 29(3), 454–462"
+  url: "https://doi.org/10.1103/RevModPhys.29.454"
+  note: "収縮の規則を置かず、観測者を含む全体系の状態ベクトルの発展だけで量子力学を述べる「相対状態」の定式化。多世界解釈の出発点。"
+- key: dewitt1970
+  label: "DeWitt 1970"
+  authors: "B. S. DeWitt"
+  year: 1970
+  title: "Quantum mechanics and reality"
+  venue: "Physics Today 23(9), 30–35"
+  url: "https://doi.org/10.1063/1.3022331"
+  note: "エヴェレットの定式化を「多世界」の描像として広く紹介した解説記事。"
+- key: barrett2023
+  label: "Barrett 2023"
+  authors: "J. A. Barrett"
+  year: 2023
+  title: "Everett's Relative-State Formulation of Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 1998 年、2023 年 6 月 20 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-everett/"
+  note: "エヴェレットの「純粋波動力学」、ドウィットとの往復書簡、ドウィットによる多世界解釈としての再構成の経緯を述べる。"
+- key: vaidman2026
+  label: "Vaidman 2026"
+  authors: "L. Vaidman"
+  year: 2026
+  title: "Many-Worlds Interpretation of Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2002 年、2026 年 6 月 17 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-manyworlds/"
+  note: "多世界解釈の事典項目。世界の定義、選好基底、確率の問題（非整合性の問題を最も深刻な困難とする）、局所性をめぐる論争、収縮理論との実験的な区別可能性を扱う。"
+- key: saunders2010
+  label: "Saunders et al. 2010"
+  authors: "S. Saunders, J. Barrett, A. Kent, D. Wallace（編）"
+  year: 2010
+  title: "Many Worlds? Everett, Quantum Theory, and Reality"
+  venue: "Oxford University Press"
+  url: "https://doi.org/10.1093/acprof:oso/9780199560561.001.0001"
+  note: "エヴェレット解釈をめぐる支持者と批判者の論文集。確率の問題についてのウォレス、ケント、アルバートらの論考を含む。"
+- key: wallace2012
+  label: "Wallace 2012"
+  authors: "D. Wallace"
+  year: 2012
+  title: "The Emergent Multiverse: Quantum Theory according to the Everett Interpretation"
+  venue: "Oxford University Press"
+  url: "https://doi.org/10.1093/acprof:oso/9780199546961.001.0001"
+  note: "デコヒーレンスによって「世界」が創発するという現代的なエヴェレット解釈と、決定理論によるボルンの規則の導出をまとめた専門書。"
+- key: deutsch1999
+  label: "Deutsch 1999"
+  authors: "D. Deutsch"
+  year: 1999
+  title: "Quantum theory of probability and decisions"
+  venue: "Proceedings of the Royal Society of London A 455, 3129–3137"
+  url: "https://doi.org/10.1098/rspa.1999.0443"
+  note: "合理的な行為者の決定理論から、分岐の重みを確率として扱うべきことを導こうとした論文（arXiv:quant-ph/9906015）。"
+- key: wallace2003
+  label: "Wallace 2003"
+  authors: "D. Wallace"
+  year: 2003
+  title: "Everettian rationality: defending Deutsch's approach to probability in the Everett interpretation"
+  venue: "Studies in History and Philosophy of Modern Physics 34(3), 415–439"
+  url: "https://doi.org/10.1016/S1355-2198(03)00036-4"
+  note: "ドイッチュの決定理論的な議論を擁護・精密化した論文。「非整合性の問題」という呼び方を導入した。"
+- key: zurek2005
+  label: "Zurek 2005"
+  authors: "W. H. Zurek"
+  year: 2005
+  title: "Probabilities from entanglement, Born's rule p_k = |ψ_k|² from envariance"
+  venue: "Physical Review A 71(5), 052105"
+  url: "https://doi.org/10.1103/PhysRevA.71.052105"
+  note: "エンタングルした状態の対称性（エンバリアンス）からボルンの規則を導く議論（arXiv:quant-ph/0405161）。"
+- key: sebens2018
+  label: "Sebens & Carroll 2018"
+  authors: "C. T. Sebens, S. M. Carroll"
+  year: 2018
+  title: "Self-locating uncertainty and the origin of probability in Everettian quantum mechanics"
+  venue: "British Journal for the Philosophy of Science 69(1), 25–74"
+  url: "https://doi.org/10.1093/bjps/axw004"
+  note: "分岐の後、結果を見る前の観測者が「自分がどの分岐にいるか」を知らないこと（自己位置の不確かさ）からボルンの規則を導く議論（arXiv:1405.7577）。"
+- key: vaidman1998
+  label: "Vaidman 1998"
+  authors: "L. Vaidman"
+  year: 1998
+  title: "On schizophrenic experiences of the neutron or why we should believe in the many-worlds interpretation of quantum theory"
+  venue: "International Studies in the Philosophy of Science 12(3), 245–261"
+  url: "https://doi.org/10.1080/02698599808573600"
+  note: "測定の後、結果を知る前の観測者の不確かさとして多世界解釈の確率を理解する考えを述べた論文。"
+- key: kent2010
+  label: "Kent 2010"
+  authors: "A. Kent"
+  year: 2010
+  title: "One world versus many: the inadequacy of Everettian accounts of evolution, probability, and scientific confirmation"
+  venue: "In S. Saunders et al. (eds.), Many Worlds?, Oxford University Press, 307–354（arXiv:0905.0624）"
+  url: "https://arxiv.org/abs/0905.0624"
+  note: "多世界解釈による確率と科学的な確証の説明は不十分だと論じた批判。"
+- key: zurek2003
+  label: "Zurek 2003"
+  authors: "W. H. Zurek"
+  year: 2003
+  title: "Decoherence, einselection, and the quantum origins of the classical"
+  venue: "Reviews of Modern Physics 75(3), 715–775"
+  url: "https://doi.org/10.1103/RevModPhys.75.715"
+  note: "デコヒーレンスと環境誘起超選択（指針基底の選択）の総説。"
+- key: debroglie1928
+  label: "de Broglie 1928"
+  authors: "L. de Broglie"
+  year: 1928
+  title: "La nouvelle dynamique des quanta"
+  venue: "In Électrons et Photons: Rapports et Discussions du Cinquième Conseil de Physique (Solvay 1927), Gauthier-Villars, Paris"
+  url: ""
+  note: "1927 年のソルヴェイ会議での報告。波動関数が粒子の運動を導く一階の力学を提示した。英訳と解説は G. Bacciagaluppi, A. Valentini, Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference (Cambridge University Press, 2009) にある。"
+- key: bohm1952
+  label: "Bohm 1952"
+  authors: "D. Bohm"
+  year: 1952
+  title: "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. I"
+  venue: "Physical Review 85, 166–179"
+  url: "https://doi.org/10.1103/PhysRev.85.166"
+  note: "量子力学と同じ予言を与える隠れた変数の理論（ボーム力学）を提案した。"
+- key: bohm1952b
+  label: "Bohm 1952b"
+  authors: "D. Bohm"
+  year: 1952
+  title: "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. II"
+  venue: "Physical Review 85(2), 180–193"
+  url: "https://doi.org/10.1103/PhysRev.85.180"
+  note: "第 I 部の続き。測定過程の分析を含む。"
+- key: goldstein2025
+  label: "Goldstein 2025"
+  authors: "S. Goldstein"
+  year: 2025
+  title: "Bohmian Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2001 年、2025 年 9 月 20 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-bohm/"
+  note: "ボーム力学の事典項目。誘導方程式、同変性と量子平衡、二重スリット、スピンと文脈依存性（アルバートの SG の例）、非局所性、ローレンツ不変性、批判と応答（「多世界解釈の言い換え」という批判を含む）を扱う。"
+- key: durr1992
+  label: "Dürr, Goldstein & Zanghì 1992"
+  authors: "D. Dürr, S. Goldstein, N. Zanghì"
+  year: 1992
+  title: "Quantum equilibrium and the origin of absolute uncertainty"
+  venue: "Journal of Statistical Physics 67(5–6), 843–907"
+  url: "https://doi.org/10.1007/BF01049004"
+  note: "量子平衡仮説を典型性によって正当化し、部分系の条件付き波動関数と実効的な収縮を論じた（arXiv:quant-ph/0308039）。"
+- key: valentini1991
+  label: "Valentini 1991"
+  authors: "A. Valentini"
+  year: 1991
+  title: "Signal-locality, uncertainty, and the subquantum H-theorem. I"
+  venue: "Physics Letters A 156(1–2), 5–11"
+  url: "https://doi.org/10.1016/0375-9601(91)90116-P"
+  note: "量子平衡でない分布が力学的に量子平衡へ緩和するという考えと、非平衡なら信号が送れることを論じた。"
+- key: bell1982
+  label: "Bell 1982"
+  authors: "J. S. Bell"
+  year: 1982
+  title: "On the impossible pilot wave"
+  venue: "Foundations of Physics 12(10), 989–999"
+  url: "https://doi.org/10.1007/BF01889272"
+  note: "パイロット波理論（ボーム力学）を紹介し、それが教科書で無視されてきたことを論じた。Speakable and Unspeakable in Quantum Mechanics に再録。"
+- key: philippidis1979
+  label: "Philippidis, Dewdney & Hiley 1979"
+  authors: "C. Philippidis, C. Dewdney, B. J. Hiley"
+  year: 1979
+  title: "Quantum interference and the quantum potential"
+  venue: "Il Nuovo Cimento B 52(1), 15–28"
+  url: "https://doi.org/10.1007/BF02743566"
+  note: "二重スリットのボーム軌道を数値計算して図示した論文。"
+- key: albert1992
+  label: "Albert 1992"
+  authors: "D. Z. Albert"
+  year: 1992
+  title: "Quantum Mechanics and Experience"
+  venue: "Harvard University Press, Cambridge MA"
+  url: ""
+  note: "量子力学の解釈問題の入門書。SEP \"Bohmian Mechanics\"（Goldstein）によれば、p. 153 で、磁石の極性を反転した SG 装置でボーム力学の結果が変わる例を挙げている。"
+- key: deutsch1996
+  label: "Deutsch 1996"
+  authors: "D. Deutsch"
+  year: 1996
+  title: "Comment on Lockwood"
+  venue: "British Journal for the Philosophy of Science 47(2), 222–228"
+  url: "https://doi.org/10.1093/bjps/47.2.222"
+  note: "パイロット波理論は「慢性的に否認している多宇宙理論」だと批判した。"
+- key: durr2014
+  label: "Dürr et al. 2014"
+  authors: "D. Dürr, S. Goldstein, T. Norsen, W. Struyve, N. Zanghì"
+  year: 2014
+  title: "Can Bohmian mechanics be made relativistic?"
+  venue: "Proceedings of the Royal Society A 470, 20130699"
+  url: "https://doi.org/10.1098/rspa.2013.0699"
+  note: "波動関数から時空の葉層構造を共変的に定める案など、ボーム力学の相対論的な拡張の可能性を論じた（arXiv:1307.1714）。"
+- key: durr2004
+  label: "Dürr et al. 2004"
+  authors: "D. Dürr, S. Goldstein, R. Tumulka, N. Zanghì"
+  year: 2004
+  title: "Bohmian mechanics and quantum field theory"
+  venue: "Physical Review Letters 93(9), 090402"
+  url: "https://doi.org/10.1103/PhysRevLett.93.090402"
+  note: "粒子の生成・消滅を確率的な跳躍として扱う場の量子論版のボーム力学（arXiv:quant-ph/0303156）。"
+- key: holland1993
+  label: "Holland 1993"
+  authors: "P. R. Holland"
+  year: 1993
+  title: "The Quantum Theory of Motion"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511622687"
+  note: "ド・ブロイ–ボーム理論の標準的な教科書。多数の軌道の計算例を含む。"
+- key: durr2009
+  label: "Dürr & Teufel 2009"
+  authors: "D. Dürr, S. Teufel"
+  year: 2009
+  title: "Bohmian Mechanics: The Physics and Mathematics of Quantum Theory"
+  venue: "Springer"
+  url: "https://doi.org/10.1007/b99978"
+  note: "ボーム力学の数学的に丁寧な教科書。量子平衡と典型性の議論を詳しく扱う。"
+- key: ghirardi1986
+  label: "Ghirardi, Rimini & Weber 1986"
+  authors: "G. C. Ghirardi, A. Rimini, T. Weber"
+  year: 1986
+  title: "Unified dynamics for microscopic and macroscopic systems"
+  venue: "Physical Review D 34(2), 470–491"
+  url: "https://doi.org/10.1103/PhysRevD.34.470"
+  note: "時間発展の規則を変更する客観的収縮理論（GRW 理論）の原論文。第15章で扱う。"
+- key: pearle1989
+  label: "Pearle 1989"
+  authors: "P. Pearle"
+  year: 1989
+  title: "Combining stochastic dynamical state-vector reduction with spontaneous localization"
+  venue: "Physical Review A 39(5), 2277–2289"
+  url: "https://doi.org/10.1103/PhysRevA.39.2277"
+  note: "連続的な自発的局在化（CSL）の原型となった論文。"
+- key: ghirardi1990
+  label: "Ghirardi, Pearle & Rimini 1990"
+  authors: "G. C. Ghirardi, P. Pearle, A. Rimini"
+  year: 1990
+  title: "Markov processes in Hilbert space and continuous spontaneous localization of systems of identical particles"
+  venue: "Physical Review A 42(1), 78–89"
+  url: "https://doi.org/10.1103/PhysRevA.42.78"
+  note: "同種粒子にも適用できる CSL 模型を定式化した論文。"
+- key: diosi1987
+  label: "Diósi 1987"
+  authors: "L. Diósi"
+  year: 1987
+  title: "A universal master equation for the gravitational violation of quantum mechanics"
+  venue: "Physics Letters A 120(8), 377–381"
+  url: "https://doi.org/10.1016/0375-9601(87)90681-5"
+  note: "重力に結びつけた収縮の模型の初期の提案。"
+- key: diosi1989
+  label: "Diósi 1989"
+  authors: "L. Diósi"
+  year: 1989
+  title: "Models for universal reduction of macroscopic quantum fluctuations"
+  venue: "Physical Review A 40(3), 1165–1174"
+  url: "https://doi.org/10.1103/PhysRevA.40.1165"
+  note: "重力に関係づけた収縮模型（ディオシ–ペンローズ模型の一方の源）。"
+- key: penrose1996
+  label: "Penrose 1996"
+  authors: "R. Penrose"
+  year: 1996
+  title: "On gravity's role in quantum state reduction"
+  venue: "General Relativity and Gravitation 28(5), 581–600"
+  url: "https://doi.org/10.1007/BF02105068"
+  note: "質量分布の重ね合わせが、重力的な自己エネルギーの差で決まる時間で収縮するという提案。"
+- key: bassi2003
+  label: "Bassi & Ghirardi 2003"
+  authors: "A. Bassi, G. C. Ghirardi"
+  year: 2003
+  title: "Dynamical reduction models"
+  venue: "Physics Reports 379(5–6), 257–426"
+  url: "https://doi.org/10.1016/S0370-1573(03)00103-0"
+  note: "GRW・CSL など力学的収縮模型の詳細な総説。"
+- key: bassi2013
+  label: "Bassi et al. 2013"
+  authors: "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht"
+  year: 2013
+  title: "Models of wave-function collapse, underlying theories, and experimental tests"
+  venue: "Reviews of Modern Physics 85(2), 471–527"
+  url: "https://doi.org/10.1103/RevModPhys.85.471"
+  note: "客観的収縮理論とその実験的検証の総説。arXiv:1204.4325。"
+- key: ghirardi2025
+  label: "Ghirardi & Bassi 2025"
+  authors: "G. C. Ghirardi, A. Bassi"
+  year: 2025
+  title: "Collapse Theories"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2002 年、2025 年 9 月 30 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-collapse/"
+  note: "客観的収縮理論の事典項目。GRW の局在化の定義（幅 d=10⁻⁵ cm のガウス関数、頻度 10⁻¹⁶ s⁻¹）、増幅の仕組み、CSL、実験的制約、尾の問題、閃光と質量密度の存在論、相対論的な模型を扱う。"
+- key: donadi2021
+  label: "Donadi et al. 2021"
+  authors: "S. Donadi, K. Piscicchia, C. Curceanu, L. Diósi, M. Laubenstein, A. Bassi"
+  year: 2021
+  title: "Underground test of gravity-related wave function collapse"
+  venue: "Nature Physics 17(1), 74–78"
+  url: "https://doi.org/10.1038/s41567-020-1008-4"
+  note: "グランサッソ地下研究所のゲルマニウム検出器で自発放射を探し、パラメータのない最も単純なディオシ–ペンローズ模型を排除した（R0 > 0.54×10⁻¹⁰ m、95% 信頼水準）。"
+- key: carlesso2022
+  label: "Carlesso et al. 2022"
+  authors: "M. Carlesso, S. Donadi, L. Ferialdi, M. Paternostro, H. Ulbricht, A. Bassi"
+  year: 2022
+  title: "Present status and future challenges of non-interferometric tests of collapse models"
+  venue: "Nature Physics 18(3), 243–250"
+  url: "https://doi.org/10.1038/s41567-021-01489-5"
+  note: "干渉によらない収縮模型の検証の現状をまとめた総説。r_C=10⁻⁷ m での CSL の λ の上限を方法ごとに表にしている（arXiv:2203.04231）。"
+- key: adler2007
+  label: "Adler 2007"
+  authors: "S. L. Adler"
+  year: 2007
+  title: "Lower and upper bounds on CSL parameters from latent image formation and IGM heating"
+  venue: "Journal of Physics A 40(12), 2935–2957"
+  url: "https://doi.org/10.1088/1751-8113/40/12/S03"
+  note: "写真乾板の潜像形成などから、CSL の λ を GRW の原案より大きく見積もる提案。"
+- key: tumulka2006
+  label: "Tumulka 2006"
+  authors: "R. Tumulka"
+  year: 2006
+  title: "A relativistic version of the Ghirardi–Rimini–Weber model"
+  venue: "Journal of Statistical Physics 125(4), 821–840"
+  url: "https://doi.org/10.1007/s10955-006-9227-3"
+  note: "閃光の存在論を使った、相互作用のない粒子についての GRW 模型の相対論的な版。"
+- key: bild2023
+  label: "Bild et al. 2023"
+  authors: "M. Bild, M. Fadel, Y. Yang, U. von Lüpke, P. Martin, A. Bruno, Y. Chu"
+  year: 2023
+  title: "Schrödinger cat states of a 16-microgram mechanical oscillator"
+  venue: "Science 380(6642), 274–278"
+  url: "https://doi.org/10.1126/science.adf7553"
+  note: "有効質量 16 μg の結晶振動子で猫状態を作った実験。重ね合わせの空間的な広がりは非常に小さい（約 10⁻¹⁸ m。Pedalino et al. 2026 による）。"
+- key: fein2019
+  label: "Fein et al. 2019"
+  authors: "Y. Y. Fein, P. Geyer, P. Zwick, F. Kiałka, S. Pedalino, M. Mayor, S. Gerlich, M. Arndt"
+  year: 2019
+  title: "Quantum superposition of molecules beyond 25 kDa"
+  venue: "Nature Physics 15(12), 1242–1245"
+  url: "https://doi.org/10.1038/s41567-019-0663-9"
+  note: "質量 25,000 Da を超える分子で物質波の干渉を観測した実験。"
+- key: pedalino2026
+  label: "Pedalino et al. 2026"
+  authors: "S. Pedalino, B. E. Ramírez-Galindo, R. Ferstl, K. Hornberger, M. Arndt, S. Gerlich"
+  year: 2026
+  title: "Probing quantum mechanics with nanoparticle matter-wave interferometry"
+  venue: "Nature 649, 866–870"
+  url: "https://doi.org/10.1038/s41586-025-09917-9"
+  note: "7,000 個以上のナトリウム原子からなる 170,000 Da 超の微粒子（直径約 8 nm）で干渉を観測した実験。比較として抗体 IgG（約 150 kDa）を挙げる。arXiv:2507.21211（題名は異なる）。"
+- key: arndt1999
+  label: "Arndt et al. 1999"
+  authors: "M. Arndt, O. Nairz, J. Vos-Andreae, C. Keller, G. van der Zouw, A. Zeilinger"
+  year: 1999
+  title: "Wave–particle duality of C60 molecules"
+  venue: "Nature 401, 680–682"
+  url: "https://doi.org/10.1038/44348"
+  note: "フラーレン C60（720 Da）の回折格子による干渉を観測した実験。"
+- key: tonomura1989
+  label: "Tonomura et al. 1989"
+  authors: "A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, H. Ezawa"
+  year: 1989
+  title: "Demonstration of single-electron buildup of an interference pattern"
+  venue: "American Journal of Physics 57(2), 117–120"
+  url: "https://doi.org/10.1119/1.16104"
+  note: "電子線バイプリズムを使い、電子が 1 個ずつ到着して干渉縞が積み上がる様子を記録した実験。"
+- key: harrigan2010
+  label: "Harrigan & Spekkens 2010"
+  authors: "N. Harrigan, R. W. Spekkens"
+  year: 2010
+  title: "Einstein, incompleteness, and the epistemic view of quantum states"
+  venue: "Foundations of Physics 40, 125–157"
+  url: "https://doi.org/10.1007/s10701-009-9347-0"
+  note: "存在論的モデルの枠組みを整理し、ψ完全・ψ補完・ψ認識的の分類を導入した。"
+- key: maudlin1995
+  label: "Maudlin 1995"
+  authors: "T. Maudlin"
+  year: 1995
+  title: "Three measurement problems"
+  venue: "Topoi 14, 7–15"
+  url: "https://doi.org/10.1007/BF00763473"
+  note: "波動関数の完全性・線形な発展・測定の確定した結果の三つが両立しないことを示し、観測問題を結果の問題・統計の問題・効果の問題に分けた。"
+- key: bell1990
+  label: "Bell 1990"
+  authors: "J. S. Bell"
+  year: 1990
+  title: "Against 'measurement'"
+  venue: "Physics World 3(8), 33–41。再録：Speakable and Unspeakable in Quantum Mechanics, 2nd ed., Cambridge University Press, 2004"
+  url: "https://doi.org/10.1088/2058-7058/3/8/26"
+  note: "「測定」「装置」「観測者」などの語が基礎理論に現れることを批判し、教科書的な扱いを「実用上は十分（FAPP）」にとどまると論じた。"
+- key: myrvold2022
+  label: "Myrvold 2022"
+  authors: "W. Myrvold"
+  year: 2022
+  title: "Philosophical Issues in Quantum Theory"
+  venue: "The Stanford Encyclopedia of Philosophy（初版 2016 年、2022 年 3 月 23 日改訂）"
+  url: "https://plato.stanford.edu/entries/qt-issues/"
+  note: "観測問題の定式化の中で、固有値・固有状態リンクを適用すると測定装置の指針が確定した値を持たないことを論じている。"
+- key: myrvold2024
+  label: "Myrvold, Genovese & Shimony 2024"
+  authors: "W. Myrvold, M. Genovese, A. Shimony"
+  year: 2024
+  title: "Bell's Theorem"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2004 年、2024 年 1 月改訂）"
+  url: "https://plato.stanford.edu/entries/bell-theorem/"
+  note: "ベルの定理の仮定の分解、「局所実在論」という語の問題、実験の歴史、定理への応答の選択肢を整理した事典項目。"
+- key: schlosshauer2004
+  label: "Schlosshauer 2004"
+  authors: "M. Schlosshauer"
+  year: 2004
+  title: "Decoherence, the measurement problem, and interpretations of quantum mechanics"
+  venue: "Reviews of Modern Physics 76(4), 1267–1305"
+  url: "https://doi.org/10.1103/RevModPhys.76.1267"
+  note: "デコヒーレンスと観測問題の関係を整理した総説。arXiv:quant-ph/0312059。"
+- key: bell1966
+  label: "Bell 1966"
+  authors: "J. S. Bell"
+  year: 1966
+  title: "On the Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Reviews of Modern Physics 38, 447–452"
+  url: "https://doi.org/10.1103/RevModPhys.38.447"
+  note: "フォン・ノイマンの不可能性証明の仮定を批判し、スピン 1/2 一つについて量子力学の予言を再現する隠れた変数の模型を示した。文脈によらない値の割り当ての困難も論じた。"
+
+- key: albert2010
+  label: "Albert 2010"
+  authors: "D. Z. Albert"
+  year: 2010
+  title: "Probability in the Everett Picture"
+  venue: "In S. Saunders, J. Barrett, A. Kent, D. Wallace (eds.), Many Worlds? Everett, Quantum Theory, and Reality, Oxford University Press, 355–368"
+  url: "https://doi.org/10.1093/acprof:oso/9780199560561.003.0013"
+  note: "決定理論によるボルンの規則の導出への批判。SEP \"Many-Worlds Interpretation of Quantum Mechanics\"（Vaidman）が、決定理論の前提への批判の一つとして挙げている。"
+
+- key: arnquist2022
+  label: "Arnquist et al. 2022"
+  authors: "I. J. Arnquist et al. (Majorana Collaboration)"
+  year: 2022
+  title: "Search for Spontaneous Radiation from Wave Function Collapse in the Majorana Demonstrator"
+  venue: "Physical Review Letters 129, 080401（Erratum: 130, 239902 (2023)）"
+  url: "https://doi.org/10.1103/PhysRevLett.129.080401"
+  note: "地下のゲルマニウム検出器による CSL の X 線信号の探索（arXiv:2202.01343）。白色雑音・質量比例の CSL について、95% 信頼水準で λ/r_C² < 0.494 s⁻¹m⁻²（原子核の可干渉な放射を含める場合）、< 17.4 s⁻¹m⁻²（ほぼ自由な電子だけの場合）を与え、ディオシ–ペンローズ模型について R_0 > 2.54×10⁻¹⁰ m を得た。"
+- key: valentini2010
+  label: "Valentini 2010"
+  authors: "A. Valentini"
+  year: 2010
+  title: "Inflationary cosmology as a probe of primordial quantum mechanics"
+  venue: "Physical Review D 82(6), 063513"
+  url: "https://doi.org/10.1103/PhysRevD.82.063513"
+  note: "インフレーション宇宙論の初期ゆらぎに、量子平衡でない分布の痕跡を探すことを提案した論文。"
+- key: donadi2021b
+  label: "Donadi et al. 2021b"
+  authors: "S. Donadi, K. Piscicchia, R. Del Grande, C. Curceanu, M. Laubenstein, A. Bassi"
+  year: 2021
+  title: "Novel CSL bounds from the noise-induced radiation emission from atoms"
+  venue: "European Physical Journal C 81, 773"
+  url: "https://doi.org/10.1140/epjc/s10052-021-09556-0"
+  note: "CSL による自発放射では、ある範囲のエネルギーで原子核の寄与が電子の寄与を上回ることを示し、グランサッソ地下研究所のゲルマニウム検出器のデータから CSL の上限を得た。"

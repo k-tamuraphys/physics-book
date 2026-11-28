@@ -1,0 +1,329 @@
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+  note: "量子力学の数学的定式化の古典。測定による状態変化（過程 1）とシュレーディンガー方程式による変化（過程 2）を区別した。"
+- key: bohr1935
+  label: "Bohr 1935"
+  authors: "N. Bohr"
+  year: 1935
+  title: "Can quantum-mechanical description of physical reality be considered complete?"
+  venue: "Physical Review 48, 696–702"
+  url: "https://doi.org/10.1103/PhysRev.48.696"
+  note: "EPR 論文へのボーアの応答。同じ題名で発表された。"
+- key: bell1990
+  label: "Bell 1990"
+  authors: "J. S. Bell"
+  year: 1990
+  title: "Against 'measurement'"
+  venue: "Physics World 3(8), 33–41。再録：Speakable and Unspeakable in Quantum Mechanics, 2nd ed., Cambridge University Press, 2004"
+  url: "https://doi.org/10.1088/2058-7058/3/8/26"
+  note: "「測定」「装置」「観測者」などの語が基礎理論に現れることを批判し、教科書的な扱いを「実用上は十分（FAPP）」にとどまると論じた。"
+- key: myrvold2022
+  label: "Myrvold 2022"
+  authors: "W. Myrvold"
+  year: 2022
+  title: "Philosophical Issues in Quantum Theory"
+  venue: "The Stanford Encyclopedia of Philosophy（初版 2016 年、2022 年 3 月 23 日改訂）"
+  url: "https://plato.stanford.edu/entries/qt-issues/"
+  note: "観測問題の定式化の中で、固有値・固有状態リンクを適用すると測定装置の指針が確定した値を持たないことを論じている。"
+- key: faye2024
+  label: "Faye 2024"
+  authors: "J. Faye"
+  year: 2024
+  title: "Copenhagen Interpretation of Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（2024 年 5 月 31 日改訂版）"
+  url: "https://plato.stanford.edu/entries/qm-copenhagen/"
+  note: "コペンハーゲン解釈についての事典項目。ボーア、ハイゼンベルク、フォン・ノイマンの切断の扱いの違いに触れている。"
+- key: schlosshauer2011
+  label: "Schlosshauer & Camilleri 2011"
+  authors: "M. Schlosshauer, K. Camilleri"
+  year: 2011
+  title: "What classicality? Decoherence and Bohr's classical concepts"
+  venue: "AIP Conference Proceedings 1327, 26–35（arXiv:1009.4072）"
+  url: "https://doi.org/10.1063/1.3567426"
+  note: "ハイゼンベルク切断の出典（1934〜35 年の講演・論考と EPR への未公刊の応答原稿）と、ボーア・ハイゼンベルク・フォン・ノイマンの切断の考えの違いを整理している。"
+- key: camilleri2015
+  label: "Camilleri & Schlosshauer 2015"
+  authors: "K. Camilleri, M. Schlosshauer"
+  year: 2015
+  title: "Niels Bohr as philosopher of experiment: Does decoherence theory challenge Bohr's doctrine of classical concepts?"
+  venue: "Studies in History and Philosophy of Modern Physics 49, 73–83"
+  url: "https://doi.org/10.1016/j.shpsb.2015.01.005"
+  note: "ボーアの古典的概念の教義は実験の営みについての認識論的な主張であり、デコヒーレンスはそれを反駁も正当化もしないと論じた。arXiv:1502.06547。"
+- key: shimizu2002
+  label: "清水 2002"
+  authors: "清水明"
+  year: 2002
+  title: "量子測定の原理とその問題点"
+  venue: "数理科学 No. 469（2002 年 7 月号）、サイエンス社"
+  url: "https://web.archive.org/web/20220814190321/https://as2.c.u-tokyo.ac.jp/archive/MathSci469(2002).pdf"
+  note: "射影仮説の二つの役割、Heisenberg cut の位置の任意性、POVM の導出を論じた解説。"
+- key: englert1988
+  label: "Englert, Schwinger & Scully 1988"
+  authors: "B.-G. Englert, J. Schwinger, M. O. Scully"
+  year: 1988
+  title: "Is spin coherence like Humpty-Dumpty? I. Simplified treatment"
+  venue: "Foundations of Physics 18(10), 1045–1056"
+  url: "https://doi.org/10.1007/BF01909939"
+  note: "シュテルン–ゲルラッハ装置で分けたビームを再合流させてスピンの状態を元に戻すには、極めて高い精度が必要であることを示した理論的解析。"
+- key: durr1998
+  label: "Dürr, Nonn & Rempe 1998"
+  authors: "S. Dürr, T. Nonn, G. Rempe"
+  year: 1998
+  title: "Origin of quantum-mechanical complementarity probed by a 'which-way' experiment in an atom interferometer"
+  venue: "Nature 395, 33–37"
+  url: "https://doi.org/10.1038/25653"
+  note: "原子干渉計で、経路を原子の内部状態に記録すると干渉縞が消えることを示した実験。"
+- key: helstrom1976
+  label: "Helstrom 1976"
+  authors: "C. W. Helstrom"
+  year: 1976
+  title: "Quantum Detection and Estimation Theory"
+  venue: "Academic Press（Mathematics in Science and Engineering 123）"
+  url: ""
+  note: "量子状態の最適な識別（ヘルストロム限界）を含む量子検出理論の古典的な教科書。"
+- key: wigner1961
+  label: "Wigner 1961"
+  authors: "E. P. Wigner"
+  year: 1961
+  title: "Remarks on the Mind-Body Question"
+  venue: "I. J. Good (ed.), The Scientist Speculates, Heinemann, London。再録：The Collected Works of Eugene Paul Wigner, Vol. B/6, Springer, 1995, pp. 247–260"
+  url: "https://doi.org/10.1007/978-3-642-78374-6_20"
+  note: "ウィグナーの友人の思考実験の原典。意識を持つ観測者のところで線形な時間発展が破れる可能性を論じた。"
+- key: kochen1967
+  label: "Kochen & Specker 1967"
+  authors: "S. Kochen, E. P. Specker"
+  year: 1967
+  title: "The Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Journal of Mathematics and Mechanics 17, 59–87（現 Indiana University Mathematics Journal）"
+  url: "https://doi.org/10.1512/iumj.1968.17.17004"
+  note: "3 次元の 117 本の方向を使って、非文脈的な値の割り当てが不可能であることを示した。量子ビット 1 個の隠れた変数の模型も含む。"
+- key: gibney2025
+  label: "Gibney 2025"
+  authors: "E. Gibney"
+  year: 2025
+  title: "Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows"
+  venue: "Nature 643, 1175–1179"
+  url: "https://doi.org/10.1038/d41586-025-02342-y"
+  note: "量子力学の論文著者ら 1,101 人への調査。最多の立場（コペンハーゲン解釈）でも約 36% で、過半数を得た立場はない。数値は Nature が記事とともに公開した回答データ（Full survey results data）の集計による。2025 年 8 月 12 日の訂正で、多世界解釈と無矛盾歴史を一つの選択肢にまとめたのは誤りだったとされた。"
+- key: pedalino2026
+  label: "Pedalino et al. 2026"
+  authors: "S. Pedalino, B. E. Ramírez-Galindo, R. Ferstl, K. Hornberger, M. Arndt, S. Gerlich"
+  year: 2026
+  title: "Probing quantum mechanics with nanoparticle matter-wave interferometry"
+  venue: "Nature 649, 866–870"
+  url: "https://doi.org/10.1038/s41586-025-09917-9"
+  note: "7,000 個以上のナトリウム原子からなる 170,000 Da 超の微粒子（直径約 8 nm）で干渉を観測した実験。比較として抗体 IgG（約 150 kDa）を挙げる。arXiv:2507.21211（題名は異なる）。"
+- key: bild2023
+  label: "Bild et al. 2023"
+  authors: "M. Bild, M. Fadel, Y. Yang, U. von Lüpke, P. Martin, A. Bruno, Y. Chu"
+  year: 2023
+  title: "Schrödinger cat states of a 16-microgram mechanical oscillator"
+  venue: "Science 380(6642), 274–278"
+  url: "https://doi.org/10.1126/science.adf7553"
+  note: "有効質量 16.2 μg の力学的振動子を、逆の位相で振動する二つの状態の重ね合わせ（猫状態）に置き、そのデコヒーレンスを調べた。arXiv:2211.00449。"
+- key: nobel2025
+  label: "Nobel Prize 2025"
+  authors: "The Nobel Foundation"
+  year: 2025
+  title: "The Nobel Prize in Physics 2025"
+  venue: "NobelPrize.org"
+  url: "https://www.nobelprize.org/prizes/physics/2025/summary/"
+  note: "J. Clarke、M. H. Devoret、J. M. Martinis に、電気回路における巨視的な量子トンネル効果とエネルギーの量子化の発見に対して授与された。"
+- key: devoret1985
+  label: "Devoret, Martinis & Clarke 1985"
+  authors: "M. H. Devoret, J. M. Martinis, J. Clarke"
+  year: 1985
+  title: "Measurements of macroscopic quantum tunneling out of the zero-voltage state of a current-biased Josephson junction"
+  venue: "Physical Review Letters 55, 1908–1911"
+  url: "https://doi.org/10.1103/PhysRevLett.55.1908"
+  note: "電気回路の巨視的な自由度のトンネル効果を測定した。2025 年ノーベル物理学賞の対象となった研究の一つ。"
+- key: howard2004
+  label: "Howard 2004"
+  authors: "D. Howard"
+  year: 2004
+  title: "Who Invented the “Copenhagen Interpretation”? A Study in Mythology"
+  venue: "Philosophy of Science 71(5), 669–682"
+  url: "https://doi.org/10.1086/425941"
+  note: "統一された「コペンハーゲン解釈」は 1950 年代半ばの構成物であり、主にハイゼンベルクに由来し、ボーアの相補性には収縮も特権的な観測者も含まれないと論じた歴史研究。"
+- key: heisenberg1955
+  label: "Heisenberg 1955"
+  authors: "W. Heisenberg"
+  year: 1955
+  title: "The Development of the Interpretation of the Quantum Theory"
+  venue: "W. Pauli (ed.), Niels Bohr and the Development of Physics, Pergamon, London, pp. 12–29"
+  url: ""
+  note: "「コペンハーゲン解釈」という語が初めて現れる文献とされる（Howard 2004、Faye 2024 による）。"
+- key: heisenberg1958
+  label: "Heisenberg 1958"
+  authors: "W. Heisenberg"
+  year: 1958
+  title: "Physics and Philosophy: The Revolution in Modern Science"
+  venue: "George Allen & Unwin, London"
+  url: ""
+  note: "一般向けの著書。第3章「量子論のコペンハーゲン解釈」で、確率関数は客観的な要素（可能性・傾向）と主観的な要素（知識）を併せ持つこと、可能なものから現実のものへの移行は対象と測定装置（およびそれを通じて外界）との相互作用が働いた時点で起き、観測者の心による結果の受け取りとは結びつかないこと、確率関数の不連続な変化は知識の不連続な変化の表れであることを述べた。"
+- key: bohr1928
+  label: "Bohr 1928"
+  authors: "N. Bohr"
+  year: 1928
+  title: "The Quantum Postulate and the Recent Development of Atomic Theory"
+  venue: "Nature 121, 580–590"
+  url: "https://doi.org/10.1038/121580a0"
+  note: "1927 年 9 月のコモ講演の刊行版。相補性の考えを初めて公にした。"
+- key: bohr1949
+  label: "Bohr 1949"
+  authors: "N. Bohr"
+  year: 1949
+  title: "Discussion with Einstein on Epistemological Problems in Atomic Physics"
+  venue: "P. A. Schilpp (ed.), Albert Einstein: Philosopher-Scientist, The Library of Living Philosophers, Vol. 7, Evanston, Illinois"
+  url: ""
+  note: "アインシュタインとの論争の回顧。実験装置と結果は古典的概念を用いた言葉で記述しなければならないこと、「現象」は実験配置の全体を含むことを述べた。"
+- key: landsman2007
+  label: "Landsman 2007"
+  authors: "N. P. Landsman"
+  year: 2007
+  title: "Between classical and quantum"
+  venue: "J. Butterfield, J. Earman (eds.), Philosophy of Physics, Part A (Handbook of the Philosophy of Science), Elsevier/North-Holland, Amsterdam, pp. 417–553（arXiv:quant-ph/0506082）"
+  url: "https://doi.org/10.1016/B978-044451560-5/50008-7"
+  note: "古典極限、デコヒーレンス、コペンハーゲン解釈とハイゼンベルク切断の関係についての詳しい総説。"
+- key: zinkernagel2016
+  label: "Zinkernagel 2016"
+  authors: "H. Zinkernagel"
+  year: 2016
+  title: "Niels Bohr on the wave function and the classical/quantum divide"
+  venue: "Studies in History and Philosophy of Modern Physics 53, 9–19（arXiv:1603.00353）"
+  url: "https://doi.org/10.1016/j.shpsb.2015.11.001"
+  note: "ボーアの波動関数観を「記号的」と読み、古典的記述と量子的記述の相互依存を論じた。"
+- key: englert1996
+  label: "Englert 1996"
+  authors: "B.-G. Englert"
+  year: 1996
+  title: "Fringe Visibility and Which-Way Information: An Inequality"
+  venue: "Physical Review Letters 77, 2154–2157"
+  url: "https://doi.org/10.1103/PhysRevLett.77.2154"
+  note: "経路の識別可能性 D と干渉縞の明瞭度 V について D^2+V^2≤1 を示した。"
+- key: durr1998b
+  label: "Dürr, Nonn & Rempe 1998b"
+  authors: "S. Dürr, T. Nonn, G. Rempe"
+  year: 1998
+  title: "Fringe Visibility and Which-Way Information in an Atom Interferometer"
+  venue: "Physical Review Letters 81, 5705–5709"
+  url: "https://doi.org/10.1103/PhysRevLett.81.5705"
+  note: "原子干渉計で経路情報が不完全な場合の D と V を独立に測り、D^2+V^2≤1 とよく一致することを確かめた。"
+- key: wootters1979
+  label: "Wootters & Zurek 1979"
+  authors: "W. K. Wootters, W. H. Zurek"
+  year: 1979
+  title: "Complementarity in the double-slit experiment: Quantum nonseparability and a quantitative statement of Bohr's principle"
+  venue: "Physical Review D 19, 473–484"
+  url: "https://doi.org/10.1103/PhysRevD.19.473"
+  note: "二重スリットで、経路情報と干渉縞の鮮明さの間の定量的な相補性を論じた先駆的論文。"
+- key: mermin1989
+  label: "Mermin 1989"
+  authors: "N. D. Mermin"
+  year: 1989
+  title: "What's Wrong with this Pillow?"
+  venue: "Physics Today 42(4), 9–11"
+  url: "https://doi.org/10.1063/1.2810963"
+  note: "コペンハーゲン解釈を一言で要約するなら「黙って計算せよ」になる、と皮肉を込めて書いたコラム。"
+- key: mermin2004
+  label: "Mermin 2004"
+  authors: "N. D. Mermin"
+  year: 2004
+  title: "Could Feynman Have Said This?"
+  venue: "Physics Today 57(5), 10–11"
+  url: "https://doi.org/10.1063/1.1768652"
+  note: "「黙って計算せよ」がファインマンの言葉として流布していることを取り上げ、量子力学の基礎の文脈でこの句を最初に使ったのは 1989 年の自分のコラムだという仮説を述べた。"
+- key: ballentine1970
+  label: "Ballentine 1970"
+  authors: "L. E. Ballentine"
+  year: 1970
+  title: "The Statistical Interpretation of Quantum Mechanics"
+  venue: "Reviews of Modern Physics 42, 358–381"
+  url: "https://doi.org/10.1103/RevModPhys.42.358"
+  note: "状態ベクトルは個々の系ではなく、同じように準備された系の集団（アンサンブル）を記述するとする統計的解釈の代表的論文。"
+- key: dirac1930
+  label: "Dirac 1930"
+  authors: "P. A. M. Dirac"
+  year: 1930
+  title: "The Principles of Quantum Mechanics"
+  venue: "Clarendon Press, Oxford"
+  url: ""
+  note: "量子力学の標準的な教科書の原型。測定による状態の変化を規則として述べた。"
+- key: tanimura2025
+  label: "谷村 2025"
+  authors: "谷村省吾"
+  year: 2025
+  title: "「コペンハーゲン解釈」って呼ぶのをやめよう"
+  venue: "第11回 QUATUO 研究会（岡山大学）講演スライド、2025 年 1 月 11 日"
+  url: "https://nagoya.repo.nii.ac.jp/record/2011890/files/Tanimura_20250111_Copenhagen_interpretation.pdf"
+  note: "「コペンハーゲン解釈」には合意された定義がないことを、教科書の調査と歴史研究をもとに指摘し、この語を使うなら自分の定義を明示すべきだと論じた。"
+- key: hotta2014
+  label: "堀田 2014"
+  authors: "堀田昌寛"
+  year: 2014
+  title: "波動関数の収縮はパラドクスではない。"
+  venue: "ブログ「Quantum Universe」、2014 年 4 月 5 日"
+  url: "https://mhotta.hatenablog.com/entry/2014/04/05/094917"
+  note: "現代的コペンハーゲン解釈では量子状態は認識論的な情報概念であり、収縮は測定による知識の増加にすぎない、とする立場を述べた記事。"
+
+- key: machluf2013
+  label: "Machluf, Japha & Folman 2013"
+  authors: "S. Machluf, Y. Japha, R. Folman"
+  year: 2013
+  title: "Coherent Stern–Gerlach momentum splitting on an atom chip"
+  venue: "Nature Communications 4, 2424"
+  url: "https://doi.org/10.1038/ncomms3424"
+  note: "原子チップ上で冷却原子をシュテルン–ゲルラッハ型の磁場勾配で分離し、干渉を観測した実験。"
+- key: margalit2021
+  label: "Margalit et al. 2021"
+  authors: "Y. Margalit, O. Dobkowski, Z. Zhou, O. Amit, Y. Japha, S. Moukouri, D. Rohrlich, A. Mazumdar, S. Bose, C. Henkel, R. Folman"
+  year: 2021
+  title: "Realization of a complete Stern-Gerlach interferometer: Toward a test of quantum gravity"
+  venue: "Science Advances 7(22), eabg2879"
+  url: "https://doi.org/10.1126/sciadv.abg2879"
+  note: "分離と再合流をすべて磁場勾配で行う、完全なシュテルン–ゲルラッハ干渉計の実現。"
+- key: lawrence2025
+  label: "Lawrence 2025"
+  authors: "J. Lawrence"
+  year: 2025
+  title: "The original Wigner's-Friend scenarios"
+  venue: "arXiv:2509.13470 [quant-ph]（プレプリント、2025 年 9 月 16 日投稿）"
+  url: "https://arxiv.org/abs/2509.13470"
+  note: "ウィグナーとエヴェレットのもとの友人の思考実験を整理した解説。ウィグナーが後にツェーの 1970 年の論文に説得されて意識による収縮の考えを改めたと述べ、典拠として M. Esfeld, Essay review: Wigner's view of physical reality, Studies in History and Philosophy of Modern Physics 30(1), 145–154 (1999) を挙げる。"
+- key: zeh1970
+  label: "Zeh 1970"
+  authors: "H. D. Zeh"
+  year: 1970
+  title: "On the interpretation of measurement in quantum theory"
+  venue: "Foundations of Physics 1, 69–76"
+  url: "https://doi.org/10.1007/BF00708656"
+  note: "巨視的な系は環境から孤立させられず、必ず環境とエンタングルすることを指摘した。デコヒーレンスの考えの出発点とされる論文。"
+- key: schmid2025
+  label: "Schmid, Yīng & Leifer 2025"
+  authors: "D. Schmid, Y. Yīng, M. Leifer"
+  year: 2025
+  title: "Copenhagenish interpretations of quantum mechanics"
+  venue: "arXiv:2506.00112 [quant-ph]（プレプリント。v2 2025 年 7 月 24 日）"
+  url: "https://arxiv.org/abs/2506.00112"
+  note: "ボーアらの精神に連なる現代の解釈を「コペンハーゲン風」と総称し、Observers Observe・Universality・Anti-ψ-ontology・Completeness の四つの要請で特徴づける。"
+- key: esfeld1999
+  label: "Esfeld 1999"
+  authors: "M. Esfeld"
+  year: 1999
+  title: "Essay Review: Wigner's View of Physical Reality"
+  venue: "Studies in History and Philosophy of Modern Physics 30(1), 145–154"
+  url: "https://doi.org/10.1016/S1355-2198(98)00031-8"
+  note: "ウィグナーの著作集（Collected Works, Part B, Vol. 6: Philosophical Reflections and Syntheses）の書評論文。"
+- key: crull2011
+  label: "Crull & Bacciagaluppi 2011"
+  authors: "E. Crull, G. Bacciagaluppi"
+  year: 2011
+  title: "Translation of: W. Heisenberg, ‘Ist eine deterministische Ergänzung der Quantenmechanik möglich?’"
+  venue: "PhilSci-Archive 8590（プレプリント）。原文は W. Pauli, Wissenschaftlicher Briefwechsel, Bd. II, Springer, 1985, pp. 409–418"
+  url: "http://philsci-archive.pitt.edu/8590/"
+  note: "EPR 論文を受けてハイゼンベルクが 1935 年に書き、生前には公刊されなかった原稿の英訳と解説。切断は観測者の方向へはいくらでも動かせるが原子的な系の方向へは任意には動かせないこと、切断の位置は物理的には定まらないことを論じている。"

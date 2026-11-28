@@ -1,0 +1,320 @@
+- key: schmid2025
+  label: "Schmid, Yīng & Leifer 2025"
+  authors: "D. Schmid, Y. Yīng, M. Leifer"
+  year: 2025
+  title: "Copenhagenish interpretations of quantum mechanics"
+  venue: "arXiv:2506.00112 [quant-ph]（プレプリント。v2 2025 年 7 月 24 日）"
+  url: "https://arxiv.org/abs/2506.00112"
+  note: "ボーアらの精神に連なる現代の解釈を「コペンハーゲン風」と総称し、Observers Observe・Universality・Anti-ψ-ontology・Completeness の四つの要請で特徴づける。結果を相対化する立場と、視点の組合せを禁じる立場を区別する。"
+- key: caves2002
+  label: "Caves, Fuchs & Schack 2002"
+  authors: "C. M. Caves, C. A. Fuchs, R. Schack"
+  year: 2002
+  title: "Quantum probabilities as Bayesian probabilities"
+  venue: "Physical Review A 65, 022305"
+  url: "https://doi.org/10.1103/PhysRevA.65.022305"
+  note: "量子力学の確率を、賭けの整合性で定義されるベイズ的（主観的）確率として読む立場の出発点。"
+- key: fuchs2013
+  label: "Fuchs & Schack 2013"
+  authors: "C. A. Fuchs, R. Schack"
+  year: 2013
+  title: "Quantum-Bayesian coherence"
+  venue: "Reviews of Modern Physics 85, 1693–1715"
+  url: "https://doi.org/10.1103/RevModPhys.85.1693"
+  note: "ボルンの規則を、ダッチブックの整合性に加わる、異なる測定の確率の間の規範として書き直す総説。"
+- key: fuchs2014
+  label: "Fuchs, Mermin & Schack 2014"
+  authors: "C. A. Fuchs, N. D. Mermin, R. Schack"
+  year: 2014
+  title: "An introduction to QBism with an application to the locality of quantum mechanics"
+  venue: "American Journal of Physics 82, 749–754"
+  url: "https://doi.org/10.1119/1.4874855"
+  note: "QBism の入門。QBism では量子力学の「非局所性」が生じないことを詳しく論じる。"
+- key: mermin2014
+  label: "Mermin 2014"
+  authors: "N. D. Mermin"
+  year: 2014
+  title: "Physics: QBism puts the scientist back into science"
+  venue: "Nature 507, 421–423"
+  url: "https://doi.org/10.1038/507421a"
+  note: "QBism を科学の主体（科学者）を理論に取り戻す立場として紹介する論説。"
+- key: healey2026
+  label: "Healey 2026"
+  authors: "R. Healey"
+  year: 2026
+  title: "Quantum-Bayesian and Pragmatist Views of Quantum Theory"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2016 年 12 月 8 日、2026 年 9 月 8 日改訂）"
+  url: "https://plato.stanford.edu/entries/quantum-bayesian/"
+  note: "QBism とプラグマティズムの主張・切断の扱い・批判を概観する事典項目。"
+- key: timpson2008
+  label: "Timpson 2008"
+  authors: "C. G. Timpson"
+  year: 2008
+  title: "Quantum Bayesianism: A study"
+  venue: "Studies in History and Philosophy of Modern Physics 39, 579–609"
+  url: "https://doi.org/10.1016/j.shpsb.2008.03.006"
+  note: "量子ベイズ主義を詳しく検討した批判的研究。"
+- key: debrota2020
+  label: "DeBrota, Fuchs & Schack 2020"
+  authors: "J. B. DeBrota, C. A. Fuchs, R. Schack"
+  year: 2020
+  title: "Respecting One's Fellow: QBism's Analysis of Wigner's Friend"
+  venue: "Foundations of Physics 50, 1859–1874"
+  url: "https://doi.org/10.1007/s10701-020-00369-x"
+  note: "QBism によるウィグナーの友人とフラウヒガー–レナーの議論の分析。"
+- key: rovelli1996
+  label: "Rovelli 1996"
+  authors: "C. Rovelli"
+  year: 1996
+  title: "Relational quantum mechanics"
+  venue: "International Journal of Theoretical Physics 35, 1637–1678"
+  url: "https://doi.org/10.1007/BF02302261"
+  note: "関係的量子力学の原論文。ウィグナーの友人の状況から出発し、状態を観測する系に相対的なものとする。"
+- key: rovelli2025
+  label: "Rovelli 2025"
+  authors: "C. Rovelli"
+  year: 2025
+  title: "Relational Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2002 年 2 月 4 日、2025 年 2 月 4 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-relational/"
+  note: "提唱者による事典項目。速度の相対性との類比、視点間のリンクの強い読みと弱い読み、批判と応答を扱う。"
+- key: smerlak2007
+  label: "Smerlak & Rovelli 2007"
+  authors: "M. Smerlak, C. Rovelli"
+  year: 2007
+  title: "Relational EPR"
+  venue: "Foundations of Physics 37, 427–445"
+  url: "https://doi.org/10.1007/s10701-007-9105-0"
+  note: "EPR の相関を関係的量子力学の立場で読み、遠方への影響を必要としないと論じる。"
+- key: dibiagio2021
+  label: "Di Biagio & Rovelli 2021"
+  authors: "A. Di Biagio, C. Rovelli"
+  year: 2021
+  title: "Stable Facts, Relative Facts"
+  venue: "Foundations of Physics 51, 30"
+  url: "https://doi.org/10.1007/s10701-021-00429-w"
+  note: "相対的な事実と、デコヒーレンスによって安定になる事実を区別する。"
+- key: adlam2023
+  label: "Adlam & Rovelli 2023"
+  authors: "E. Adlam, C. Rovelli"
+  year: 2023
+  title: "Information is Physical: Cross-Perspective Links in Relational Quantum Mechanics"
+  venue: "Philosophy of Physics 1(1)"
+  url: "https://doi.org/10.31389/pop.8"
+  note: "観測者の情報は物理的な変数に蓄えられ、他の観測者が測定で読み出せるという「視点間のリンク」の公準を提案する。厳密には関係的でない事象の集まりを認める。"
+- key: pienaar2021
+  label: "Pienaar 2021"
+  authors: "J. Pienaar"
+  year: 2021
+  title: "A Quintet of Quandaries: Five No-Go Theorems for Relational Quantum Mechanics"
+  venue: "Foundations of Physics 51, 97"
+  url: "https://doi.org/10.1007/s10701-021-00500-6"
+  note: "関係的量子力学の主張の組合せに困難があることを示す五つの不可能性定理。"
+- key: lawrence2023
+  label: "Lawrence, Markiewicz & Żukowski 2023"
+  authors: "J. Lawrence, M. Markiewicz, M. Żukowski"
+  year: 2023
+  title: "Relative Facts of Relational Quantum Mechanics are Incompatible with Quantum Mechanics"
+  venue: "Quantum 7, 1015"
+  url: "https://doi.org/10.22331/q-2023-05-23-1015"
+  note: "デコヒーレンスなしに生じる相対的な事実がボルンの規則と両立しないことを GHZ 型の議論で示したと主張する。"
+- key: drezet2023
+  label: "Drezet 2023"
+  authors: "A. Drezet"
+  year: 2023
+  title: "A Critical Analysis of 'Relative Facts Do Not Exist: Relational Quantum Mechanics Is Incompatible with Quantum Mechanics' by Jay Lawrence, Marcin Markiewicz and Marek Żukowski"
+  venue: "Foundations of Physics 54, 5"
+  url: "https://doi.org/10.1007/s10701-023-00743-5"
+  note: "ローレンスらの議論への反論。"
+- key: griffiths1984
+  label: "Griffiths 1984"
+  authors: "R. B. Griffiths"
+  year: 1984
+  title: "Consistent histories and the interpretation of quantum mechanics"
+  venue: "Journal of Statistical Physics 36, 219–272"
+  url: "https://doi.org/10.1007/BF01015734"
+  note: "無矛盾歴史の方法の原論文。"
+- key: griffiths2024
+  label: "Griffiths 2024"
+  authors: "R. B. Griffiths"
+  year: 2024
+  title: "The Consistent Histories Approach to Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2014 年 8 月 7 日、2024 年 6 月 19 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-consistent-histories/"
+  note: "無矛盾歴史の族、整合条件、単一枠組みの規則を例とともに解説する事典項目。"
+- key: dowker1996
+  label: "Dowker & Kent 1996"
+  authors: "F. Dowker, A. Kent"
+  year: 1996
+  title: "On the consistent histories approach to quantum mechanics"
+  venue: "Journal of Statistical Physics 82, 1575–1646"
+  url: "https://doi.org/10.1007/BF02183396"
+  note: "無矛盾な族が無数にあり、準古典的な族の選択を形式が説明しないことを指摘した批判。"
+- key: gibney2025
+  label: "Gibney 2025"
+  authors: "E. Gibney"
+  year: 2025
+  title: "Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows"
+  venue: "Nature 643, 1175–1179"
+  url: "https://doi.org/10.1038/d41586-025-02342-y"
+  note: "量子力学の論文著者ら 1,101 人への調査。最多の立場（コペンハーゲン解釈）でも約 36% で、過半数を得た立場はない。数値は Nature が公開した回答データの集計による。回答者は無作為に選ばれた標本ではない。"
+- key: healey2012
+  label: "Healey 2012"
+  authors: "R. Healey"
+  year: 2012
+  title: "Quantum Theory: A Pragmatist Approach"
+  venue: "British Journal for the Philosophy of Science 63, 729–771"
+  url: "https://doi.org/10.1093/bjps/axr054"
+  note: "量子状態を、行為者への客観的な助言を与えるものとみなすプラグマティズムの立場。"
+- key: healey2018
+  label: "Healey 2018"
+  authors: "R. Healey"
+  year: 2018
+  title: "Quantum Theory and the Limits of Objectivity"
+  venue: "Foundations of Physics 48, 1568–1589"
+  url: "https://doi.org/10.1007/s10701-018-0216-6"
+  note: "フラウヒガー–レナーの議論を検討し、異なる視点の推論を組み合わせることの限界を論じる。"
+- key: zeilinger1999
+  label: "Zeilinger 1999"
+  authors: "A. Zeilinger"
+  year: 1999
+  title: "A Foundational Principle for Quantum Mechanics"
+  venue: "Foundations of Physics 29, 631–643"
+  url: "https://doi.org/10.1023/A:1018820410908"
+  note: "「基本的な系は 1 ビットの情報を担う」という原理を提案した。"
+- key: brukner2003
+  label: "Brukner & Zeilinger 2003"
+  authors: "Č. Brukner, A. Zeilinger"
+  year: 2003
+  title: "Information and Fundamental Elements of the Structure of Quantum Theory"
+  venue: "L. Castell, O. Ischebeck (eds.), Time, Quantum and Information, Springer, pp. 323–354"
+  url: "https://doi.org/10.1007/978-3-662-10557-3_21"
+  note: "情報の概念から量子論の構造を理解しようとする論考。arXiv:quant-ph/0212084。"
+- key: hossenfelder2020
+  label: "Hossenfelder & Palmer 2020"
+  authors: "S. Hossenfelder, T. Palmer"
+  year: 2020
+  title: "Rethinking Superdeterminism"
+  venue: "Frontiers in Physics 8, 139"
+  url: "https://doi.org/10.3389/fphy.2020.00139"
+  note: "超決定論を擁護する立場からの議論。"
+- key: friederich2023
+  label: "Friederich & Evans 2023"
+  authors: "S. Friederich, P. W. Evans"
+  year: 2023
+  title: "Retrocausality in Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2019 年 6 月 3 日、2023 年 11 月 13 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-retrocausality/"
+  note: "逆向きの因果による量子力学の理解と、その批判を概観する事典項目。"
+- key: frauchiger2018
+  label: "Frauchiger & Renner 2018"
+  authors: "D. Frauchiger, R. Renner"
+  year: 2018
+  title: "Quantum theory cannot consistently describe the use of itself"
+  venue: "Nature Communications 9, 3711"
+  url: "https://doi.org/10.1038/s41467-018-05739-8"
+  note: "二組の友人とウィグナーによる思考実験で、(Q)(C)(S) が同時に成り立たないことを示した。各解釈がどの仮定を満たさないかの表を含む。"
+- key: lazarovici2019
+  label: "Lazarovici & Hubert 2019"
+  authors: "D. Lazarovici, M. Hubert"
+  year: 2019
+  title: "How Quantum Mechanics can consistently describe the use of itself"
+  venue: "Scientific Reports 9, 470"
+  url: "https://doi.org/10.1038/s41598-018-37535-1"
+  note: "ボーム力学の立場から、完全な記述のもとでは矛盾が生じないことと、非局所性と相対論の緊張を論じる。"
+- key: nurgalieva2020
+  label: "Nurgalieva & Renner 2020"
+  authors: "N. Nurgalieva, R. Renner"
+  year: 2020
+  title: "Testing quantum theory with thought experiments"
+  venue: "Contemporary Physics 61, 193–216"
+  url: "https://doi.org/10.1080/00107514.2021.1880075"
+  note: "ウィグナーの友人からフラウヒガー–レナーまでの思考実験と、各解釈の扱いの解説。"
+- key: schmid2023
+  label: "Schmid, Yīng & Leifer 2023"
+  authors: "D. Schmid, Y. Yīng, M. Leifer"
+  year: 2023
+  title: "A review and analysis of six extended Wigner's friend arguments"
+  venue: "arXiv:2308.16220 [quant-ph]（プレプリント）"
+  url: "https://arxiv.org/abs/2308.16220"
+  note: "六つの拡張されたウィグナーの友人の議論を統一的に分析し、局所的友好性の定理を最も動機づけが明確で検証可能なものと評価する。"
+- key: brukner2018
+  label: "Brukner 2018"
+  authors: "Č. Brukner"
+  year: 2018
+  title: "A No-Go Theorem for Observer-Independent Facts"
+  venue: "Entropy 20, 350"
+  url: "https://doi.org/10.3390/e20050350"
+  note: "エンタングルした対を二人の友人が測る拡張されたウィグナーの友人の配置で、観測者によらない事実を仮定するとベル型の不等式が導かれ、量子論がそれを破ることを示した。"
+- key: bong2020
+  label: "Bong et al. 2020"
+  authors: "K.-W. Bong, A. Utreras-Alarcón, F. Ghafari, Y.-C. Liang, N. Tischler, E. G. Cavalcanti, G. J. Pryde, H. M. Wiseman"
+  year: 2020
+  title: "A strong no-go theorem on the Wigner's friend paradox"
+  venue: "Nature Physics 16, 1199–1205"
+  url: "https://doi.org/10.1038/s41567-020-0990-x"
+  note: "局所的友好性の定理の原論文。観測された事象の絶対性・局所性・超決定論の否定から不等式を導き、各側 2 設定ではベルの局所的な相関と一致、3 設定以上では真に大きいことを示した。光子の経路を友人とする原理実証実験を含む。"
+- key: proietti2019
+  label: "Proietti et al. 2019"
+  authors: "M. Proietti, A. Pickston, F. Graffitti, P. Barrow, D. Kundys, C. Branciard, M. Ringbauer, A. Fedrizzi"
+  year: 2019
+  title: "Experimental test of local observer independence"
+  venue: "Science Advances 5, eaaw9832"
+  url: "https://doi.org/10.1126/sciadv.aaw9832"
+  note: "ブルクナーの配置を 6 光子で実現し、CHSH 型の量 S = 2.416 ± 0.075 を得た。"
+- key: wiseman2023
+  label: "Wiseman, Cavalcanti & Rieffel 2023"
+  authors: "H. M. Wiseman, E. G. Cavalcanti, E. G. Rieffel"
+  year: 2023
+  title: "A \"thoughtful\" Local Friendliness no-go theorem: a prospective experiment with new assumptions to suit"
+  venue: "Quantum 7, 1112"
+  url: "https://doi.org/10.22331/q-2023-09-14-1112"
+  note: "友人を量子計算機上の人間並みの人工知能とする将来の実験を提案し、思考を持つ系を観測者とみなす仮定を明示した。"
+- key: zeng2025
+  label: "Zeng, Labib & Russo 2025"
+  authors: "W. Zeng, F. Labib, V. Russo"
+  year: 2025
+  title: "Towards violations of Local Friendliness with quantum computers"
+  venue: "Quantum 9, 1851"
+  url: "https://doi.org/10.22331/q-2025-09-05-1851"
+  note: "量子計算機上の小さな友人による局所的友好性の不等式の破れの試験と、友人の規模の指標。"
+- key: fine1982
+  label: "Fine 1982"
+  authors: "A. Fine"
+  year: 1982
+  title: "Hidden Variables, Joint Probability, and the Bell Inequalities"
+  venue: "Physical Review Letters 48, 291–295"
+  url: "https://doi.org/10.1103/PhysRevLett.48.291"
+  note: "2 者・2 設定・2 結果の場合に、決定論的な局所模型、確率的な局所模型、同時確率分布の存在、CHSH 型不等式の成立が同値であることを示した。"
+- key: fuchs2012
+  label: "Fuchs & Schack 2012"
+  authors: "C. A. Fuchs, R. Schack"
+  year: 2012
+  title: "Bayesian Conditioning, the Reflection Principle, and Quantum Decoherence"
+  venue: "Y. Ben-Menahem, M. Hemmo (eds.), Probability in Physics, Springer, pp. 233–247. arXiv:1103.5950"
+  url: "https://doi.org/10.1007/978-3-642-21329-8_15"
+  note: "フォン・ノイマン連鎖で考えるデコヒーレンスを、物理過程ではなく、行為者の信念についての反省原理の適用として読み直す。"
+- key: cavalcanti2021
+  label: "Cavalcanti 2021"
+  authors: "E. G. Cavalcanti"
+  year: 2021
+  title: "The View from a Wigner Bubble"
+  venue: "Foundations of Physics 51, 39. arXiv:2008.05100"
+  url: "https://doi.org/10.1007/s10701-021-00417-0"
+  note: "局所的友好性の定理が QBism に対して持つ意味を論じる。QBism の局所性の議論は、どんな相関も非局所性の証拠にならないことになり、行き過ぎだと批判する。"
+- key: healey2025
+  label: "Healey 2025"
+  authors: "R. Healey"
+  year: 2025
+  title: "Perspectives in and on Quantum Theory"
+  venue: "Foundations of Physics 55, 25. arXiv:2604.02026"
+  url: "https://doi.org/10.1007/s10701-025-00838-1"
+  note: "プラグマティズムの立場から、測定結果は評価の物理的な文脈に相対的な事実であり、拡張されたウィグナーの友人の状況では絶対的でないと論じる。現実の測定では文脈が実質的に一つなので客観的だとする。"
+- key: bell1990
+  label: "Bell 1990"
+  authors: "J. S. Bell"
+  year: 1990
+  title: "Against 'measurement'"
+  venue: "Physics World 3(8), 33–41。再録：Speakable and Unspeakable in Quantum Mechanics, 2nd ed., Cambridge University Press, 2004"
+  url: "https://doi.org/10.1088/2058-7058/3/8/26"
+  note: "「測定」「情報」などの語が基礎理論に現れることを批判した。「情報？　誰の情報か。何についての情報か」という問いを含む。"

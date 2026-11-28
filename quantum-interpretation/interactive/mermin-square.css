@@ -1,0 +1,284 @@
+/* マーミン–ペレスの魔方陣（図 fig:08-square）。
+   マスの色は静止図と同じ：1・2 列目は青、積が −Î になる 3 列目は橙。
+   文字は本文の文字色で書く。条件が成り立たないことは、色だけでなく ✗ の印でも示す。 */
+.qi-mermin-square {
+  --qm-fill-blue: #cde2fb;
+  --qm-fill-orange: #fbdccf;
+  --qm-edge: var(--text-2, #55534e);
+  --qm-ng: rgba(227, 73, 72, 0.13);
+  --qm-ng-edge: #e34948;
+  --qm-surface: var(--surface, #fff);
+  --qm-math: KaTeX_Main, "Times New Roman", var(--font-ui, sans-serif);
+  --qm-mathit: KaTeX_Math, KaTeX_Main, "Times New Roman", serif;
+  margin: 0 auto;
+  padding: 0.8rem 0.8rem 0.8rem;
+  border: 1px solid var(--border, #e2e0d9);
+  border-radius: 0.4rem;
+  background: var(--qm-surface);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+:root[data-theme="dark"] .qi-mermin-square {
+  --qm-fill-blue: rgba(57, 135, 229, 0.22);
+  --qm-fill-orange: rgba(217, 89, 38, 0.26);
+  --qm-ng: rgba(230, 103, 103, 0.2);
+  --qm-ng-edge: #e66767;
+}
+
+.qi-mermin-square i {
+  font-family: var(--qm-mathit);
+  font-style: italic;
+}
+.qi-mermin-square sub,
+.qi-mermin-square sup {
+  font-size: 0.72em;
+  line-height: 0;
+}
+/* ハット：字の上に ^ を重ねる */
+.qi-mermin-square-hat {
+  position: relative;
+  display: inline-block;
+  font-family: KaTeX_Main, "Times New Roman", serif;
+}
+/* ^ は字と同じ基線に置く。KaTeX_Main の ^ は小文字の高さの字の真上に来る形なので、
+   大文字（Î）では字の高さの差だけ上げる。斜体の傾きの分だけ右へ寄せる。 */
+.qi-mermin-square-hat::before {
+  content: "^";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  font-family: KaTeX_Main, "Times New Roman", serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1em;
+  text-align: center;
+  pointer-events: none;
+  transform: translate(0.05em, -0.02em);
+}
+.qi-mermin-square-hat-cap::before {
+  transform: translate(0.1em, -0.25em);
+}
+.qi-mermin-square-ot {
+  margin: 0 0.16em;
+}
+
+/* ---- 魔方陣 ---- */
+.qi-mermin-square-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(5.2rem, 0.9fr);
+  gap: 0.4rem;
+  max-width: 30rem;
+  margin: 0 auto;
+}
+.qi-mermin-square button.qi-mermin-square-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem;
+  min-width: 0;
+  min-height: 4.6rem;
+  margin: 0;
+  padding: 0.5rem 0.1rem 0.3rem;
+  border: 1px solid var(--qm-edge);
+  border-radius: 0.45rem;
+  color: var(--text, #23221f);
+  font-family: var(--qm-math);
+  cursor: pointer;
+}
+.qi-mermin-square button.qi-mermin-square-cell-plus {
+  background: var(--qm-fill-blue);
+}
+.qi-mermin-square button.qi-mermin-square-cell-minus {
+  background: var(--qm-fill-orange);
+}
+.qi-mermin-square button.qi-mermin-square-cell:hover {
+  border-color: var(--text, #23221f);
+  box-shadow: 0 0 0 1px var(--text, #23221f);
+}
+.qi-mermin-square button:focus-visible {
+  outline: 2px solid var(--accent, #1d4f91);
+  outline-offset: 2px;
+}
+.qi-mermin-square-op {
+  font-size: 1.02rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.qi-mermin-square-value {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+.qi-mermin-square-value-empty {
+  color: var(--muted, #7d7b75);
+  font-weight: 400;
+}
+
+/* 行・列の条件 */
+.qi-mermin-square-stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid transparent;
+  border-radius: 0.35rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.qi-mermin-square-colstat {
+  align-items: center;
+  text-align: center;
+}
+.qi-mermin-square-stat-op {
+  font-family: var(--qm-math);
+  font-size: 1.08em;
+  white-space: nowrap;
+}
+.qi-mermin-square-stat-cur {
+  color: var(--text-2, #55534e);
+  white-space: nowrap;
+}
+.qi-mermin-square-stat-val {
+  margin-left: 0.4em;
+  color: var(--text, #23221f);
+  font-variant-numeric: tabular-nums;
+}
+.qi-mermin-square-colstat .qi-mermin-square-stat-val {
+  display: block;
+  margin-left: 0;
+}
+.qi-mermin-square-mark {
+  font-weight: 700;
+}
+.qi-mermin-square-stat-ok {
+  border-color: var(--border-strong, #c9c6bd);
+}
+.qi-mermin-square-stat-ng {
+  border-color: var(--qm-ng-edge);
+  background: var(--qm-ng);
+}
+.qi-mermin-square-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---- 説明・まとめ・ボタン ---- */
+.qi-mermin-square-hint {
+  max-width: 30rem;
+  margin: 0.5rem auto 0;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+.qi-mermin-square-summary {
+  max-width: 30rem;
+  margin: 0.6rem auto 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-mermin-square-count {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.qi-mermin-square-explain {
+  margin-top: 0.15rem;
+  line-height: 1.7;
+}
+.qi-mermin-square-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  max-width: 30rem;
+  margin: 0.6rem auto 0;
+}
+.qi-mermin-square button.qi-mermin-square-btn {
+  min-height: 1.9rem;
+  padding: 0.12rem 0.7rem;
+  border: 1px solid var(--border-strong, #c9c6bd);
+  border-radius: 0.3rem;
+  background: var(--bg, #fbfaf7);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.84rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.qi-mermin-square button.qi-mermin-square-btn:hover {
+  border-color: var(--accent, #1d4f91);
+}
+
+/* ---- 512 通りの数え上げ ---- */
+.qi-mermin-square-enum {
+  max-width: 30rem;
+  margin: 0.6rem auto 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-mermin-square-enum-title {
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+}
+.qi-mermin-square-enum-scroll {
+  overflow-x: auto;
+}
+.qi-mermin-square table.qi-mermin-square-table {
+  width: 100%;
+  margin: 0.3rem 0;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.qi-mermin-square table.qi-mermin-square-table th,
+.qi-mermin-square table.qi-mermin-square-table td {
+  padding: 0.22em 0.4em;
+  border: 0;
+  border-top: 1px solid var(--border, #e2e0d9);
+  font-family: var(--font-ui, sans-serif);
+  font-weight: 400;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.qi-mermin-square table.qi-mermin-square-table thead th {
+  border-top: 0;
+  color: var(--text-2, #55534e);
+}
+.qi-mermin-square table.qi-mermin-square-table th:first-child {
+  padding-left: 0;
+  text-align: left;
+}
+.qi-mermin-square-enum-note {
+  line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+  .qi-mermin-square {
+    padding: 0.55rem 0.5rem 0.6rem;
+  }
+  .qi-mermin-square-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(4.6rem, 0.8fr);
+    gap: 0.3rem;
+  }
+  .qi-mermin-square-op {
+    font-size: 0.9rem;
+  }
+  .qi-mermin-square-stat {
+    padding: 0.2rem 0.25rem;
+    font-size: 0.76rem;
+  }
+  .qi-mermin-square-rowstat .qi-mermin-square-stat-val {
+    display: block;
+    margin-left: 0;
+  }
+}

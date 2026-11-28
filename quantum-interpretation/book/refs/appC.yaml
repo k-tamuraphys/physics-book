@@ -1,0 +1,1345 @@
+# 付録C「文献案内」の文献。
+# 本文の章で既出の文献は、その章の yaml と同じキーで登録してある。書誌（label, authors, year, title, venue, url）は
+# 章の yaml と同じ内容を写したが、次のキーは改稿でこちらだけを直したので、章の yaml と食い違う
+# （一覧と直した後の値は review/revision-report-appC.md にある。章の yaml をこちらに合わせる）：
+#   label   … nielsen2010, preskill2015, busch2007, myrvold2024, vaidman2026, goldstein2025, ghirardi2025,
+#             fine2017, held2022, barrett2023
+#   authors … shirai2012
+#   venue   … sakurai2020, schmid2023
+#   url     … sakurai2020, tonomura2010
+# 注記（note）は章の yaml のものが使われるので、ここでは省いている。
+# 付録Cで新しく加えた文献には note をつけてある。
+- key: shimizu2004
+  label: "清水 2004"
+  authors: "清水明"
+  year: 2004
+  title: "新版 量子論の基礎 — その本質のやさしい理解のために"
+  venue: "サイエンス社, ISBN 978-4-7819-1062-8"
+  url: "https://www.saiensu.co.jp/search/?isbn=978-4-7819-1062-8&y=2004"
+- key: ishizaka2024
+  label: "石坂ほか 2024"
+  authors: "石坂智・小川朋宏・河内亮周・木村元・林正人"
+  year: 2024
+  title: "量子情報科学入門（第 2 版）"
+  venue: "共立出版, 2024（第 2 版。ISBN 978-4-320-12579-7。初版 2012）"
+  url: "https://www.kyoritsu-pub.co.jp/book/b10080739.html"
+- key: mermin1981
+  label: "Mermin 1981"
+  authors: "N. D. Mermin"
+  year: 1981
+  title: "Bringing home the atomic world: Quantum mysteries for anybody"
+  venue: "American Journal of Physics 49, 940–943"
+  url: "https://doi.org/10.1119/1.12594"
+- key: zurek1991
+  label: "Zurek 1991"
+  authors: "W. H. Zurek"
+  year: 1991
+  title: "Decoherence and the transition from quantum to classical"
+  venue: "Physics Today 44(10), 36–44（改訂版 arXiv:quant-ph/0306072）"
+  url: "https://doi.org/10.1063/1.881293"
+- key: myrvold2022
+  label: "Myrvold 2022"
+  authors: "W. Myrvold"
+  year: 2022
+  title: "Philosophical Issues in Quantum Theory"
+  venue: "The Stanford Encyclopedia of Philosophy（初版 2016 年、2022 年 3 月 23 日改訂）"
+  url: "https://plato.stanford.edu/entries/qt-issues/"
+- key: faye2024
+  label: "Faye 2024"
+  authors: "J. Faye"
+  year: 2024
+  title: "Copenhagen Interpretation of Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（2024 年 5 月 31 日改訂版）"
+  url: "https://plato.stanford.edu/entries/qm-copenhagen/"
+- key: shirai2012
+  label: "白井ほか 2012"
+  authors: "白井仁人・東克明・森田邦久・渡部鉄兵"
+  year: 2012
+  title: "量子という謎 — 量子力学の哲学入門"
+  venue: "勁草書房, ISBN 978-4-326-70075-2"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784326700752"
+- key: feynman1965
+  label: "Feynman, Leighton & Sands 1965"
+  authors: "R. P. Feynman, R. B. Leighton, M. Sands"
+  year: 1965
+  title: "The Feynman Lectures on Physics, Vol. III: Quantum Mechanics"
+  venue: "Addison-Wesley"
+  url: "https://www.feynmanlectures.caltech.edu/III_toc.html"
+- key: sakurai2020
+  label: "Sakurai & Napolitano 2020"
+  authors: "J. J. Sakurai, J. Napolitano"
+  year: 2020
+  title: "Modern Quantum Mechanics (3rd edition)"
+  venue: "Cambridge University Press, ISBN 978-1-108-47322-4"
+  url: "https://doi.org/10.1017/9781108587280"
+- key: peres1993
+  label: "Peres 1993"
+  authors: "A. Peres"
+  year: 1993
+  title: "Quantum Theory: Concepts and Methods"
+  venue: "Kluwer Academic Publishers"
+  url: "https://doi.org/10.1007/0-306-47120-5"
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511976667"
+- key: preskill2015
+  label: "Preskill 2015"
+  authors: "J. Preskill"
+  year: 2015
+  title: "Lecture Notes for Ph219/CS219: Quantum Information"
+  venue: "California Institute of Technology"
+  url: "https://www.preskill.caltech.edu/ph219/"
+- key: wilde2017
+  label: "Wilde 2017"
+  authors: "M. M. Wilde"
+  year: 2017
+  title: "Quantum Information Theory (2nd ed.)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/9781316809976"
+  note: "情報の圧縮や通信の限界を定理として証明していく量子情報理論の教科書。arXiv:1106.1445 で無料の版が読める。"
+- key: plavala2023
+  label: "Plávala 2023"
+  authors: "M. Plávala"
+  year: 2023
+  title: "General probabilistic theories: An introduction"
+  venue: "Physics Reports 1033, 1–64"
+  url: "https://doi.org/10.1016/j.physrep.2023.09.001"
+- key: mermin1985
+  label: "Mermin 1985"
+  authors: "N. D. Mermin"
+  year: 1985
+  title: "Is the Moon There When Nobody Looks? Reality and the Quantum Theory"
+  venue: "Physics Today 38(4), 38–47"
+  url: "https://doi.org/10.1063/1.880968"
+- key: bell1981
+  label: "Bell 1981"
+  authors: "J. S. Bell"
+  year: 1981
+  title: "Bertlmann's socks and the nature of reality"
+  venue: "Journal de Physique Colloques 42, C2-41–C2-62"
+  url: "https://doi.org/10.1051/jphyscol:1981202"
+- key: bell1964
+  label: "Bell 1964"
+  authors: "J. S. Bell"
+  year: 1964
+  title: "On the Einstein Podolsky Rosen paradox"
+  venue: "Physics Physique Fizika 1, 195–200"
+  url: "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+- key: chsh1969
+  label: "Clauser et al. 1969"
+  authors: "J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt"
+  year: 1969
+  title: "Proposed Experiment to Test Local Hidden-Variable Theories"
+  venue: "Physical Review Letters 23, 880–884"
+  url: "https://doi.org/10.1103/PhysRevLett.23.880"
+- key: mermin1993
+  label: "Mermin 1993"
+  authors: "N. D. Mermin"
+  year: 1993
+  title: "Hidden variables and the two theorems of John Bell"
+  venue: "Reviews of Modern Physics 65, 803–815"
+  url: "https://doi.org/10.1103/RevModPhys.65.803"
+- key: myrvold2024
+  label: "Myrvold, Genovese & Shimony 2024"
+  authors: "W. Myrvold, M. Genovese, A. Shimony"
+  year: 2024
+  title: "Bell's Theorem"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2004 年、2024 年 1 月改訂）"
+  url: "https://plato.stanford.edu/entries/bell-theorem/"
+- key: wiseman2014
+  label: "Wiseman 2014"
+  authors: "H. M. Wiseman"
+  year: 2014
+  title: "The two Bell's theorems of John Bell"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424001"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424001"
+- key: leifer2014
+  label: "Leifer 2014"
+  authors: "M. S. Leifer"
+  year: 2014
+  title: "Is the Quantum State Real? An Extended Review of ψ-ontology Theorems"
+  venue: "Quanta 3, 67–155（arXiv:1409.1570）"
+  url: "https://doi.org/10.12743/quanta.v3i1.22"
+- key: brunner2014
+  label: "Brunner et al. 2014"
+  authors: "N. Brunner, D. Cavalcanti, S. Pironio, V. Scarani, S. Wehner"
+  year: 2014
+  title: "Bell nonlocality"
+  venue: "Reviews of Modern Physics 86, 419–478"
+  url: "https://doi.org/10.1103/RevModPhys.86.419"
+- key: budroni2022
+  label: "Budroni et al. 2022"
+  authors: "C. Budroni, A. Cabello, O. Gühne, M. Kleinmann, J.-Å. Larsson"
+  year: 2022
+  title: "Kochen-Specker contextuality"
+  venue: "Reviews of Modern Physics 94, 045007"
+  url: "https://doi.org/10.1103/RevModPhys.94.045007"
+- key: bell1990
+  label: "Bell 1990"
+  authors: "J. S. Bell"
+  year: 1990
+  title: "Against 'measurement'"
+  venue: "Physics World 3(8), 33–41。再録：Speakable and Unspeakable in Quantum Mechanics, 2nd ed., Cambridge University Press, 2004"
+  url: "https://doi.org/10.1088/2058-7058/3/8/26"
+- key: maudlin1995
+  label: "Maudlin 1995"
+  authors: "T. Maudlin"
+  year: 1995
+  title: "Three measurement problems"
+  venue: "Topoi 14, 7–15"
+  url: "https://doi.org/10.1007/BF00763473"
+- key: schlosshauer2004
+  label: "Schlosshauer 2004"
+  authors: "M. Schlosshauer"
+  year: 2004
+  title: "Decoherence, the measurement problem, and interpretations of quantum mechanics"
+  venue: "Reviews of Modern Physics 76(4), 1267–1305"
+  url: "https://doi.org/10.1103/RevModPhys.76.1267"
+- key: adler2003
+  label: "Adler 2003"
+  authors: "S. L. Adler"
+  year: 2003
+  title: "Why decoherence has not solved the measurement problem: a response to P.W. Anderson"
+  venue: "Studies in History and Philosophy of Modern Physics 34, 135–142"
+  url: "https://doi.org/10.1016/S1355-2198(02)00086-2"
+- key: schlosshauer2019
+  label: "Schlosshauer 2019"
+  authors: "M. Schlosshauer"
+  year: 2019
+  title: "Quantum decoherence"
+  venue: "Physics Reports 831, 1–57"
+  url: "https://doi.org/10.1016/j.physrep.2019.10.001"
+- key: arndt2014
+  label: "Arndt & Hornberger 2014"
+  authors: "M. Arndt, K. Hornberger"
+  year: 2014
+  title: "Testing the limits of quantum mechanical superpositions"
+  venue: "Nature Physics 10, 271–277"
+  url: "https://doi.org/10.1038/nphys2863"
+- key: bohr1949
+  label: "Bohr 1949"
+  authors: "N. Bohr"
+  year: 1949
+  title: "Discussion with Einstein on Epistemological Problems in Atomic Physics"
+  venue: "P. A. Schilpp (ed.), Albert Einstein: Philosopher-Scientist, The Library of Living Philosophers, Vol. 7, Evanston, Illinois"
+  url: ""
+- key: heisenberg1958
+  label: "Heisenberg 1958"
+  authors: "W. Heisenberg"
+  year: 1958
+  title: "Physics and Philosophy: The Revolution in Modern Science"
+  venue: "George Allen & Unwin, London"
+  url: ""
+- key: howard2004
+  label: "Howard 2004"
+  authors: "D. Howard"
+  year: 2004
+  title: "Who Invented the “Copenhagen Interpretation”? A Study in Mythology"
+  venue: "Philosophy of Science 71(5), 669–682"
+  url: "https://doi.org/10.1086/425941"
+- key: everett1957
+  label: "Everett 1957"
+  authors: "H. Everett III"
+  year: 1957
+  title: "\"Relative State\" Formulation of Quantum Mechanics"
+  venue: "Reviews of Modern Physics 29(3), 454–462"
+  url: "https://doi.org/10.1103/RevModPhys.29.454"
+- key: vaidman2026
+  label: "Vaidman 2026"
+  authors: "L. Vaidman"
+  year: 2026
+  title: "Many-Worlds Interpretation of Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2002 年、2026 年 6 月 17 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-manyworlds/"
+- key: kent2010
+  label: "Kent 2010"
+  authors: "A. Kent"
+  year: 2010
+  title: "One world versus many: the inadequacy of Everettian accounts of evolution, probability, and scientific confirmation"
+  venue: "In S. Saunders et al. (eds.), Many Worlds?, Oxford University Press, 307–354（arXiv:0905.0624）"
+  url: "https://arxiv.org/abs/0905.0624"
+- key: albert2010
+  label: "Albert 2010"
+  authors: "D. Z. Albert"
+  year: 2010
+  title: "Probability in the Everett Picture"
+  venue: "In S. Saunders, J. Barrett, A. Kent, D. Wallace (eds.), Many Worlds? Everett, Quantum Theory, and Reality, Oxford University Press, 355–368"
+  url: "https://doi.org/10.1093/acprof:oso/9780199560561.003.0013"
+- key: bohm1952
+  label: "Bohm 1952"
+  authors: "D. Bohm"
+  year: 1952
+  title: "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. I"
+  venue: "Physical Review 85, 166–179"
+  url: "https://doi.org/10.1103/PhysRev.85.166"
+- key: bell1982
+  label: "Bell 1982"
+  authors: "J. S. Bell"
+  year: 1982
+  title: "On the impossible pilot wave"
+  venue: "Foundations of Physics 12(10), 989–999"
+  url: "https://doi.org/10.1007/BF01889272"
+- key: goldstein2025
+  label: "Goldstein 2025"
+  authors: "S. Goldstein"
+  year: 2025
+  title: "Bohmian Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2001 年、2025 年 9 月 20 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-bohm/"
+- key: deutsch1996
+  label: "Deutsch 1996"
+  authors: "D. Deutsch"
+  year: 1996
+  title: "Comment on Lockwood"
+  venue: "British Journal for the Philosophy of Science 47(2), 222–228"
+  url: "https://doi.org/10.1093/bjps/47.2.222"
+- key: ghirardi1986
+  label: "Ghirardi, Rimini & Weber 1986"
+  authors: "G. C. Ghirardi, A. Rimini, T. Weber"
+  year: 1986
+  title: "Unified dynamics for microscopic and macroscopic systems"
+  venue: "Physical Review D 34(2), 470–491"
+  url: "https://doi.org/10.1103/PhysRevD.34.470"
+- key: ghirardi2025
+  label: "Ghirardi & Bassi 2025"
+  authors: "G. C. Ghirardi, A. Bassi"
+  year: 2025
+  title: "Collapse Theories"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2002 年、2025 年 9 月 30 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-collapse/"
+- key: carlesso2022
+  label: "Carlesso et al. 2022"
+  authors: "M. Carlesso, S. Donadi, L. Ferialdi, M. Paternostro, H. Ulbricht, A. Bassi"
+  year: 2022
+  title: "Present status and future challenges of non-interferometric tests of collapse models"
+  venue: "Nature Physics 18(3), 243–250"
+  url: "https://doi.org/10.1038/s41567-021-01489-5"
+- key: fuchs2014
+  label: "Fuchs, Mermin & Schack 2014"
+  authors: "C. A. Fuchs, N. D. Mermin, R. Schack"
+  year: 2014
+  title: "An introduction to QBism with an application to the locality of quantum mechanics"
+  venue: "American Journal of Physics 82, 749–754"
+  url: "https://doi.org/10.1119/1.4874855"
+- key: mermin2014
+  label: "Mermin 2014"
+  authors: "N. D. Mermin"
+  year: 2014
+  title: "Physics: QBism puts the scientist back into science"
+  venue: "Nature 507, 421–423"
+  url: "https://doi.org/10.1038/507421a"
+- key: timpson2008
+  label: "Timpson 2008"
+  authors: "C. G. Timpson"
+  year: 2008
+  title: "Quantum Bayesianism: A study"
+  venue: "Studies in History and Philosophy of Modern Physics 39, 579–609"
+  url: "https://doi.org/10.1016/j.shpsb.2008.03.006"
+- key: healey2026
+  label: "Healey 2026"
+  authors: "R. Healey"
+  year: 2026
+  title: "Quantum-Bayesian and Pragmatist Views of Quantum Theory"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2016 年 12 月 8 日、2026 年 9 月 8 日改訂）"
+  url: "https://plato.stanford.edu/entries/quantum-bayesian/"
+- key: rovelli1996
+  label: "Rovelli 1996"
+  authors: "C. Rovelli"
+  year: 1996
+  title: "Relational quantum mechanics"
+  venue: "International Journal of Theoretical Physics 35, 1637–1678"
+  url: "https://doi.org/10.1007/BF02302261"
+- key: rovelli2025
+  label: "Rovelli 2025"
+  authors: "C. Rovelli"
+  year: 2025
+  title: "Relational Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2002 年 2 月 4 日、2025 年 2 月 4 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-relational/"
+- key: pienaar2021
+  label: "Pienaar 2021"
+  authors: "J. Pienaar"
+  year: 2021
+  title: "A Quintet of Quandaries: Five No-Go Theorems for Relational Quantum Mechanics"
+  venue: "Foundations of Physics 51, 97"
+  url: "https://doi.org/10.1007/s10701-021-00500-6"
+- key: griffiths2024
+  label: "Griffiths 2024"
+  authors: "R. B. Griffiths"
+  year: 2024
+  title: "The Consistent Histories Approach to Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2014 年 8 月 7 日、2024 年 6 月 19 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-consistent-histories/"
+- key: dowker1996
+  label: "Dowker & Kent 1996"
+  authors: "F. Dowker, A. Kent"
+  year: 1996
+  title: "On the consistent histories approach to quantum mechanics"
+  venue: "Journal of Statistical Physics 82, 1575–1646"
+  url: "https://doi.org/10.1007/BF02183396"
+- key: epr1935
+  label: "Einstein, Podolsky & Rosen 1935"
+  authors: "A. Einstein, B. Podolsky, N. Rosen"
+  year: 1935
+  title: "Can quantum-mechanical description of physical reality be considered complete?"
+  venue: "Physical Review 47, 777–780"
+  url: "https://doi.org/10.1103/PhysRev.47.777"
+- key: bohr1935
+  label: "Bohr 1935"
+  authors: "N. Bohr"
+  year: 1935
+  title: "Can quantum-mechanical description of physical reality be considered complete?"
+  venue: "Physical Review 48, 696–702"
+  url: "https://doi.org/10.1103/PhysRev.48.696"
+- key: schrodinger1935b
+  label: "Schrödinger 1935b"
+  authors: "E. Schrödinger"
+  year: 1935
+  title: "Die gegenwärtige Situation in der Quantenmechanik"
+  venue: "Die Naturwissenschaften 23, 807–812, 823–828, 844–849（3 回分載）"
+  url: "https://doi.org/10.1007/BF01491891"
+- key: fine2017
+  label: "Fine 2017"
+  authors: "A. Fine"
+  year: 2017
+  title: "The Einstein-Podolsky-Rosen Argument in Quantum Theory"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2004 年、改訂 2017 年）"
+  url: "https://plato.stanford.edu/entries/qt-epr/"
+- key: bacciagaluppi2009
+  label: "Bacciagaluppi & Valentini 2009"
+  authors: "G. Bacciagaluppi, A. Valentini"
+  year: 2009
+  title: "Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9781139194983"
+  note: "1927 年のソルヴェイ会議を再検討した本。"
+- key: jammer1974
+  label: "Jammer 1974"
+  authors: "M. Jammer"
+  year: 1974
+  title: "The Philosophy of Quantum Mechanics: The Interpretations of Quantum Mechanics in Historical Perspective"
+  venue: "John Wiley & Sons, New York"
+  url: ""
+  note: "1974 年までの量子力学の諸解釈を歴史的な視点から整理した本。"
+- key: becker2021
+  label: "ベッカー 2021"
+  authors: "アダム・ベッカー（吉田三知世 訳）"
+  year: 2021
+  title: "実在とは何か — 量子力学に残された究極の問い"
+  venue: "筑摩書房, ISBN 978-4-480-86092-7"
+  url: ""
+  note: "量子力学の解釈をめぐる論争の歴史を扱った一般向けの本の邦訳。"
+- key: takabayashi2010
+  label: "高林 2010"
+  authors: "高林武彦"
+  year: 2010
+  title: "量子論の発展史"
+  venue: "筑摩書房（ちくま学芸文庫）, ISBN 978-4-480-09319-6"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784480093196"
+  note: "古典論の困難から、量子力学の形式の形成、波動関数の確率的な意味づけまでをたどる。"
+- key: tsutsui2011
+  label: "筒井 2011"
+  authors: "筒井泉"
+  year: 2011
+  title: "量子力学の反常識と素粒子の自由意志"
+  venue: "岩波書店（岩波科学ライブラリー）, ISBN 978-4-00-029579-6"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784000295796"
+  note: "スピンを題材に、EPR の議論、ベルの定理、コッヘン–シュペッカーの定理、自由意志定理を順に解説する。"
+- key: kimura2026
+  label: "木村・平野 2026"
+  authors: "木村元・平野琢也"
+  year: 2026
+  title: "ベル定理を詳解する — 理論と実験"
+  venue: "日本物理学会誌 81(1), 4–13"
+  url: "https://doi.org/10.11316/butsuri.81.1_4"
+  note: "ベルの定理の理論と実験についての日本語の解説。"
+- key: shimizu2002
+  label: "清水 2002"
+  authors: "清水明"
+  year: 2002
+  title: "量子測定の原理とその問題点"
+  venue: "数理科学 No. 469（2002 年 7 月号）、サイエンス社"
+  url: "https://web.archive.org/web/20220814190321/https://as2.c.u-tokyo.ac.jp/archive/MathSci469(2002).pdf"
+- key: tanimura2025
+  label: "谷村 2025"
+  authors: "谷村省吾"
+  year: 2025
+  title: "「コペンハーゲン解釈」って呼ぶのをやめよう"
+  venue: "第11回 QUATUO 研究会（岡山大学）講演スライド、2025 年 1 月 11 日"
+  url: "https://nagoya.repo.nii.ac.jp/record/2011890/files/Tanimura_20250111_Copenhagen_interpretation.pdf"
+- key: hotta2021
+  label: "堀田 2021"
+  authors: "堀田昌寛"
+  year: 2021
+  title: "入門 現代の量子力学 — 量子情報・量子測定を中心として"
+  venue: "講談社, ISBN 978-4-06-523923-0"
+  url: "https://www.kspub.co.jp/book/detail/5239230.html"
+  note: "隠れた変数の理論、二準位系、合成系、量子もつれ、量子測定を経て位置と運動量の系へ進む教科書。最終章で CHSH 不等式、ツィレルソン限界、PR 箱を扱う。"
+- key: inoki2007
+  label: "猪木・川合 2007"
+  authors: "猪木慶治・川合光"
+  year: 2007
+  title: "基礎量子力学"
+  venue: "講談社, ISBN 978-4-06-153240-3"
+  url: "https://www.kspub.co.jp/book/detail/1532403.html"
+  note: "シュレーディンガー方程式、1 次元の問題、中心力場、角運動量とスピン、近似法までを、例題と演習問題を通じて学ぶ教科書。"
+- key: tanimura2021
+  label: "谷村 2021"
+  authors: "谷村省吾"
+  year: 2021
+  title: "量子力学10講"
+  venue: "名古屋大学出版会, ISBN 978-4-8158-1049-8"
+  url: "https://www.unp.or.jp/ISBN/ISBN978-4-8158-1049-8.html"
+  note: "線形代数を道具にして、状態ベクトル、演算子、非可換な物理量の効果、複合系とエンタングルメント、調和振動子までを扱う教科書。"
+- key: tonomura2010
+  label: "外村 2010"
+  authors: "外村彰"
+  year: 2010
+  title: "目で見る美しい量子力学"
+  venue: "サイエンス社, ISBN 978-4-7819-1263-9"
+  url: "https://www.saiensu.co.jp/search/?isbn=978-4-7819-1263-9&y=2010"
+- key: dirac1930
+  label: "Dirac 1930"
+  authors: "P. A. M. Dirac"
+  year: 1930
+  title: "The Principles of Quantum Mechanics"
+  venue: "Clarendon Press, Oxford"
+  url: ""
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+- key: busch1996
+  label: "Busch, Lahti & Mittelstaedt 1996"
+  authors: "P. Busch, P. J. Lahti, P. Mittelstaedt"
+  year: 1996
+  title: "The Quantum Theory of Measurement (2nd ed.)"
+  venue: "Springer, Lecture Notes in Physics Monographs"
+  url: "https://doi.org/10.1007/978-3-540-37205-9"
+- key: busch2016
+  label: "Busch et al. 2016"
+  authors: "P. Busch, P. Lahti, J.-P. Pellonpää, K. Ylinen"
+  year: 2016
+  title: "Quantum Measurement"
+  venue: "Springer（Theoretical and Mathematical Physics）"
+  url: "https://doi.org/10.1007/978-3-319-43389-9"
+  note: "量子測定の理論の専門書。Busch, Lahti, Mittelstaedt の The Quantum Theory of Measurement の後継にあたる。"
+- key: hall2013
+  label: "Hall 2013"
+  authors: "B. C. Hall"
+  year: 2013
+  title: "Quantum Theory for Mathematicians"
+  venue: "Graduate Texts in Mathematics 267, Springer, New York"
+  url: "https://doi.org/10.1007/978-1-4614-7116-5"
+- key: schlosshauer2007
+  label: "Schlosshauer 2007"
+  authors: "M. Schlosshauer"
+  year: 2007
+  title: "Decoherence and the Quantum-to-Classical Transition"
+  venue: "Springer（The Frontiers Collection）"
+  url: "https://doi.org/10.1007/978-3-540-35775-9"
+- key: joos2003
+  label: "Joos et al. 2003"
+  authors: "E. Joos, H. D. Zeh, C. Kiefer, D. Giulini, J. Kupsch, I.-O. Stamatescu"
+  year: 2003
+  title: "Decoherence and the Appearance of a Classical World in Quantum Theory (2nd ed.)"
+  venue: "Springer"
+  url: "https://doi.org/10.1007/978-3-662-05328-7"
+- key: ozawa2018
+  label: "小澤 2018"
+  authors: "小澤正直"
+  year: 2018
+  title: "量子と情報 — 量子の実在と不確定性原理"
+  venue: "青土社, ISBN 978-4-7917-7110-3"
+  url: "https://www.seidosha.co.jp/book/index.php?id=3228"
+  note: "量子測定と不確定性原理、フォン・ノイマンの数学的基礎づけ、ボーアとアインシュタインの論争を論じた章を含む。"
+- key: morita2011
+  label: "森田 2011"
+  authors: "森田邦久"
+  year: 2011
+  title: "量子力学の哲学 — 非実在性・非局所性・粒子と波の二重性"
+  venue: "講談社（講談社現代新書）, ISBN 978-4-06-288122-7"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784062881227"
+  note: "量子力学の完全性、粒子と波、収縮を取り上げた後、ボーム力学、多世界解釈などの解釈を紹介する新書。"
+- key: namiki1992
+  label: "並木 1992"
+  authors: "並木美喜雄"
+  year: 1992
+  title: "量子力学入門 — 現代科学のミステリー"
+  venue: "岩波書店（岩波新書）, ISBN 978-4-00-430210-0"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784004302100"
+  note: "量子力学の成立と発展をたどり、後半で測定、観測の理論とパラドックス、アインシュタインの疑問を扱う新書。"
+- key: bell2004
+  label: "Bell 2004"
+  authors: "J. S. Bell"
+  year: 2004
+  title: "Speakable and Unspeakable in Quantum Mechanics: Collected Papers on Quantum Philosophy (2nd ed.)"
+  venue: "Cambridge University Press（初版 1987）"
+  url: "https://doi.org/10.1017/CBO9780511815676"
+  note: "量子力学の基礎についてのベルの論文集。1964 年と 1966 年の論文、「ベルトルマンの靴下と実在の本性」、「『測定』に反対して」などを再録する。"
+- key: bell1966
+  label: "Bell 1966"
+  authors: "J. S. Bell"
+  year: 1966
+  title: "On the Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Reviews of Modern Physics 38, 447–452"
+  url: "https://doi.org/10.1103/RevModPhys.38.447"
+- key: despagnat1976
+  label: "d'Espagnat 1976"
+  authors: "B. d'Espagnat"
+  year: 1976
+  title: "Conceptual Foundations of Quantum Mechanics, 2nd ed."
+  venue: "W. A. Benjamin, Advanced Book Program, Reading, Mass.（ISBN 0-8053-2383-X。初版 1971。1999 年に Advanced Book Classics の一冊として再刊）"
+  url: ""
+- key: albert1992
+  label: "Albert 1992"
+  authors: "D. Z. Albert"
+  year: 1992
+  title: "Quantum Mechanics and Experience"
+  venue: "Harvard University Press, Cambridge MA"
+  url: ""
+- key: wallace2012
+  label: "Wallace 2012"
+  authors: "D. Wallace"
+  year: 2012
+  title: "The Emergent Multiverse: Quantum Theory according to the Everett Interpretation"
+  venue: "Oxford University Press"
+  url: "https://doi.org/10.1093/acprof:oso/9780199546961.001.0001"
+- key: saunders2010
+  label: "Saunders et al. 2010"
+  authors: "S. Saunders, J. Barrett, A. Kent, D. Wallace（編）"
+  year: 2010
+  title: "Many Worlds? Everett, Quantum Theory, and Reality"
+  venue: "Oxford University Press"
+  url: "https://doi.org/10.1093/acprof:oso/9780199560561.001.0001"
+- key: holland1993
+  label: "Holland 1993"
+  authors: "P. R. Holland"
+  year: 1993
+  title: "The Quantum Theory of Motion"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511622687"
+- key: durr2009
+  label: "Dürr & Teufel 2009"
+  authors: "D. Dürr, S. Teufel"
+  year: 2009
+  title: "Bohmian Mechanics: The Physics and Mathematics of Quantum Theory"
+  venue: "Springer"
+  url: "https://doi.org/10.1007/b99978"
+- key: griffiths2002
+  label: "Griffiths 2002"
+  authors: "R. B. Griffiths"
+  year: 2002
+  title: "Consistent Quantum Theory"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511606052"
+  note: "無矛盾歴史の提唱者による教科書。"
+- key: wada2020
+  label: "和田 2020"
+  authors: "和田純夫"
+  year: 2020
+  title: "量子力学の解釈問題 — 多世界解釈を中心として"
+  venue: "サイエンス社（SGC ライブラリ）, ISBN 978-4-7819-1484-8"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784781914848"
+  note: "本書と書名が近い既刊書。副題のとおり多世界解釈を中心に据える。"
+- key: bruce2008
+  label: "ブルース 2008"
+  authors: "コリン・ブルース（和田純夫 訳）"
+  year: 2008
+  title: "量子力学の解釈問題 — 実験が示唆する「多世界」の実在"
+  venue: "講談社（ブルーバックス）, ISBN 978-4-06-257600-0"
+  url: ""
+  note: "本書と書名が近い既刊書。一般の読者に向けた翻訳書。"
+- key: wheeler1983
+  label: "Wheeler & Zurek 1983"
+  authors: "J. A. Wheeler, W. H. Zurek (eds.)"
+  year: 1983
+  title: "Quantum Theory and Measurement"
+  venue: "Princeton University Press"
+  url: "https://doi.org/10.1515/9781400854554"
+  note: "量子論と測定を主題とする論文集。ハイゼンベルクの 1927 年の論文の英訳を収める。"
+- key: heisenberg1927
+  label: "Heisenberg 1927"
+  authors: "W. Heisenberg"
+  year: 1927
+  title: "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik"
+  venue: "Zeitschrift für Physik 43, 172–198"
+  url: "https://doi.org/10.1007/BF01397280"
+- key: dewitt1973
+  label: "DeWitt & Graham 1973"
+  authors: "B. S. DeWitt, N. Graham (eds.)"
+  year: 1973
+  title: "The Many-Worlds Interpretation of Quantum Mechanics"
+  venue: "Princeton University Press"
+  url: "https://doi.org/10.1515/9781400868056"
+  note: "エヴェレットの長い論考と 1957 年の論文、ドウィットの解説などを収めた論文集。"
+- key: dewitt1970
+  label: "DeWitt 1970"
+  authors: "B. S. DeWitt"
+  year: 1970
+  title: "Quantum mechanics and reality"
+  venue: "Physics Today 23(9), 30–35"
+  url: "https://doi.org/10.1063/1.3022331"
+- key: bohr1999
+  label: "ボーア 1999"
+  authors: "N. ボーア（山本義隆 編訳）"
+  year: 1999
+  title: "因果性と相補性"
+  venue: "岩波書店（岩波文庫、ニールス・ボーア論文集）, ISBN 978-4-00-339401-4"
+  url: ""
+  note: "相補性についてのボーアの論文の邦訳を集めた文庫本。"
+- key: ismael2025
+  label: "Ismael 2025"
+  authors: "J. Ismael"
+  year: 2025
+  title: "Quantum Mechanics"
+  venue: "The Stanford Encyclopedia of Philosophy（初版 2000 年、2025 年 1 月 18 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm/"
+- key: tanimura2013
+  label: "谷村 2013"
+  authors: "谷村省吾"
+  year: 2013
+  title: "波動関数は実在するか — 物質的存在ではない．二つの世界をつなぐ窓口である"
+  venue: "数理科学 No. 606（2013 年 12 月号）, 14–21、サイエンス社"
+  url: "https://www.phys.cs.i.nagoya-u.ac.jp/~tanimura/paper/mathsci2013.pdf"
+  note: "測定による状態の変化を、対象と測定装置を合わせた系の時間発展と装置の読み取りから導く立場を述べた解説。"
+- key: leggett2002
+  label: "Leggett 2002"
+  authors: "A. J. Leggett"
+  year: 2002
+  title: "Testing the limits of quantum mechanics: motivation, state of play, prospects"
+  venue: "Journal of Physics: Condensed Matter 14, R415–R451"
+  url: "https://doi.org/10.1088/0953-8984/14/15/201"
+  note: "量子力学がどの大きさの系まで成り立つかを実験で調べる動機と現状を論じた総説。"
+- key: emary2014
+  label: "Emary, Lambert & Nori 2014"
+  authors: "C. Emary, N. Lambert, F. Nori"
+  year: 2014
+  title: "Leggett–Garg inequalities"
+  venue: "Reports on Progress in Physics 77, 016001"
+  url: "https://doi.org/10.1088/0034-4885/77/1/016001"
+- key: busch2007
+  label: "Busch, Heinonen & Lahti 2007"
+  authors: "P. Busch, T. Heinonen, P. Lahti"
+  year: 2007
+  title: "Heisenberg's uncertainty principle"
+  venue: "Physics Reports 452, 155–176"
+  url: "https://doi.org/10.1016/j.physrep.2007.05.006"
+- key: ozawa2004
+  label: "小澤 2004"
+  authors: "小澤正直"
+  year: 2004
+  title: "不確定性原理・保存法則・量子計算"
+  venue: "日本物理学会誌 59(3), 157–165"
+  url: "https://doi.org/10.11316/butsuri1946.59.157"
+  note: "誤差と擾乱の不等式の提唱者による日本語の解説。"
+- key: tanimura2016
+  label: "谷村 2016"
+  authors: "谷村省吾"
+  year: 2016
+  title: "メイドインジャパン物理用語：量子物理編 — 小澤の不等式"
+  venue: "パリティ 31(2)（2016 年 2 月号）, 41"
+  url: "https://www.phys.cs.i.nagoya-u.ac.jp/~tanimura/uncertainty/tanimura_parity2016.pdf"
+  note: "測定の誤差、擾乱、状態のゆらぎの三つを区別して説明した短い記事。"
+- key: maccone2013
+  label: "Maccone 2013"
+  authors: "L. Maccone"
+  year: 2013
+  title: "A simple proof of Bell's inequality"
+  venue: "American Journal of Physics 81, 854–859"
+  url: "https://doi.org/10.1119/1.4823600"
+  note: "ベルの不等式の短い証明。arXiv:1212.5214。"
+- key: norsen2011
+  label: "Norsen 2011"
+  authors: "T. Norsen"
+  year: 2011
+  title: "John S. Bell's concept of local causality"
+  venue: "American Journal of Physics 79, 1261–1275"
+  url: "https://doi.org/10.1119/1.3630940"
+- key: scarani2012
+  label: "Scarani 2012"
+  authors: "V. Scarani"
+  year: 2012
+  title: "The device-independent outlook on quantum physics (lecture notes on the power of Bell's theorem)"
+  venue: "Acta Physica Slovaca 62, 347"
+  url: "https://arxiv.org/abs/1303.3081"
+  note: "ベルの不等式の破れを、装置の内部の仕組みを信用せずに結論を引き出す道具として使う観点からの講義ノート。"
+- key: clauser1978
+  label: "Clauser & Shimony 1978"
+  authors: "J. F. Clauser, A. Shimony"
+  year: 1978
+  title: "Bell's theorem. Experimental tests and implications"
+  venue: "Reports on Progress in Physics 41, 1881–1927"
+  url: "https://doi.org/10.1088/0034-4885/41/12/002"
+  note: "初期のベル実験の総説。"
+- key: larsson2014
+  label: "Larsson 2014"
+  authors: "J.-Å. Larsson"
+  year: 2014
+  title: "Loopholes in Bell inequality tests of local realism"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424003"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424003"
+- key: dehlinger2002
+  label: "Dehlinger & Mitchell 2002"
+  authors: "D. Dehlinger, M. W. Mitchell"
+  year: 2002
+  title: "Entangled photons, nonlocality, and Bell inequalities in the undergraduate laboratory"
+  venue: "American Journal of Physics 70, 903–910"
+  url: "https://doi.org/10.1119/1.1498860"
+  note: "エンタングルした光子対を使い、CHSH 不等式の破れを学部の学生実験で測る方法を述べる。arXiv:quant-ph/0205171。"
+- key: maudlin2014
+  label: "Maudlin 2014"
+  authors: "T. Maudlin"
+  year: 2014
+  title: "What Bell did"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424010"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424010"
+- key: norsen2007
+  label: "Norsen 2007"
+  authors: "T. Norsen"
+  year: 2007
+  title: "Against 'Realism'"
+  venue: "Foundations of Physics 37, 311–340"
+  url: "https://doi.org/10.1007/s10701-007-9104-1"
+- key: goldstein2011
+  label: "Goldstein et al. 2011"
+  authors: "S. Goldstein, T. Norsen, D. V. Tausk, N. Zanghì"
+  year: 2011
+  title: "Bell's theorem"
+  venue: "Scholarpedia 6(10), 8378"
+  url: "http://www.scholarpedia.org/article/Bell%27s_theorem"
+  note: "ベルの定理によって局所性が否定されたとする立場からの解説。"
+- key: werner2014
+  label: "Werner 2014"
+  authors: "R. F. Werner"
+  year: 2014
+  title: "Comment on 'What Bell did'"
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424011"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424011"
+- key: zukowski2014
+  label: "Żukowski & Brukner 2014"
+  authors: "M. Żukowski, Č. Brukner"
+  year: 2014
+  title: "Quantum non-locality—it ain't necessarily so..."
+  venue: "Journal of Physics A: Mathematical and Theoretical 47, 424009"
+  url: "https://doi.org/10.1088/1751-8113/47/42/424009"
+- key: hossenfelder2020
+  label: "Hossenfelder & Palmer 2020"
+  authors: "S. Hossenfelder, T. Palmer"
+  year: 2020
+  title: "Rethinking Superdeterminism"
+  venue: "Frontiers in Physics 8, 139"
+  url: "https://doi.org/10.3389/fphy.2020.00139"
+- key: friederich2023
+  label: "Friederich & Evans 2023"
+  authors: "S. Friederich, P. W. Evans"
+  year: 2023
+  title: "Retrocausality in Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2019 年 6 月 3 日、2023 年 11 月 13 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-retrocausality/"
+- key: hanson2019
+  label: "ハンソン・シャルム 2019"
+  authors: "R. ハンソン・K. シャルム（谷村省吾 監修）"
+  year: 2019
+  title: "最終決着「ベルの不等式」の破れの実験"
+  venue: "日経サイエンス 2019 年 2 月号（特集「量子もつれ実証」）"
+  url: "https://www.nikkei-science.com/201902_054.html"
+  note: "2015 年の抜け穴のないベル実験を、デルフト工科大学と米国標準技術研究所の研究者が一般向けに解説した記事。"
+- key: mermin1990b
+  label: "Mermin 1990b"
+  authors: "N. D. Mermin"
+  year: 1990
+  title: "Quantum mysteries revisited"
+  venue: "American Journal of Physics 58, 731–734"
+  url: "https://doi.org/10.1119/1.16503"
+- key: ghsz1990
+  label: "Greenberger et al. 1990"
+  authors: "D. M. Greenberger, M. A. Horne, A. Shimony, A. Zeilinger"
+  year: 1990
+  title: "Bell's theorem without inequalities"
+  venue: "American Journal of Physics 58, 1131–1143"
+  url: "https://doi.org/10.1119/1.16243"
+- key: held2022
+  label: "Held 2022"
+  authors: "C. Held"
+  year: 2022
+  title: "The Kochen-Specker Theorem"
+  venue: "Stanford Encyclopedia of Philosophy（初版 2000 年、2022 年改訂）"
+  url: "https://plato.stanford.edu/entries/kochen-specker/"
+- key: jennings2016
+  label: "Jennings & Leifer 2016"
+  authors: "D. Jennings, M. Leifer"
+  year: 2016
+  title: "No return to classical reality"
+  venue: "Contemporary Physics 57, 60–82（オンライン公開 2015 年。arXiv:1501.03202）"
+  url: "https://doi.org/10.1080/00107514.2015.1063233"
+- key: spekkens2007
+  label: "Spekkens 2007"
+  authors: "R. W. Spekkens"
+  year: 2007
+  title: "Evidence for the epistemic view of quantum states: A toy theory"
+  venue: "Physical Review A 75, 032110"
+  url: "https://doi.org/10.1103/PhysRevA.75.032110"
+- key: zurek2003
+  label: "Zurek 2003"
+  authors: "W. H. Zurek"
+  year: 2003
+  title: "Decoherence, einselection, and the quantum origins of the classical"
+  venue: "Reviews of Modern Physics 75(3), 715–775"
+  url: "https://doi.org/10.1103/RevModPhys.75.715"
+- key: zurek2009
+  label: "Zurek 2009"
+  authors: "W. H. Zurek"
+  year: 2009
+  title: "Quantum Darwinism"
+  venue: "Nature Physics 5, 181–188"
+  url: "https://doi.org/10.1038/nphys1202"
+- key: schlosshauer2011
+  label: "Schlosshauer & Camilleri 2011"
+  authors: "M. Schlosshauer, K. Camilleri"
+  year: 2011
+  title: "What classicality? Decoherence and Bohr's classical concepts"
+  venue: "AIP Conference Proceedings 1327, 26–35（arXiv:1009.4072）"
+  url: "https://doi.org/10.1063/1.3567426"
+- key: landsman2007
+  label: "Landsman 2007"
+  authors: "N. P. Landsman"
+  year: 2007
+  title: "Between classical and quantum"
+  venue: "J. Butterfield, J. Earman (eds.), Philosophy of Physics, Part A (Handbook of the Philosophy of Science), Elsevier/North-Holland, Amsterdam, pp. 417–553（arXiv:quant-ph/0506082）"
+  url: "https://doi.org/10.1016/B978-044451560-5/50008-7"
+- key: cabello2017
+  label: "Cabello 2017"
+  authors: "A. Cabello"
+  year: 2017
+  title: "Interpretations of Quantum Theory: A Map of Madness"
+  venue: "O. Lombardi, S. Fortin, F. Holik, C. López (eds.), What is Quantum Information?, Cambridge University Press, pp. 138–144"
+  url: "https://doi.org/10.1017/9781316494233.009"
+  note: "量子力学の確率が何についての確率かによって、解釈を大きく二つに分類する短い論考。arXiv:1509.04711。"
+- key: gibney2025
+  label: "Gibney 2025"
+  authors: "E. Gibney"
+  year: 2025
+  title: "Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows"
+  venue: "Nature 643, 1175–1179"
+  url: "https://doi.org/10.1038/d41586-025-02342-y"
+- key: schlosshauer2013
+  label: "Schlosshauer, Kofler & Zeilinger 2013"
+  authors: "M. Schlosshauer, J. Kofler, A. Zeilinger"
+  year: 2013
+  title: "A snapshot of foundational attitudes toward quantum mechanics"
+  venue: "Studies in History and Philosophy of Modern Physics 44(3), 222–230"
+  url: "https://doi.org/10.1016/j.shpsb.2013.04.004"
+- key: kimura2025
+  label: "木村 2025"
+  authors: "木村元"
+  year: 2025
+  title: "量子力学の基礎問題 ～現状と新たな展開～"
+  venue: "数理科学 No. 739（2025 年 1 月号、特集「量子力学の軌跡 ～現代的視点で捉えなおす100年の歩み～」）、サイエンス社"
+  url: "https://www.saiensu.co.jp/search/?isbn=4910054690156&y=2025"
+  note: "量子力学の基礎の問題の現状についての日本語の解説。"
+- key: schmid2025
+  label: "Schmid, Yīng & Leifer 2025"
+  authors: "D. Schmid, Y. Yīng, M. Leifer"
+  year: 2025
+  title: "Copenhagenish interpretations of quantum mechanics"
+  venue: "arXiv:2506.00112 [quant-ph]（プレプリント。v2 2025 年 7 月 24 日）"
+  url: "https://arxiv.org/abs/2506.00112"
+- key: ballentine1970
+  label: "Ballentine 1970"
+  authors: "L. E. Ballentine"
+  year: 1970
+  title: "The Statistical Interpretation of Quantum Mechanics"
+  venue: "Reviews of Modern Physics 42, 358–381"
+  url: "https://doi.org/10.1103/RevModPhys.42.358"
+- key: barrett2023
+  label: "Barrett 2023"
+  authors: "J. A. Barrett"
+  year: 2023
+  title: "Everett's Relative-State Formulation of Quantum Mechanics"
+  venue: "Stanford Encyclopedia of Philosophy（初版 1998 年、2023 年 6 月 20 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm-everett/"
+- key: bassi2003
+  label: "Bassi & Ghirardi 2003"
+  authors: "A. Bassi, G. C. Ghirardi"
+  year: 2003
+  title: "Dynamical reduction models"
+  venue: "Physics Reports 379(5–6), 257–426"
+  url: "https://doi.org/10.1016/S0370-1573(03)00103-0"
+- key: bassi2013
+  label: "Bassi et al. 2013"
+  authors: "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht"
+  year: 2013
+  title: "Models of wave-function collapse, underlying theories, and experimental tests"
+  venue: "Reviews of Modern Physics 85(2), 471–527"
+  url: "https://doi.org/10.1103/RevModPhys.85.471"
+- key: fuchs2013
+  label: "Fuchs & Schack 2013"
+  authors: "C. A. Fuchs, R. Schack"
+  year: 2013
+  title: "Quantum-Bayesian coherence"
+  venue: "Reviews of Modern Physics 85, 1693–1715"
+  url: "https://doi.org/10.1103/RevModPhys.85.1693"
+- key: vonbaeyer2013
+  label: "フォン・ベイヤー 2013"
+  authors: "H. C. フォン・ベイヤー（杉尾一 訳、木村元 監修）"
+  year: 2013
+  title: "Qビズム 量子力学の新解釈"
+  venue: "日経サイエンス 2013 年 7 月号（特集「量子の地平線」）"
+  url: "https://www.nikkei-science.com/201307_054.html"
+  note: "QBism を一般向けに紹介した記事。"
+- key: folger2019
+  label: "フォルジャー 2019"
+  authors: "T. フォルジャー"
+  year: 2019
+  title: "波動関数の収縮は物理現象か？"
+  venue: "日経サイエンス 2019 年 8 月号（特集「実験で迫る量子世界の深奥」）"
+  url: "https://www.nikkei-science.com/201908_074.html"
+  note: "客観的収縮理論の一つである連続的自発的局在化（CSL）の模型と、それを実験で検証する計画を一般向けに紹介した記事。"
+- key: ananthaswamy2025
+  label: "アナンサスワーミー 2025"
+  authors: "A. アナンサスワーミー（木村元 翻訳・解説）"
+  year: 2025
+  title: "シュレーディンガーの猫は量子AIで救えるか"
+  venue: "日経サイエンス 2025 年 4 月号（特集「量子力学100年の難問 観測問題」）"
+  url: "https://www.nikkei-science.com/202504_044.html"
+  note: "ウィグナーの友人の思考実験と、それを拡張した実験およびその提案を一般向けに紹介した記事。訳者による解説がつく。"
+- key: kimura2023
+  label: "木村 2023"
+  authors: "木村元（語り）、古田彩（聞き手）"
+  year: 2023
+  title: "ベルの不等式が問いかける 実在・局所性・自由意志"
+  venue: "日経サイエンス 2023 年 12 月号（特集「量子もつれは何を語るか」）"
+  url: "https://www.nikkei-science.com/202312_054.html"
+  note: "ベルの不等式の導出に使われる仮定（実在、局所性、測定の設定を自由に選べること）と、不等式の破れの応用を一般向けに解説した記事。"
+- key: nurgalieva2020
+  label: "Nurgalieva & Renner 2020"
+  authors: "N. Nurgalieva, R. Renner"
+  year: 2020
+  title: "Testing quantum theory with thought experiments"
+  venue: "Contemporary Physics 61, 193–216"
+  url: "https://doi.org/10.1080/00107514.2021.1880075"
+- key: pusey2018
+  label: "Pusey 2018"
+  authors: "M. F. Pusey"
+  year: 2018
+  title: "An inconsistent friend"
+  venue: "Nature Physics 14, 977–978"
+  url: "https://doi.org/10.1038/s41567-018-0293-7"
+  note: "フラウヒガー–レナーの議論の 2 ページの解説。"
+- key: brukner2022
+  label: "Brukner 2022"
+  authors: "Č. Brukner"
+  year: 2022
+  title: "Wigner's friend and relational objectivity"
+  venue: "Nature Reviews Physics 4, 628–630"
+  url: "https://doi.org/10.1038/s42254-022-00505-8"
+  note: "ウィグナーの友人の議論と、観測者によらない事実という考えとの関係についての短い解説。"
+- key: schmid2023
+  label: "Schmid, Yīng & Leifer 2023"
+  authors: "D. Schmid, Y. Yīng, M. Leifer"
+  year: 2023
+  title: "A review and analysis of six extended Wigner's friend arguments"
+  venue: "arXiv:2308.16220 [quant-ph]（プレプリント）"
+  url: "https://arxiv.org/abs/2308.16220"
+- key: debrota2020
+  label: "DeBrota, Fuchs & Schack 2020"
+  authors: "J. B. DeBrota, C. A. Fuchs, R. Schack"
+  year: 2020
+  title: "Respecting One's Fellow: QBism's Analysis of Wigner's Friend"
+  venue: "Foundations of Physics 50, 1859–1874"
+  url: "https://doi.org/10.1007/s10701-020-00369-x"
+- key: horodecki2009
+  label: "Horodecki et al. 2009"
+  authors: "R. Horodecki, P. Horodecki, M. Horodecki, K. Horodecki"
+  year: 2009
+  title: "Quantum entanglement"
+  venue: "Reviews of Modern Physics 81, 865–942"
+  url: "https://doi.org/10.1103/RevModPhys.81.865"
+- key: barrett2007
+  label: "Barrett 2007"
+  authors: "J. Barrett"
+  year: 2007
+  title: "Information processing in generalized probabilistic theories"
+  venue: "Physical Review A 75, 032304"
+  url: "https://doi.org/10.1103/PhysRevA.75.032304"
+- key: hardy2001
+  label: "Hardy 2001"
+  authors: "L. Hardy"
+  year: 2001
+  title: "Quantum theory from five reasonable axioms"
+  venue: "arXiv:quant-ph/0101012"
+  url: "https://arxiv.org/abs/quant-ph/0101012"
+- key: chiribella2011
+  label: "Chiribella, D'Ariano & Perinotti 2011"
+  authors: "G. Chiribella, G. M. D'Ariano, P. Perinotti"
+  year: 2011
+  title: "Informational derivation of quantum theory"
+  venue: "Physical Review A 84, 012311"
+  url: "https://doi.org/10.1103/PhysRevA.84.012311"
+- key: masanes2011
+  label: "Masanes & Müller 2011"
+  authors: "Ll. Masanes, M. P. Müller"
+  year: 2011
+  title: "A derivation of quantum theory from physical requirements"
+  venue: "New Journal of Physics 13, 063001"
+  url: "https://doi.org/10.1088/1367-2630/13/6/063001"
+- key: wootters1982
+  label: "Wootters & Zurek 1982"
+  authors: "W. K. Wootters, W. H. Zurek"
+  year: 1982
+  title: "A single quantum cannot be cloned"
+  venue: "Nature 299, 802–803"
+  url: "https://doi.org/10.1038/299802a0"
+- key: pusey2012
+  label: "Pusey, Barrett & Rudolph 2012"
+  authors: "M. F. Pusey, J. Barrett, T. Rudolph"
+  year: 2012
+  title: "On the reality of the quantum state"
+  venue: "Nature Physics 8, 475–478（arXiv:1111.3328）"
+  url: "https://doi.org/10.1038/nphys2309"
+- key: born1926
+  label: "Born 1926"
+  authors: "M. Born"
+  year: 1926
+  title: "Zur Quantenmechanik der Stoßvorgänge"
+  venue: "Zeitschrift für Physik 37, 863–867"
+  url: "https://doi.org/10.1007/BF01397477"
+- key: schrodinger1926
+  label: "Schrödinger 1926"
+  authors: "E. Schrödinger"
+  year: 1926
+  title: "Quantisierung als Eigenwertproblem (Erste Mitteilung)"
+  venue: "Annalen der Physik 384 (4. Folge 79), 361–376"
+  url: "https://doi.org/10.1002/andp.19263840404"
+- key: kennard1927
+  label: "Kennard 1927"
+  authors: "E. H. Kennard"
+  year: 1927
+  title: "Zur Quantenmechanik einfacher Bewegungstypen"
+  venue: "Zeitschrift für Physik 44, 326–352"
+  url: "https://doi.org/10.1007/BF01391200"
+- key: robertson1929
+  label: "Robertson 1929"
+  authors: "H. P. Robertson"
+  year: 1929
+  title: "The Uncertainty Principle"
+  venue: "Physical Review 34, 163–164"
+  url: "https://doi.org/10.1103/PhysRev.34.163"
+- key: bohr1928
+  label: "Bohr 1928"
+  authors: "N. Bohr"
+  year: 1928
+  title: "The Quantum Postulate and the Recent Development of Atomic Theory"
+  venue: "Nature 121, 580–590"
+  url: "https://doi.org/10.1038/121580a0"
+- key: hermann1935
+  label: "Hermann 1935"
+  authors: "G. Hermann"
+  year: 1935
+  title: "Die naturphilosophischen Grundlagen der Quantenmechanik"
+  venue: "Abhandlungen der Fries'schen Schule 6（英訳 Natural-Philosophical Foundations of Quantum Mechanics, in E. Crull, G. Bacciagaluppi (eds.), Grete Hermann — Between Physics and Philosophy, Springer, 2016, pp. 239–278）"
+  url: "https://doi.org/10.1007/978-94-024-0970-3_15"
+- key: shannon1948
+  label: "Shannon 1948"
+  authors: "C. E. Shannon"
+  year: 1948
+  title: "A Mathematical Theory of Communication"
+  venue: "Bell System Technical Journal 27, 379–423, 623–656"
+  url: "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+- key: bohm1952b
+  label: "Bohm 1952b"
+  authors: "D. Bohm"
+  year: 1952
+  title: "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. II"
+  venue: "Physical Review 85(2), 180–193"
+  url: "https://doi.org/10.1103/PhysRev.85.180"
+- key: gleason1957
+  label: "Gleason 1957"
+  authors: "A. M. Gleason"
+  year: 1957
+  title: "Measures on the Closed Subspaces of a Hilbert Space"
+  venue: "Journal of Mathematics and Mechanics 6, 885–893"
+  url: "https://doi.org/10.1512/iumj.1957.6.56050"
+- key: wigner1961
+  label: "Wigner 1961"
+  authors: "E. P. Wigner"
+  year: 1961
+  title: "Remarks on the Mind-Body Question"
+  venue: "I. J. Good (ed.), The Scientist Speculates, Heinemann, London。再録：The Collected Works of Eugene Paul Wigner, Vol. B/6, Springer, 1995, pp. 247–260"
+  url: "https://doi.org/10.1007/978-3-642-78374-6_20"
+- key: kochen1967
+  label: "Kochen & Specker 1967"
+  authors: "S. Kochen, E. P. Specker"
+  year: 1967
+  title: "The Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Journal of Mathematics and Mechanics 17, 59–87（現 Indiana University Mathematics Journal）"
+  url: "https://doi.org/10.1512/iumj.1968.17.17004"
+- key: zeh1970
+  label: "Zeh 1970"
+  authors: "H. D. Zeh"
+  year: 1970
+  title: "On the interpretation of measurement in quantum theory"
+  venue: "Foundations of Physics 1, 69–76"
+  url: "https://doi.org/10.1007/BF00708656"
+- key: freedman1972
+  label: "Freedman & Clauser 1972"
+  authors: "S. J. Freedman, J. F. Clauser"
+  year: 1972
+  title: "Experimental Test of Local Hidden-Variable Theories"
+  venue: "Physical Review Letters 28, 938–941"
+  url: "https://doi.org/10.1103/PhysRevLett.28.938"
+- key: zurek1981
+  label: "Zurek 1981"
+  authors: "W. H. Zurek"
+  year: 1981
+  title: "Pointer basis of quantum apparatus: Into what mixture does the wave packet collapse?"
+  venue: "Physical Review D 24, 1516–1525"
+  url: "https://doi.org/10.1103/PhysRevD.24.1516"
+- key: zurek1982
+  label: "Zurek 1982"
+  authors: "W. H. Zurek"
+  year: 1982
+  title: "Environment-induced superselection rules"
+  venue: "Physical Review D 26, 1862–1880"
+  url: "https://doi.org/10.1103/PhysRevD.26.1862"
+- key: aspect1982b
+  label: "Aspect, Dalibard & Roger 1982"
+  authors: "A. Aspect, J. Dalibard, G. Roger"
+  year: 1982
+  title: "Experimental Test of Bell's Inequalities Using Time-Varying Analyzers"
+  venue: "Physical Review Letters 49, 1804–1807"
+  url: "https://doi.org/10.1103/PhysRevLett.49.1804"
+- key: dieks1982
+  label: "Dieks 1982"
+  authors: "D. Dieks"
+  year: 1982
+  title: "Communication by EPR devices"
+  venue: "Physics Letters A 92, 271–272"
+  url: "https://doi.org/10.1016/0375-9601(82)90084-6"
+- key: bennett1984
+  label: "Bennett & Brassard 1984"
+  authors: "C. H. Bennett, G. Brassard"
+  year: 1984
+  title: "Quantum cryptography: Public key distribution and coin tossing"
+  venue: "Proceedings of the IEEE International Conference on Computers, Systems and Signal Processing, Bangalore (1984)。再録 Theoretical Computer Science 560, 7–11 (2014)"
+  url: "https://doi.org/10.1016/j.tcs.2014.05.025"
+- key: leggett1985
+  label: "Leggett & Garg 1985"
+  authors: "A. J. Leggett, A. Garg"
+  year: 1985
+  title: "Quantum mechanics versus macroscopic realism: Is the flux there when nobody looks?"
+  venue: "Physical Review Letters 54, 857–860"
+  url: "https://doi.org/10.1103/PhysRevLett.54.857"
+- key: ghz1989
+  label: "Greenberger, Horne & Zeilinger 1989"
+  authors: "D. M. Greenberger, M. A. Horne, A. Zeilinger"
+  year: 1989
+  title: "Going Beyond Bell's Theorem"
+  venue: "M. Kafatos (ed.), Bell's Theorem, Quantum Theory, and Conceptions of the Universe, Kluwer, Dordrecht, 69–72（arXiv:0712.0921 に再録）"
+  url: "https://arxiv.org/abs/0712.0921"
+- key: tonomura1989
+  label: "Tonomura et al. 1989"
+  authors: "A. Tonomura, J. Endo, T. Matsuda, T. Kawasaki, H. Ezawa"
+  year: 1989
+  title: "Demonstration of single-electron buildup of an interference pattern"
+  venue: "American Journal of Physics 57(2), 117–120"
+  url: "https://doi.org/10.1119/1.16104"
+- key: bennett1993
+  label: "Bennett et al. 1993"
+  authors: "C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters"
+  year: 1993
+  title: "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels"
+  venue: "Physical Review Letters 70, 1895–1899"
+  url: "https://doi.org/10.1103/PhysRevLett.70.1895"
+- key: popescu1994
+  label: "Popescu & Rohrlich 1994"
+  authors: "S. Popescu, D. Rohrlich"
+  year: 1994
+  title: "Quantum nonlocality as an axiom"
+  venue: "Foundations of Physics 24, 379–385"
+  url: "https://doi.org/10.1007/BF02058098"
+- key: arndt1999
+  label: "Arndt et al. 1999"
+  authors: "M. Arndt, O. Nairz, J. Vos-Andreae, C. Keller, G. van der Zouw, A. Zeilinger"
+  year: 1999
+  title: "Wave–particle duality of C60 molecules"
+  venue: "Nature 401, 680–682"
+  url: "https://doi.org/10.1038/44348"
+- key: caves2002
+  label: "Caves, Fuchs & Schack 2002"
+  authors: "C. M. Caves, C. A. Fuchs, R. Schack"
+  year: 2002
+  title: "Quantum probabilities as Bayesian probabilities"
+  venue: "Physical Review A 65, 022305"
+  url: "https://doi.org/10.1103/PhysRevA.65.022305"
+- key: ozawa2003
+  label: "Ozawa 2003"
+  authors: "M. Ozawa"
+  year: 2003
+  title: "Universally valid reformulation of the Heisenberg uncertainty principle on noise and disturbance in measurement"
+  venue: "Physical Review A 67, 042105"
+  url: "https://doi.org/10.1103/PhysRevA.67.042105"
+- key: spekkens2005
+  label: "Spekkens 2005"
+  authors: "R. W. Spekkens"
+  year: 2005
+  title: "Contextuality for preparations, transformations, and unsharp measurements"
+  venue: "Physical Review A 71, 052108"
+  url: "https://doi.org/10.1103/PhysRevA.71.052108"
+- key: harrigan2010
+  label: "Harrigan & Spekkens 2010"
+  authors: "N. Harrigan, R. W. Spekkens"
+  year: 2010
+  title: "Einstein, incompleteness, and the epistemic view of quantum states"
+  venue: "Foundations of Physics 40, 125–157"
+  url: "https://doi.org/10.1007/s10701-009-9347-0"
+- key: hensen2015
+  label: "Hensen et al. 2015"
+  authors: "B. Hensen et al."
+  year: 2015
+  title: "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"
+  venue: "Nature 526, 682–686"
+  url: "https://doi.org/10.1038/nature15759"
+- key: giustina2015
+  label: "Giustina et al. 2015"
+  authors: "M. Giustina et al."
+  year: 2015
+  title: "Significant-Loophole-Free Test of Bell's Theorem with Entangled Photons"
+  venue: "Physical Review Letters 115, 250401"
+  url: "https://doi.org/10.1103/PhysRevLett.115.250401"
+- key: shalm2015
+  label: "Shalm et al. 2015"
+  authors: "L. K. Shalm et al."
+  year: 2015
+  title: "Strong Loophole-Free Test of Local Realism"
+  venue: "Physical Review Letters 115, 250402"
+  url: "https://doi.org/10.1103/PhysRevLett.115.250402"
+- key: frauchiger2018
+  label: "Frauchiger & Renner 2018"
+  authors: "D. Frauchiger, R. Renner"
+  year: 2018
+  title: "Quantum theory cannot consistently describe the use of itself"
+  venue: "Nature Communications 9, 3711"
+  url: "https://doi.org/10.1038/s41467-018-05739-8"
+- key: brukner2018
+  label: "Brukner 2018"
+  authors: "Č. Brukner"
+  year: 2018
+  title: "A No-Go Theorem for Observer-Independent Facts"
+  venue: "Entropy 20, 350"
+  url: "https://doi.org/10.3390/e20050350"
+- key: bong2020
+  label: "Bong et al. 2020"
+  authors: "K.-W. Bong, A. Utreras-Alarcón, F. Ghafari, Y.-C. Liang, N. Tischler, E. G. Cavalcanti, G. J. Pryde, H. M. Wiseman"
+  year: 2020
+  title: "A strong no-go theorem on the Wigner's friend paradox"
+  venue: "Nature Physics 16, 1199–1205"
+  url: "https://doi.org/10.1038/s41567-020-0990-x"

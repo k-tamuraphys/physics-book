@@ -1,0 +1,104 @@
+- key: born1926
+  label: "Born 1926"
+  authors: "M. Born"
+  year: 1926
+  title: "Zur Quantenmechanik der Stoßvorgänge"
+  venue: "Zeitschrift für Physik 37, 863–867"
+  url: "https://doi.org/10.1007/BF01397477"
+  note: "衝突過程の量子力学。波動関数の絶対値の 2 乗を確率と解釈する考え（ボルンの規則）を提出した論文。"
+- key: schrodinger1926
+  label: "Schrödinger 1926"
+  authors: "E. Schrödinger"
+  year: 1926
+  title: "Quantisierung als Eigenwertproblem (Erste Mitteilung)"
+  venue: "Annalen der Physik 384 (4. Folge 79), 361–376"
+  url: "https://doi.org/10.1002/andp.19263840404"
+  note: "シュレーディンガー方程式を提出した連作論文の第 1 報。"
+- key: gleason1957
+  label: "Gleason 1957"
+  authors: "A. M. Gleason"
+  year: 1957
+  title: "Measures on the Closed Subspaces of a Hilbert Space"
+  venue: "Journal of Mathematics and Mechanics 6, 885–893"
+  url: "https://doi.org/10.1512/iumj.1957.6.56050"
+  note: "3 次元以上のヒルベルト空間で、文脈によらない確率の割り当てはボルンの規則（密度演算子の形）に限られることを示した定理。"
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+  note: "量子力学の数学的定式化の古典。測定による状態変化（過程 1）とシュレーディンガー方程式による変化（過程 2）を区別した。"
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511976667"
+  note: "量子情報の標準的教科書。第 2 章で量子ビットを題材に量子力学の要請を導入する。"
+- key: peres1993
+  label: "Peres 1993"
+  authors: "A. Peres"
+  year: 1993
+  title: "Quantum Theory: Concepts and Methods"
+  venue: "Kluwer Academic Publishers"
+  url: "https://doi.org/10.1007/0-306-47120-5"
+  note: "操作的な立場から書かれた教科書。状態を準備手続きの同値類として扱う。"
+- key: bell1966
+  label: "Bell 1966"
+  authors: "J. S. Bell"
+  year: 1966
+  title: "On the Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Reviews of Modern Physics 38, 447–452"
+  url: "https://doi.org/10.1103/RevModPhys.38.447"
+  note: "一つのスピン 1/2 について量子力学の予言を再現する隠れた変数の模型を示し、フォン・ノイマンの不可能性証明の仮定を批判した。"
+- key: weinberg1989
+  label: "Weinberg 1989"
+  authors: "S. Weinberg"
+  year: 1989
+  title: "Testing quantum mechanics"
+  venue: "Annals of Physics 194, 336–386"
+  url: "https://doi.org/10.1016/0003-4916(89)90276-5"
+  note: "量子力学の時間発展に小さな非線形性を加えた理論の枠組みを提案し、それを実験で検証する方法を論じた論文。"
+- key: bollinger1989
+  label: "Bollinger et al. 1989"
+  authors: "J. J. Bollinger, D. J. Heinzen, W. M. Itano, S. L. Gilbert, D. J. Wineland"
+  year: 1989
+  title: "Test of the linearity of quantum mechanics by rf spectroscopy of the 9Be+ ground state"
+  venue: "Physical Review Letters 63, 1031–1034"
+  url: "https://doi.org/10.1103/PhysRevLett.63.1031"
+  note: "ワインバーグの非線形な拡張を、捕捉したベリリウムイオンの精密分光で検証し、非線形性に強い上限を与えた実験。"
+- key: englert1988
+  label: "Englert, Schwinger & Scully 1988"
+  authors: "B.-G. Englert, J. Schwinger, M. O. Scully"
+  year: 1988
+  title: "Is spin coherence like Humpty-Dumpty? I. Simplified treatment"
+  venue: "Foundations of Physics 18(10), 1045–1056"
+  url: "https://doi.org/10.1007/BF01909939"
+  note: "シュテルン–ゲルラッハ装置で分けたビームを再合流させてスピンの状態を元に戻すには、極めて高い精度が必要であることを示した理論的解析。"
+- key: sakurai2020
+  label: "Sakurai & Napolitano 2020"
+  authors: "J. J. Sakurai, J. Napolitano"
+  year: 2020
+  title: "Modern Quantum Mechanics (3rd edition)"
+  venue: "Cambridge University Press, ISBN 978-1-108-47322-4"
+  url: "https://doi.org/10.1017/9781108587280"
+  note: "第 1 章で逐次シュテルン–ゲルラッハ実験から状態ベクトルを導入する標準的な大学院向け教科書（初版 1985 年）。"
+- key: rauch1975
+  label: "Rauch et al. 1975"
+  authors: "H. Rauch, A. Zeilinger, G. Badurek, A. Wilfing, W. Bauspiess, U. Bonse"
+  year: 1975
+  title: "Verification of coherent spinor rotation of fermions"
+  venue: "Physics Letters A 54(6), 425–427"
+  url: "https://doi.org/10.1016/0375-9601(75)90798-7"
+  note: "中性子干渉計の一方の経路で中性子のスピンを磁場で回転させ、出口の強度が回転角について 4π の周期で変わること（2π の回転で状態ベクトルの符号が反転すること）を確かめた実験。"
+- key: werner1975
+  label: "Werner et al. 1975"
+  authors: "S. A. Werner, R. Colella, A. W. Overhauser, C. F. Eagen"
+  year: 1975
+  title: "Observation of the phase shift of a neutron due to precession in a magnetic field"
+  venue: "Physical Review Letters 35(16), 1053–1055"
+  url: "https://doi.org/10.1103/PhysRevLett.35.1053"
+  note: "中性子干渉計を使い、磁場の中で 2π 歳差運動させた中性子の状態ベクトルの符号の反転を直接観測した実験。Rauch らの実験と独立に同じ年に報告された。"

@@ -1,0 +1,30 @@
+# 動作確認用のサンプル本。build/build.sh sample でビルドする（出力は dist/sample/）。
+# 本番の book/ とは独立しており、本番のビルドには含まれない。
+# 書式は build/book.yaml と同じ。
+title: ビルドシステムの動作確認
+subtitle: FORMAT.md の全機能を使うサンプル
+author: ""
+lang: ja
+
+source_dir: book
+refs_dir: book/refs
+figures_dir: ../../figures          # fig-99-sample.{svg,pdf,png} を使う
+interactive_dir: interactive
+output_dir: ../../dist/sample
+
+parts:
+  - chapters:
+      - {file: ch00.md, label: "ch:00", kind: prologue, title: "サンプルの序章"}
+  - number: I
+    title: 規約の機能
+    chapters:
+      - {file: ch01.md, label: "ch:01", title: "見出し・数式・ボックス"}
+      - {file: ch02.md, label: "ch:02", title: "図・表・相互参照 — 章をまたぐ場合"}
+  - number: II
+    title: 未執筆の部
+    chapters:
+      - {file: ch03.md, label: "ch:03", title: "まだ書かれていない章"}   # わざと置いていない
+  - appendix: true
+    title: 付録
+    chapters:
+      - {file: appA.md, label: "ch:A", kind: appendix, title: "サンプルの付録"}

@@ -1,0 +1,694 @@
+/* 解釈の比較表（図 fig:17-table）。
+   文字はすべて本文の文字色で書く。
+   色相のある地（淡い橙・淡い青）は、静止図と同じ二種類のセルの強調だけに使う
+   （キャプションが「橙色のセル」「青色のセル」と述べている。暗いテーマでは同じ色相の半透明）。
+   選択・絞り込み・相違は、色相を使わず、枠線の種類（実線・破線）、太字、無彩色の地、
+   記号（✓、≠）、語（「該当」「対象外」「まとめ中」）で示す。 */
+.qi-interpretation-table {
+  --qt-sel-fill: #eae8e1;
+  --qt-sel-edge: var(--accent, #1d4f91);
+  --qt-diff-fill: #eae8e1;
+  --qt-diff-edge: var(--text, #23221f);
+  --qt-tone-orange: #fbdccf;
+  --qt-tone-blue: #cde2fb;
+  --qt-stripe: var(--bg, #fbfaf7);
+  --qt-surface: var(--surface, #fff);
+  margin: 0 auto;
+  padding: 0.7rem 0.8rem 0.8rem;
+  border: 1px solid var(--border, #e2e0d9);
+  border-radius: 0.4rem;
+  background: var(--qt-surface);
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  text-align: left;
+}
+:root[data-theme="dark"] .qi-interpretation-table {
+  --qt-sel-fill: rgba(255, 255, 255, 0.13);
+  --qt-diff-fill: rgba(255, 255, 255, 0.13);
+  --qt-tone-orange: rgba(217, 89, 38, 0.3);
+  --qt-tone-blue: rgba(57, 135, 229, 0.3);
+}
+
+.qi-interpretation-table button,
+.qi-interpretation-table select {
+  margin: 0;
+  color: var(--text, #23221f);
+  font-family: var(--font-ui, sans-serif);
+  font-size: inherit;
+  line-height: inherit;
+}
+.qi-interpretation-table button {
+  cursor: pointer;
+}
+.qi-interpretation-table button:focus-visible,
+.qi-interpretation-table select:focus-visible,
+.qi-interpretation-table input:focus-visible,
+.qi-interpretation-table a:focus-visible {
+  outline: 2px solid var(--accent, #1d4f91);
+  outline-offset: 2px;
+}
+.qi-interpretation-table [hidden] {
+  display: none !important;
+}
+.qi-interpretation-table-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---- 絞り込み ---- */
+.qi-interpretation-table-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.7rem;
+}
+.qi-interpretation-table-filter + .qi-interpretation-table-filter {
+  margin-top: 0.4rem;
+}
+.qi-interpretation-table-filter-name {
+  flex: 0 0 auto;
+  min-width: 12.5em;
+  font-weight: 700;
+}
+.qi-interpretation-table-chips {
+  display: flex;
+  flex: 1 1 16rem;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.qi-interpretation-table button.qi-interpretation-table-chip,
+.qi-interpretation-table button.qi-interpretation-table-tab,
+.qi-interpretation-table button.qi-interpretation-table-btn,
+.qi-interpretation-table button.qi-interpretation-table-close,
+.qi-interpretation-table button.qi-interpretation-table-step {
+  min-height: 1.9rem;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--border-strong, #c9c6bd);
+  border-radius: 0.3rem;
+  background: var(--bg, #fbfaf7);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+.qi-interpretation-table button.qi-interpretation-table-chip:hover,
+.qi-interpretation-table button.qi-interpretation-table-tab:hover,
+.qi-interpretation-table button.qi-interpretation-table-btn:hover,
+.qi-interpretation-table button.qi-interpretation-table-close:hover,
+.qi-interpretation-table button.qi-interpretation-table-step:hover {
+  border-color: var(--accent, #1d4f91);
+}
+/* 選んでいる選択肢：太い枠、太字、✓ */
+.qi-interpretation-table button.qi-interpretation-table-chip[aria-pressed="true"],
+.qi-interpretation-table button.qi-interpretation-table-tab[aria-pressed="true"] {
+  border-color: var(--qt-sel-edge);
+  box-shadow: inset 0 0 0 1px var(--qt-sel-edge);
+  background: var(--qt-sel-fill);
+  font-weight: 700;
+}
+.qi-interpretation-table button.qi-interpretation-table-chip[aria-pressed="true"]::before {
+  content: "✓ ";
+}
+.qi-interpretation-table-chip-count {
+  margin-left: 0.45em;
+  color: var(--text-2, #55534e);
+  font-size: 0.9em;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.qi-interpretation-table-status {
+  margin-top: 0.45rem;
+}
+.qi-interpretation-table-status-count {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.qi-interpretation-table-status-legend {
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* ---- 表示の切り替え ---- */
+.qi-interpretation-table-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.6rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-interpretation-table-bar-name {
+  margin-right: 0.4rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.82rem;
+}
+.qi-interpretation-table-axis {
+  display: flex;
+  flex: 1 1 100%;
+  gap: 0.3rem;
+}
+.qi-interpretation-table-axis button.qi-interpretation-table-tab {
+  flex: 1 1 0;
+  padding: 0.1rem 0.2rem;
+}
+.qi-interpretation-table-pick {
+  display: flex;
+  flex: 1 1 100%;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.2rem;
+}
+.qi-interpretation-table-pick-name {
+  flex: 0 0 auto;
+  margin-right: 0.2rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.82rem;
+}
+.qi-interpretation-table select.qi-interpretation-table-select {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 2.1rem;
+  padding: 0.1rem 0.3rem;
+  border: 1px solid var(--border-strong, #c9c6bd);
+  border-radius: 0.3rem;
+  background: var(--bg, #fbfaf7);
+  font-size: 0.9rem;
+}
+.qi-interpretation-table button.qi-interpretation-table-step {
+  flex: 0 0 auto;
+  min-width: 2.1rem;
+  min-height: 2.1rem;
+  padding: 0;
+}
+.qi-interpretation-table-pick-full {
+  flex: 1 1 100%;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* ---- 並び順 ---- */
+.qi-interpretation-table-sortline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.7rem;
+  min-height: 1.9rem;
+  margin-top: 0.45rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+}
+
+/* ---- 表 ---- */
+.qi-interpretation-table-scroll {
+  margin-top: 0.2rem;
+  overflow-x: auto;
+}
+.qi-interpretation-table table.qi-interpretation-table-table {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: 1.5px solid var(--text-2, #55534e);
+  border-bottom: 1.5px solid var(--text-2, #55534e);
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+.qi-interpretation-table table.qi-interpretation-table-table th,
+.qi-interpretation-table table.qi-interpretation-table-table td {
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--border, #e2e0d9);
+  background: var(--qt-surface);
+  font-family: var(--font-ui, sans-serif);
+  font-weight: 400;
+  text-align: center;
+  vertical-align: middle;
+  white-space: normal;
+}
+.qi-interpretation-table table.qi-interpretation-table-table thead th {
+  border-top: 0;
+  border-bottom: 1px solid var(--text-2, #55534e);
+  background: var(--qt-stripe);
+  vertical-align: bottom;
+}
+.qi-interpretation-table table.qi-interpretation-table-table tbody tr:nth-child(even) > * {
+  background: var(--qt-stripe);
+}
+.qi-interpretation-table table.qi-interpretation-table-table th.qi-interpretation-table-corner {
+  width: 7.4em;
+  padding: 0.4em 0.4em;
+  color: var(--text-2, #55534e);
+  text-align: left;
+}
+/* 列のまとまりの境 */
+.qi-interpretation-table table.qi-interpretation-table-table .qi-interpretation-table-gstart {
+  border-left: 1.5px solid var(--border-strong, #c9c6bd);
+}
+/* 並べ替えたときの、まとまりの区切り */
+.qi-interpretation-table table.qi-interpretation-table-table tr.qi-interpretation-table-gsep > * {
+  border-top: 2px solid var(--text-2, #55534e);
+}
+
+/* 列の見出し（押すと並べ替える） */
+.qi-interpretation-table button.qi-interpretation-table-colbtn {
+  display: block;
+  width: 100%;
+  padding: 0.4em 0.15em 0.25em;
+  border: 2px solid transparent;
+  border-radius: 0.3rem;
+  background: none;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.qi-interpretation-table button.qi-interpretation-table-colbtn:hover {
+  border-color: var(--border-strong, #c9c6bd);
+}
+.qi-interpretation-table-colbtn-label,
+.qi-interpretation-table-colbtn-mark {
+  display: block;
+}
+.qi-interpretation-table-colbtn-mark {
+  color: var(--muted, #7d7b75);
+  font-size: 0.86em;
+  font-weight: 400;
+}
+.qi-interpretation-table button.qi-interpretation-table-colbtn[aria-pressed="true"] {
+  border-color: var(--qt-sel-edge);
+  background: var(--qt-sel-fill);
+}
+.qi-interpretation-table button.qi-interpretation-table-colbtn[aria-pressed="true"] .qi-interpretation-table-colbtn-mark {
+  color: var(--text, #23221f);
+  font-weight: 700;
+}
+
+/* 行の見出し */
+.qi-interpretation-table table.qi-interpretation-table-table th.qi-interpretation-table-rowhead {
+  padding: 0.35em 0.4em;
+  text-align: left;
+}
+.qi-interpretation-table-rowname {
+  display: block;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.qi-interpretation-table-rowmark {
+  display: block;
+  font-size: 0.9em;
+}
+.qi-interpretation-table-rowmark:empty {
+  display: none;
+}
+.qi-interpretation-table-cmp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  color: var(--text-2, #55534e);
+  font-size: 0.9em;
+  cursor: pointer;
+}
+.qi-interpretation-table-cmp input {
+  margin: 0;
+  accent-color: var(--accent, #1d4f91);
+}
+.qi-interpretation-table tr.qi-interpretation-table-compared .qi-interpretation-table-cmp {
+  color: var(--text, #23221f);
+  font-weight: 700;
+}
+
+/* セル */
+.qi-interpretation-table button.qi-interpretation-table-cell {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 3.5em;
+  padding: 0.3em 0.2em;
+  border: 2px solid transparent;
+  border-radius: 0.3rem;
+  background: none;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.qi-interpretation-table button.qi-interpretation-table-cell:hover {
+  border-color: var(--border-strong, #c9c6bd);
+}
+.qi-interpretation-table button.qi-interpretation-table-cell-empty {
+  color: var(--text-2, #55534e);
+}
+.qi-interpretation-table-cell-k {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* 比べている二つの立場で語句が異なるセル：破線の枠と ≠ */
+.qi-interpretation-table button.qi-interpretation-table-diff {
+  border: 2px dashed var(--qt-diff-edge);
+  background: var(--qt-diff-fill);
+}
+.qi-interpretation-table-cell-diff {
+  margin-left: 0.3em;
+  font-weight: 700;
+}
+/* 選んだセル：実線の太い枠と太字 */
+.qi-interpretation-table button.qi-interpretation-table-selected {
+  border: 2px solid var(--qt-sel-edge);
+  box-shadow: inset 0 0 0 1px var(--qt-sel-edge);
+  background: var(--qt-sel-fill);
+  font-weight: 700;
+}
+/* 静止図と同じ強調（淡い橙・淡い青の地）。選択や相違の地より優先する。 */
+.qi-interpretation-table button.qi-interpretation-table-tone-orange {
+  background: var(--qt-tone-orange);
+}
+.qi-interpretation-table button.qi-interpretation-table-tone-blue {
+  background: var(--qt-tone-blue);
+}
+/* 絞り込みに該当しない立場は淡くする（選んだセルは除く） */
+.qi-interpretation-table tr.qi-interpretation-table-nomatch .qi-interpretation-table-rowname,
+.qi-interpretation-table tr.qi-interpretation-table-nomatch .qi-interpretation-table-rowmark,
+.qi-interpretation-table tr.qi-interpretation-table-nomatch button.qi-interpretation-table-cell:not(.qi-interpretation-table-selected) {
+  opacity: 0.5;
+}
+.qi-interpretation-table tr.qi-interpretation-table-match .qi-interpretation-table-rowmark {
+  font-weight: 700;
+}
+
+/* すべての列：横にスクロールする。行の見出しは左に固定する。 */
+.qi-interpretation-table-all table.qi-interpretation-table-table {
+  min-width: 66rem;
+}
+.qi-interpretation-table-all table.qi-interpretation-table-table th.qi-interpretation-table-corner,
+.qi-interpretation-table-all table.qi-interpretation-table-table th.qi-interpretation-table-rowhead {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  box-shadow: 1px 0 0 var(--border-strong, #c9c6bd);
+}
+
+/* ---- 地の色の凡例 ---- */
+.qi-interpretation-table-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.2em;
+  margin-top: 0.45rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+.qi-interpretation-table-swatch {
+  display: inline-block;
+  width: 0.95em;
+  height: 0.95em;
+  margin-right: 0.35em;
+  border: 1px solid var(--border-strong, #c9c6bd);
+  border-radius: 0.15em;
+  vertical-align: -0.12em;
+}
+.qi-interpretation-table-swatch-orange {
+  background: var(--qt-tone-orange);
+}
+.qi-interpretation-table-swatch-blue {
+  background: var(--qt-tone-blue);
+}
+
+/* ---- 説明 ---- */
+.qi-interpretation-table-hint {
+  margin-top: 0.45rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+.qi-interpretation-table-panel {
+  margin-top: 0.5rem;
+  padding: 0.55rem 0.7rem 0.6rem;
+  border: 1px solid var(--border-strong, #c9c6bd);
+  border-left: 4px solid var(--qt-sel-edge);
+  border-radius: 0.3rem;
+  background: var(--bg, #fbfaf7);
+  font-size: 0.86rem;
+  font-weight: 400;
+  line-height: 1.7;
+  text-align: left;
+}
+.qi-interpretation-table-panel-empty {
+  border-left-width: 1px;
+  border-style: dashed;
+  color: var(--text-2, #55534e);
+}
+.qi-interpretation-table-panel p {
+  margin: 0;
+  text-indent: 0;
+}
+.qi-interpretation-table-panel-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+.qi-interpretation-table-panel-title {
+  min-width: 0;
+  color: var(--text-2, #55534e);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.qi-interpretation-table-panel-row {
+  color: var(--text, #23221f);
+  font-weight: 700;
+}
+.qi-interpretation-table-panel-sep {
+  margin: 0 0.3em;
+}
+.qi-interpretation-table button.qi-interpretation-table-close {
+  flex: 0 0 auto;
+  min-height: 1.6rem;
+  font-size: 0.76rem;
+}
+.qi-interpretation-table-panel-short {
+  margin-top: 0.2rem;
+  font-size: 1.05em;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.qi-interpretation-table-panel-detail {
+  margin-top: 0.15rem;
+  overflow-wrap: anywhere;
+}
+.qi-interpretation-table-panel-refs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.9em;
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+.qi-interpretation-table-panel-key {
+  flex: 0 0 auto;
+  color: var(--text-2, #55534e);
+}
+.qi-interpretation-table-panel-key::after {
+  content: "：";
+}
+.qi-interpretation-table a.qi-interpretation-table-ref {
+  color: var(--link, #1d4f91);
+  white-space: nowrap;
+}
+.qi-interpretation-table-ref-title {
+  color: var(--text-2, #55534e);
+}
+
+/* ---- 立場の比較 ---- */
+.qi-interpretation-table-compare {
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border, #e2e0d9);
+}
+.qi-interpretation-table-compare-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.3rem 0.8rem;
+}
+.qi-interpretation-table-compare-title {
+  flex: 1 1 14rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.qi-interpretation-table-compare-scroll {
+  margin-top: 0.3rem;
+  overflow-x: auto;
+}
+.qi-interpretation-table table.qi-interpretation-table-ctable {
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--border-strong, #c9c6bd);
+  border-bottom: 1px solid var(--border-strong, #c9c6bd);
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.qi-interpretation-table table.qi-interpretation-table-ctable th,
+.qi-interpretation-table table.qi-interpretation-table-ctable td {
+  padding: 0.15em 0.3em;
+  border: 0;
+  border-top: 1px solid var(--border, #e2e0d9);
+  font-family: var(--font-ui, sans-serif);
+  font-weight: 400;
+  text-align: left;
+  vertical-align: middle;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.qi-interpretation-table table.qi-interpretation-table-ctable thead th {
+  border-top: 0;
+  border-bottom: 0;
+  padding: 0.3em 0.5em;
+  font-weight: 700;
+}
+.qi-interpretation-table table.qi-interpretation-table-ctable th:first-child {
+  width: 7.4em;
+  padding-left: 0.4em;
+  color: var(--text-2, #55534e);
+}
+.qi-interpretation-table table.qi-interpretation-table-ctable thead th:first-child {
+  font-weight: 400;
+}
+.qi-interpretation-table button.qi-interpretation-table-cvalue {
+  display: block;
+  width: 100%;
+  padding: 0.25em 0.3em;
+  border: 1px solid transparent;
+  border-radius: 0.3rem;
+  background: none;
+  line-height: 1.4;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.qi-interpretation-table button.qi-interpretation-table-cvalue:hover {
+  border-color: var(--border-strong, #c9c6bd);
+}
+.qi-interpretation-table-compare-same,
+.qi-interpretation-table-compare-note {
+  margin-top: 0.3rem;
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* ---- 注 ---- */
+.qi-interpretation-table ul.qi-interpretation-table-notes {
+  margin: 0.6rem 0 0;
+  padding: 0.5rem 0 0;
+  border-top: 1px solid var(--border, #e2e0d9);
+  color: var(--text-2, #55534e);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  list-style: none;
+}
+.qi-interpretation-table ul.qi-interpretation-table-notes li {
+  margin: 0;
+  padding: 0;
+}
+.qi-interpretation-table-note-mark {
+  margin-right: 0.3em;
+  color: var(--text, #23221f);
+  font-weight: 700;
+}
+
+/* ---- 狭い表示（立場を選んで見る）：選んだ立場の行を縦に並べる ---- */
+.qi-interpretation-table-card table.qi-interpretation-table-table thead {
+  display: none;
+}
+.qi-interpretation-table-card table.qi-interpretation-table-table,
+.qi-interpretation-table-card table.qi-interpretation-table-table tbody,
+.qi-interpretation-table-card table.qi-interpretation-table-table tr,
+.qi-interpretation-table-card table.qi-interpretation-table-table th,
+.qi-interpretation-table-card table.qi-interpretation-table-table td {
+  display: block;
+  width: auto;
+}
+.qi-interpretation-table-card table.qi-interpretation-table-table tbody tr > * {
+  background: var(--qt-surface);
+}
+.qi-interpretation-table-card table.qi-interpretation-table-table th.qi-interpretation-table-rowhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 0.8em;
+  padding: 0.4em 0.3em;
+  border-top: 0;
+  background: var(--qt-stripe);
+}
+.qi-interpretation-table-card .qi-interpretation-table-rowname {
+  display: none; /* 立場の名前は、上の選択欄の下に書いてある */
+}
+.qi-interpretation-table-card .qi-interpretation-table-rowmark {
+  opacity: 1 !important;
+  font-weight: 700;
+}
+.qi-interpretation-table-card table.qi-interpretation-table-table .qi-interpretation-table-gstart {
+  border-left: 0;
+  border-top: 1.5px solid var(--border-strong, #c9c6bd);
+}
+.qi-interpretation-table-card button.qi-interpretation-table-cell {
+  display: grid;
+  grid-template-columns: 6.6em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.6em;
+  min-height: 2.5em;
+  padding: 0.45em 0.3em;
+  font-size: 0.86rem;
+  text-align: left;
+  opacity: 1 !important;
+}
+.qi-interpretation-table-card .qi-interpretation-table-cell-k {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  color: var(--text-2, #55534e);
+  font-size: 0.92em;
+  font-weight: 400;
+}
+.qi-interpretation-table-card .qi-interpretation-table-cell-diff {
+  grid-column: 2;
+  margin: 0;
+}
+.qi-interpretation-table-card .qi-interpretation-table-panel {
+  margin: 0.15rem 0 0.5rem;
+}
+
+/* ---- 狭い表示（項目を選んで見る）：立場の名前と、選んだ項目の 1 列 ---- */
+.qi-interpretation-table-single table.qi-interpretation-table-table th.qi-interpretation-table-corner {
+  width: 42%;
+}
+.qi-interpretation-table-single button.qi-interpretation-table-cell {
+  min-height: 2.8em;
+  font-size: 0.84rem;
+}
+
+@media (max-width: 480px) {
+  .qi-interpretation-table {
+    padding: 0.55rem 0.5rem 0.6rem;
+  }
+  .qi-interpretation-table-filter-name {
+    flex-basis: 100%;
+  }
+}

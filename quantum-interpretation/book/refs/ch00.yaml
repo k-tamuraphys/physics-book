@@ -1,0 +1,80 @@
+- key: gibney2025
+  label: "Gibney 2025"
+  authors: "E. Gibney"
+  year: 2025
+  title: "Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows"
+  venue: "Nature 643, 1175–1179"
+  url: "https://doi.org/10.1038/d41586-025-02342-y"
+  note: "量子力学の論文著者ら 1,101 人への調査。最多の立場（コペンハーゲン解釈）でも約 36% で、過半数を得た立場はない。数値は Nature が記事とともに公開した回答データ（Full survey results data）の集計による。2025 年 8 月 12 日の訂正で、多世界解釈と無矛盾歴史を一つの選択肢にまとめたのは誤りだったとされた。"
+- key: schlosshauer2013
+  label: "Schlosshauer, Kofler & Zeilinger 2013"
+  authors: "M. Schlosshauer, J. Kofler, A. Zeilinger"
+  year: 2013
+  title: "A snapshot of foundational attitudes toward quantum mechanics"
+  venue: "Studies in History and Philosophy of Modern Physics 44(3), 222–230"
+  url: "https://doi.org/10.1016/j.shpsb.2013.04.004"
+  note: "基礎論の国際会議の参加者 33 人への調査。調査対象による結果の偏りについての議論も含む。"
+- key: epr1935
+  label: "Einstein, Podolsky & Rosen 1935"
+  authors: "A. Einstein, B. Podolsky, N. Rosen"
+  year: 1935
+  title: "Can quantum-mechanical description of physical reality be considered complete?"
+  venue: "Physical Review 47, 777–780"
+  url: "https://doi.org/10.1103/PhysRev.47.777"
+  note: "量子力学の記述は不完全であると論じた論文（EPR 論文）。第7章で詳しく扱う。"
+- key: bell1964
+  label: "Bell 1964"
+  authors: "J. S. Bell"
+  year: 1964
+  title: "On the Einstein Podolsky Rosen paradox"
+  venue: "Physics Physique Fizika 1, 195–200"
+  url: "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"
+  note: "局所的な隠れた変数理論が量子力学の予言を再現できないことを初めて示した論文。"
+- key: nobel2022
+  label: "Nobel Prize 2022"
+  authors: "The Nobel Foundation"
+  year: 2022
+  title: "The Nobel Prize in Physics 2022: Alain Aspect, John F. Clauser, Anton Zeilinger"
+  venue: "nobelprize.org"
+  url: "https://www.nobelprize.org/prizes/physics/2022/summary/"
+  note: "授賞理由は「エンタングルした光子の実験によってベルの不等式の破れを確立し、量子情報科学を開拓したこと」。"
+- key: ghirardi1986
+  label: "Ghirardi, Rimini & Weber 1986"
+  authors: "G. C. Ghirardi, A. Rimini, T. Weber"
+  year: 1986
+  title: "Unified dynamics for microscopic and macroscopic systems"
+  venue: "Physical Review D 34(2), 470–491"
+  url: "https://doi.org/10.1103/PhysRevD.34.470"
+  note: "時間発展の規則を変更する客観的収縮理論（GRW 理論）の原論文。第15章で扱う。"
+- key: bassi2013
+  label: "Bassi et al. 2013"
+  authors: "A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht"
+  year: 2013
+  title: "Models of wave-function collapse, underlying theories, and experimental tests"
+  venue: "Reviews of Modern Physics 85(2), 471–527"
+  url: "https://doi.org/10.1103/RevModPhys.85.471"
+  note: "客観的収縮理論とその実験的検証の総説。arXiv:1204.4325。"
+- key: wootters1982
+  label: "Wootters & Zurek 1982"
+  authors: "W. K. Wootters, W. H. Zurek"
+  year: 1982
+  title: "A single quantum cannot be cloned"
+  venue: "Nature 299, 802–803"
+  url: "https://doi.org/10.1038/299802a0"
+  note: "未知の量子状態を複製する装置が存在しないことを示した論文（複製不可能定理）。第10章で扱う。"
+- key: shirai2012
+  label: "白井ほか 2012"
+  authors: "白井仁人・東克明・森田邦久・渡部鉄兵"
+  year: 2012
+  title: "量子という謎 — 量子力学の哲学入門"
+  venue: "勁草書房, ISBN 978-4-326-70075-2"
+  url: "https://www.kinokuniya.co.jp/f/dsg-01-9784326700752"
+  note: "観測問題、EPR とベルの不等式、コッヘン–シュペッカーの定理、主要な解釈を扱う日本語の入門書。"
+- key: shimizu2004
+  label: "清水 2004"
+  authors: "清水明"
+  year: 2004
+  title: "新版 量子論の基礎 — その本質のやさしい理解のために"
+  venue: "サイエンス社, ISBN 978-4-7819-1062-8"
+  url: "https://www.saiensu.co.jp/search/?isbn=978-4-7819-1062-8&y=2004"
+  note: "要請から量子論を組み立て、ベルの不等式まで扱う学部生向けの教科書。"

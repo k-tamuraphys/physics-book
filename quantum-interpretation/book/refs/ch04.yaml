@@ -1,0 +1,128 @@
+- key: luders1951
+  label: "Lüders 1951"
+  authors: "G. Lüders"
+  year: 1951
+  title: "Über die Zustandsänderung durch den Meßprozeß"
+  venue: "Annalen der Physik 443 (6. Folge 8), 322–328。英訳 K. A. Kirkpatrick 訳, Ann. Phys. (Leipzig) 15, 663–670 (2006)"
+  url: "https://doi.org/10.1002/andp.19504430510"
+  note: "縮退した固有値を持つ物理量の測定後の状態を固有空間への射影で与える規則（リューダースの規則）を提出した。"
+- key: vonneumann1932
+  label: "von Neumann 1932"
+  authors: "J. von Neumann"
+  year: 1932
+  title: "Mathematische Grundlagen der Quantenmechanik"
+  venue: "Springer, Berlin（英訳 R. T. Beyer 訳 Mathematical Foundations of Quantum Mechanics, Princeton University Press, 1955）"
+  url: ""
+  note: "量子力学の数学的定式化の古典。隠れた変数の不可能性の「証明」を含む。"
+- key: bell1966
+  label: "Bell 1966"
+  authors: "J. S. Bell"
+  year: 1966
+  title: "On the Problem of Hidden Variables in Quantum Mechanics"
+  venue: "Reviews of Modern Physics 38, 447–452"
+  url: "https://doi.org/10.1103/RevModPhys.38.447"
+  note: "フォン・ノイマンの不可能性証明が、非可換な物理量の値の加法性という不当に強い仮定に依存することを指摘した。"
+- key: robertson1929
+  label: "Robertson 1929"
+  authors: "H. P. Robertson"
+  year: 1929
+  title: "The Uncertainty Principle"
+  venue: "Physical Review 34, 163–164"
+  url: "https://doi.org/10.1103/PhysRev.34.163"
+  note: "任意の二つの物理量について標準偏差の積の下限を与える不等式を示した。"
+- key: kennard1927
+  label: "Kennard 1927"
+  authors: "E. H. Kennard"
+  year: 1927
+  title: "Zur Quantenmechanik einfacher Bewegungstypen"
+  venue: "Zeitschrift für Physik 44, 326–352"
+  url: "https://doi.org/10.1007/BF01391200"
+  note: "位置と運動量の標準偏差について Δx Δp ≥ ħ/2 を初めて厳密に証明した。"
+- key: heisenberg1927
+  label: "Heisenberg 1927"
+  authors: "W. Heisenberg"
+  year: 1927
+  title: "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik"
+  venue: "Zeitschrift für Physik 43, 172–198"
+  url: "https://doi.org/10.1007/BF01397280"
+  note: "不確定性原理の原論文。γ線顕微鏡の思考実験による半定量的な議論で、測定の誤差と擾乱の話と状態の幅の話が区別されていない。"
+- key: busch2007
+  label: "Busch, Heinonen & Lahti 2007"
+  authors: "P. Busch, T. Heinonen, P. Lahti"
+  year: 2007
+  title: "Heisenberg's uncertainty principle"
+  venue: "Physics Reports 452, 155–176"
+  url: "https://doi.org/10.1016/j.physrep.2007.05.006"
+  note: "不確定性原理の三つの形（分布の幅、同時測定の不正確さ、不正確さと擾乱のトレードオフ）を区別した総説。"
+- key: ismael2025
+  label: "Ismael 2025"
+  authors: "J. Ismael"
+  year: 2025
+  title: "Quantum Mechanics"
+  venue: "The Stanford Encyclopedia of Philosophy（初版 2000 年、2025 年 1 月 18 日改訂）"
+  url: "https://plato.stanford.edu/entries/qm/"
+  note: "量子力学の形式と、固有値・固有状態リンクを含む標準的な読み方の入門。リンクを解釈上の前提として提示している。"
+- key: myrvold2022
+  label: "Myrvold 2022"
+  authors: "W. Myrvold"
+  year: 2022
+  title: "Philosophical Issues in Quantum Theory"
+  venue: "The Stanford Encyclopedia of Philosophy（初版 2016 年、2022 年 3 月 23 日改訂）"
+  url: "https://plato.stanford.edu/entries/qt-issues/"
+  note: "観測問題の定式化の中で、固有値・固有状態リンクを適用すると測定装置の指針が確定した値を持たないことを論じている。"
+- key: gilton2016
+  label: "Gilton 2016"
+  authors: "M. J. R. Gilton"
+  year: 2016
+  title: "Whence the eigenstate–eigenvalue link?"
+  venue: "Studies in History and Philosophy of Modern Physics 55, 92–100"
+  url: "https://doi.org/10.1016/j.shpsb.2016.08.005"
+  note: "固有値・固有状態リンクがどのような経緯で標準的な読み方になったかを調べた歴史研究。"
+- key: dirac1925
+  label: "Dirac 1925"
+  authors: "P. A. M. Dirac"
+  year: 1925
+  title: "The fundamental equations of quantum mechanics"
+  venue: "Proceedings of the Royal Society of London A 109, 642–653"
+  url: "https://doi.org/10.1098/rspa.1925.0150"
+  note: "量子力学の交換子を古典力学のポアソン括弧に対応させる考えを提出した。"
+- key: groenewold1946
+  label: "Groenewold 1946"
+  authors: "H. J. Groenewold"
+  year: 1946
+  title: "On the principles of elementary quantum mechanics"
+  venue: "Physica 12, 405–460"
+  url: "https://doi.org/10.1016/S0031-8914(46)80059-4"
+  note: "ポアソン括弧を交換子に移す規則がすべての物理量について一貫しては成り立たないことを示した（グレーネヴォルトの定理）。"
+- key: arndt1999
+  label: "Arndt et al. 1999"
+  authors: "M. Arndt, O. Nairz, J. Vos-Andreae, C. Keller, G. van der Zouw, A. Zeilinger"
+  year: 1999
+  title: "Wave–particle duality of C60 molecules"
+  venue: "Nature 401, 680–682"
+  url: "https://doi.org/10.1038/44348"
+  note: "フラーレン C60 の回折格子による干渉を観測した実験。"
+- key: ehrenfest1927
+  label: "Ehrenfest 1927"
+  authors: "P. Ehrenfest"
+  year: 1927
+  title: "Bemerkung über die angenäherte Gültigkeit der klassischen Mechanik innerhalb der Quantenmechanik"
+  venue: "Zeitschrift für Physik 45, 455–457"
+  url: "https://doi.org/10.1007/BF01329203"
+  note: "位置と運動量の期待値が古典力学に近い運動方程式に従うことを示した（エーレンフェストの定理）。"
+- key: schrodinger1926
+  label: "Schrödinger 1926"
+  authors: "E. Schrödinger"
+  year: 1926
+  title: "Quantisierung als Eigenwertproblem (Erste Mitteilung)"
+  venue: "Annalen der Physik 384 (4. Folge 79), 361–376"
+  url: "https://doi.org/10.1002/andp.19263840404"
+  note: "シュレーディンガー方程式を提出した連作論文の第 1 報。"
+- key: nielsen2010
+  label: "Nielsen & Chuang 2010"
+  authors: "M. A. Nielsen, I. L. Chuang"
+  year: 2010
+  title: "Quantum Computation and Quantum Information (10th Anniversary Edition)"
+  venue: "Cambridge University Press"
+  url: "https://doi.org/10.1017/CBO9780511976667"
+  note: "量子情報の標準的教科書。第 2 章でエルミート演算子、射影測定、不確定性関係を扱う。"

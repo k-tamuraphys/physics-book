@@ -1,0 +1,330 @@
+/* 図 2.2 のインタラクティブ版（sg-sequence）。色は静止図（figures/src/bookstyle.py）に合わせる。 */
+.qi-sg-sequence {
+  --qi-beam: #eb6834;
+  --qi-box-z: #cde2fb;
+  --qi-box-x: #fbdccf;
+  --qi-box-a: #f0efec;
+  --qi-box-edge: #52514e;
+  --qi-track: #eceae4;
+  margin: 0.4rem 0 0;
+  padding: 0.8rem 0.9rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  text-align: left;
+}
+:root[data-theme="dark"] .qi-sg-sequence {
+  --qi-beam: #d95926;
+  --qi-box-z: #23384f;
+  --qi-box-x: #4a2f25;
+  --qi-box-a: #2e3035;
+  --qi-box-edge: #a09d96;
+  --qi-track: #2c2e33;
+}
+.qi-sg-sequence [hidden] {
+  display: none !important;
+}
+.qi-sg-sequence p {
+  margin: 0;
+}
+
+/* ボタン類 */
+.qi-sg-sequence-btn {
+  min-height: 2.1rem;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 0.3rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  line-height: 1.3;
+  cursor: pointer;
+}
+.qi-sg-sequence-btn:hover {
+  border-color: var(--accent);
+}
+.qi-sg-sequence-btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+  font-weight: 700;
+}
+.qi-sg-sequence select {
+  min-height: 2.1rem;
+  max-width: 100%;
+  padding: 0.2rem 0.3rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 0.3rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.qi-sg-sequence-btn:focus-visible,
+.qi-sg-sequence select:focus-visible,
+.qi-sg-sequence input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.qi-sg-sequence-presets,
+.qi-sg-sequence-send {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.qi-sg-sequence-desc {
+  margin-top: 0.5rem !important;
+  color: var(--text-2);
+}
+.qi-sg-sequence-var {
+  font-family: var(--font-body);
+  font-style: italic;
+}
+
+/* 図 */
+.qi-sg-sequence-diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0.3rem 0 0.4rem;
+  overflow: visible;
+}
+.qi-sg-sequence-box {
+  stroke: var(--qi-box-edge);
+  stroke-width: 1;
+}
+.qi-sg-sequence-box-z {
+  fill: var(--qi-box-z);
+}
+.qi-sg-sequence-box-x {
+  fill: var(--qi-box-x);
+}
+.qi-sg-sequence-box-a {
+  fill: var(--qi-box-a);
+}
+.qi-sg-sequence-beam {
+  fill: none;
+  stroke: var(--qi-beam);
+  stroke-width: 2;
+}
+.qi-sg-sequence-beam-inner {
+  stroke-width: 1.5;
+  opacity: 0.75;
+}
+.qi-sg-sequence-arrowhead {
+  fill: var(--qi-beam);
+}
+.qi-sg-sequence-absorber {
+  stroke: var(--text);
+  stroke-width: 4;
+}
+.qi-sg-sequence-atom {
+  fill: var(--qi-beam);
+  stroke: var(--surface);
+  stroke-width: 1.5;
+}
+.qi-sg-sequence-diagram text {
+  fill: var(--text);
+  font-family: var(--font-ui);
+  font-size: 12.5px;
+}
+.qi-sg-sequence-diagram .qi-sg-sequence-t-box {
+  font-size: 13.5px;
+}
+.qi-sg-sequence-diagram .qi-sg-sequence-t-box-sub {
+  font-size: 11px;
+}
+.qi-sg-sequence-diagram .qi-sg-sequence-t-under {
+  fill: var(--text-2);
+  font-size: 11px;
+}
+.qi-sg-sequence-diagram .qi-sg-sequence-t-var {
+  font-family: var(--font-body);
+  font-style: italic;
+}
+.qi-sg-sequence-diagram .qi-sg-sequence-t-sign {
+  font-size: 12px;
+}
+.qi-sg-sequence-diagram .qi-sg-sequence-t-theory {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* 送る操作 */
+.qi-sg-sequence-speed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* 結果 */
+.qi-sg-sequence-result {
+  margin-top: 0.8rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--border);
+}
+.qi-sg-sequence-lead {
+  font-weight: 700;
+}
+.qi-sg-sequence-row {
+  display: grid;
+  grid-template-columns: 3.6em minmax(3rem, 1fr) 5.2em 4.2em 5.8em;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+  font-variant-numeric: tabular-nums;
+}
+.qi-sg-sequence-track {
+  position: relative;
+  display: block;
+  height: 0.9rem;
+  border-radius: 0.2rem;
+  background: var(--qi-track);
+}
+.qi-sg-sequence-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-radius: 0.2rem;
+  background: var(--qi-beam);
+}
+.qi-sg-sequence-tick {
+  position: absolute;
+  top: -0.25rem;
+  bottom: -0.25rem;
+  width: 2px;
+  margin-left: -1px;
+  background: var(--text);
+}
+.qi-sg-sequence-row-count,
+.qi-sg-sequence-row-frac {
+  text-align: right;
+  white-space: nowrap;
+}
+.qi-sg-sequence-row-frac {
+  font-weight: 700;
+}
+.qi-sg-sequence-row-theory {
+  color: var(--text-2);
+  white-space: nowrap;
+}
+.qi-sg-sequence-legend {
+  margin-top: 0.45rem !important;
+  color: var(--text-2);
+  font-size: 0.78rem;
+  text-align: left;
+}
+.qi-sg-sequence-key {
+  display: inline-block;
+  margin-right: 1.2em;
+  white-space: nowrap;
+}
+.qi-sg-sequence-key-fill,
+.qi-sg-sequence-key-tick {
+  display: inline-block;
+  margin-right: 0.35em;
+  vertical-align: -0.1em;
+}
+.qi-sg-sequence-key-fill {
+  width: 1.4em;
+  height: 0.75em;
+  border-radius: 0.15rem;
+  background: var(--qi-beam);
+}
+.qi-sg-sequence-key-tick {
+  width: 2px;
+  height: 1em;
+  background: var(--text);
+}
+.qi-sg-sequence-tally {
+  margin-top: 0.45rem !important;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+.qi-sg-sequence-note {
+  margin-top: 0.45rem !important;
+}
+
+/* 装置の設定 */
+.qi-sg-sequence-config {
+  min-width: 0;
+  margin: 0.9rem 0 0;
+  padding: 0.5rem 0.7rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+}
+.qi-sg-sequence-config legend {
+  padding: 0 0.3em;
+  color: var(--text-2);
+  font-size: 0.8rem;
+}
+.qi-sg-sequence-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  max-width: 100%;
+}
+.qi-sg-sequence-dev {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.8rem;
+  margin-top: 0.45rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--border);
+}
+.qi-sg-sequence-dev-name {
+  min-width: 3.4em;
+  font-weight: 700;
+}
+.qi-sg-sequence-dev-final {
+  color: var(--text-2);
+}
+.qi-sg-sequence-angle {
+  flex: 1 1 12rem;
+}
+.qi-sg-sequence-angle span {
+  min-width: 4.6em;
+  font-variant-numeric: tabular-nums;
+}
+.qi-sg-sequence-angle input {
+  flex: 1 1 auto;
+  min-width: 6rem;
+  accent-color: var(--accent);
+}
+.qi-sg-sequence-hint {
+  margin-top: 0.5rem !important;
+  color: var(--text-2);
+  font-size: 0.78rem;
+}
+.qi-sg-sequence-static-toggle {
+  margin-top: 0.7rem;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 480px) {
+  .qi-sg-sequence {
+    padding: 0.6rem 0.55rem 0.7rem;
+  }
+  .qi-sg-sequence-row {
+    grid-template-columns: 3.6em auto auto 1fr;
+    gap: 0.15rem 0.6rem;
+  }
+  .qi-sg-sequence-track {
+    grid-column: 2 / -1;
+  }
+  .qi-sg-sequence-row-count {
+    grid-column: 2;
+    text-align: left;
+  }
+  .qi-sg-sequence-row-frac {
+    text-align: left;
+  }
+}
+

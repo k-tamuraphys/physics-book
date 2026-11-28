@@ -1,0 +1,11 @@
+# ビルドのキャッシュ（build/build.sh clean で消えるもの）
+quantum-interpretation/build/.cache/
+
+# 再生成できる出力のうち、大きいものと動作確認用のもの
+# （dist/html/ と dist/book.pdf は、読むために残す）
+quantum-interpretation/dist/book.html
+quantum-interpretation/dist/sample/
+
+# Python
+__pycache__/
+*.pyc

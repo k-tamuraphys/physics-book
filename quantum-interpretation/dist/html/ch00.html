@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light" data-drawer="closed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="qibook (pandoc + KaTeX)">
+<title>序章　本書の問いと地図 — 量子力学の解釈問題</title>
+<script>(function(){var r=document.documentElement,g=function(k){try{return localStorage.getItem('qi-'+k)}catch(e){return null}};var t=g('theme');if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}r.setAttribute('data-theme',t);var f=g('font');if(f)r.setAttribute('data-font',f);var s=g('sidebar');if(s)r.setAttribute('data-sidebar',s);r.setAttribute('data-drawer','closed');})();</script>
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/book.css">
+</head>
+<body id="top">
+<header class="topbar">
+<button class="icon-btn" id="btn-menu" type="button" aria-label="目次を開閉" title="目次"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<a class="book-title" href="index.html">量子力学の解釈問題<span class="here">序章　本書の問いと地図</span></a>
+<button class="icon-btn" id="btn-search" type="button" aria-label="検索" title="検索（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+<button class="icon-btn" id="btn-font" type="button" aria-label="本文の書体を切り替える" title="明朝／ゴシック">あ</button>
+<button class="icon-btn" id="btn-theme" type="button" aria-label="明暗を切り替える" title="ライト／ダーク"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+</header>
+<div class="layout">
+<nav class="sidebar" aria-label="目次">
+<div class="search" role="search"><input id="search-input" type="search" placeholder="本文を検索（/）" aria-label="本文を検索" autocomplete="off"><button class="search-clear" type="button" aria-label="検索語を消す">×</button></div>
+<p class="search-status" aria-live="polite"></p>
+<ul class="search-results"></ul>
+<ul class="toc">
+<li class="toc-top"><a href="index.html">表紙・目次</a></li>
+<li class="toc-part">
+<ul>
+<li class="toc-chapter current open"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="true"></button><a href="ch00.html"><span class="toc-num">序章</span><span>本書の問いと地図</span></a></div>
+<ul class="toc-sections">
+<li><a href="#sec:00-question"><span class="toc-num">0.1</span><span>本書の問い</span></a></li>
+<li><a href="#sec:00-three-layers"><span class="toc-num">0.2</span><span>三つの層</span></a></li>
+<li><a href="#sec:00-goals"><span class="toc-num">0.3</span><span>到達目標</span></a></li>
+<li><a href="#sec:00-map"><span class="toc-num">0.4</span><span>本書の地図</span></a></li>
+<li><a href="#sec:00-howto"><span class="toc-num">0.5</span><span>読み方と約束事</span></a></li>
+<li><a href="#sec:00-reading"><span class="toc-num">0.6</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第I部　古典的世界観</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch01.html"><span class="toc-num">1</span><span>古典力学における状態・物理量・測定・確率</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch01.html#sec:01-operational"><span class="toc-num">1.1</span><span>準備と測定という言葉</span></a></li>
+<li><a href="ch01.html#sec:01-state"><span class="toc-num">1.2</span><span>古典力学の状態と物理量</span></a></li>
+<li><a href="ch01.html#sec:01-measurement"><span class="toc-num">1.3</span><span>古典力学の測定</span></a></li>
+<li><a href="ch01.html#sec:01-probability"><span class="toc-num">1.4</span><span>古典的な確率と統計的状態</span></a></li>
+<li><a href="ch01.html#sec:01-composite"><span class="toc-num">1.5</span><span>複合系と相関</span></a></li>
+<li><a href="ch01.html#sec:01-information"><span class="toc-num">1.6</span><span>古典的な情報</span></a></li>
+<li><a href="ch01.html#sec:01-summary-table"><span class="toc-num">1.7</span><span>古典的世界観の 5 つの特徴</span></a></li>
+<li><a href="ch01.html#sec:01-reading"><span class="toc-num">1.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第II部　量子力学の形式</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch02.html"><span class="toc-num">2</span><span>素朴な古典的説明が行き詰まる実験</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch02.html#sec:02-sg"><span class="toc-num">2.1</span><span>シュテルン–ゲルラッハ実験</span></a></li>
+<li><a href="ch02.html#sec:02-sg-sequence"><span class="toc-num">2.2</span><span>逐次測定</span></a></li>
+<li><a href="ch02.html#sec:02-mz"><span class="toc-num">2.3</span><span>干渉計の実験</span></a></li>
+<li><a href="ch02.html#sec:02-double-slit"><span class="toc-num">2.4</span><span>二重スリットと「1 個ずつ」</span></a></li>
+<li><a href="ch02.html#sec:02-lessons"><span class="toc-num">2.5</span><span>実験から読み取れること</span></a></li>
+<li><a href="ch02.html#sec:02-reading"><span class="toc-num">2.6</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch03.html"><span class="toc-num">3</span><span>量子状態と測定の規則 — 量子ビット</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch03.html#sec:03-amplitude"><span class="toc-num">3.1</span><span>確率振幅という考え方</span></a></li>
+<li><a href="ch03.html#sec:03-state-vector"><span class="toc-num">3.2</span><span>状態ベクトル</span></a></li>
+<li><a href="ch03.html#sec:03-born"><span class="toc-num">3.3</span><span>測定とボルンの規則</span></a></li>
+<li><a href="ch03.html#sec:03-projection"><span class="toc-num">3.4</span><span>測定後の状態</span></a></li>
+<li><a href="ch03.html#sec:03-bloch"><span class="toc-num">3.5</span><span>任意の方向のスピンとブロッホ球</span></a></li>
+<li><a href="ch03.html#sec:03-superposition"><span class="toc-num">3.6</span><span>重ね合わせは「どちらか分からない」ではない</span></a></li>
+<li><a href="ch03.html#sec:03-unitary"><span class="toc-num">3.7</span><span>時間発展</span></a></li>
+<li><a href="ch03.html#sec:03-summary"><span class="toc-num">3.8</span><span>まとめ</span></a></li>
+<li><a href="ch03.html#sec:03-reading"><span class="toc-num">3.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch04.html"><span class="toc-num">4</span><span>物理量とは何か — エルミート演算子と非可換性</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch04.html#sec:04-observable"><span class="toc-num">4.1</span><span>物理量をエルミート演算子で表す</span></a></li>
+<li><a href="ch04.html#sec:04-general-postulates"><span class="toc-num">4.2</span><span>要請2・3 の一般形</span></a></li>
+<li><a href="ch04.html#sec:04-pauli"><span class="toc-num">4.3</span><span>スピンの物理量とパウリ行列</span></a></li>
+<li><a href="ch04.html#sec:04-commutator"><span class="toc-num">4.4</span><span>非可換性と両立しない物理量</span></a></li>
+<li><a href="ch04.html#sec:04-uncertainty"><span class="toc-num">4.5</span><span>不確定性関係</span></a></li>
+<li><a href="ch04.html#sec:04-values"><span class="toc-num">4.6</span><span>物理量は測定前に値を持つか</span></a></li>
+<li><a href="ch04.html#sec:04-position-momentum"><span class="toc-num">4.7</span><span>位置と運動量</span></a></li>
+<li><a href="ch04.html#sec:04-summary"><span class="toc-num">4.8</span><span>まとめ</span></a></li>
+<li><a href="ch04.html#sec:04-reading"><span class="toc-num">4.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch05.html"><span class="toc-num">5</span><span>混合状態と密度演算子</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch05.html#sec:05-motivation"><span class="toc-num">5.1</span><span>二つの「確率 1/2」</span></a></li>
+<li><a href="ch05.html#sec:05-density"><span class="toc-num">5.2</span><span>密度演算子</span></a></li>
+<li><a href="ch05.html#sec:05-bloch-ball"><span class="toc-num">5.3</span><span>ブロッホ球の内部</span></a></li>
+<li><a href="ch05.html#sec:05-nonunique"><span class="toc-num">5.4</span><span>混合の分解は一意でない</span></a></li>
+<li><a href="ch05.html#sec:05-dynamics"><span class="toc-num">5.5</span><span>密度演算子の時間発展と測定</span></a></li>
+<li><a href="ch05.html#sec:05-summary"><span class="toc-num">5.6</span><span>まとめ</span></a></li>
+<li><a href="ch05.html#sec:05-reading"><span class="toc-num">5.7</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch06.html"><span class="toc-num">6</span><span>複合系とエンタングルメント</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch06.html#sec:06-tensor"><span class="toc-num">6.1</span><span>テンソル積</span></a></li>
+<li><a href="ch06.html#sec:06-entanglement"><span class="toc-num">6.2</span><span>積状態とエンタングルした状態</span></a></li>
+<li><a href="ch06.html#sec:06-local-measurement"><span class="toc-num">6.3</span><span>部分系の測定</span></a></li>
+<li><a href="ch06.html#sec:06-reduced"><span class="toc-num">6.4</span><span>部分系の状態：縮約密度演算子</span></a></li>
+<li><a href="ch06.html#sec:06-improper"><span class="toc-num">6.5</span><span>真の混合と見かけの混合</span></a></li>
+<li><a href="ch06.html#sec:06-no-signaling"><span class="toc-num">6.6</span><span>信号不可能性</span></a></li>
+<li><a href="ch06.html#sec:06-summary"><span class="toc-num">6.7</span><span>第II部のまとめ</span></a></li>
+<li><a href="ch06.html#sec:06-reading"><span class="toc-num">6.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第III部　古典的な説明の限界</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch07.html"><span class="toc-num">7</span><span>EPR の議論とベルの定理</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch07.html#sec:07-epr"><span class="toc-num">7.1</span><span>EPR の議論</span></a></li>
+<li><a href="ch07.html#sec:07-lhv"><span class="toc-num">7.2</span><span>局所的な隠れた変数理論</span></a></li>
+<li><a href="ch07.html#sec:07-chsh"><span class="toc-num">7.3</span><span>CHSH 不等式</span></a></li>
+<li><a href="ch07.html#sec:07-quantum"><span class="toc-num">7.4</span><span>量子力学の予言</span></a></li>
+<li><a href="ch07.html#sec:07-game"><span class="toc-num">7.5</span><span>数式を使わない説明</span></a></li>
+<li><a href="ch07.html#sec:07-experiments"><span class="toc-num">7.6</span><span>実験</span></a></li>
+<li><a href="ch07.html#sec:07-implications"><span class="toc-num">7.7</span><span>何が否定されたのか</span></a></li>
+<li><a href="ch07.html#sec:07-beyond"><span class="toc-num">7.8</span><span>量子力学より強い相関</span></a></li>
+<li><a href="ch07.html#sec:07-summary"><span class="toc-num">7.9</span><span>まとめ</span></a></li>
+<li><a href="ch07.html#sec:07-reading"><span class="toc-num">7.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch08.html"><span class="toc-num">8</span><span>文脈依存性 — コッヘン–シュペッカーの定理</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch08.html#sec:08-question"><span class="toc-num">8.1</span><span>問いの設定</span></a></li>
+<li><a href="ch08.html#sec:08-von-neumann"><span class="toc-num">8.2</span><span>フォン・ノイマンの議論とその弱点</span></a></li>
+<li><a href="ch08.html#sec:08-mermin-square"><span class="toc-num">8.3</span><span>マーミン–ペレスの魔方陣</span></a></li>
+<li><a href="ch08.html#sec:08-meaning"><span class="toc-num">8.4</span><span>文脈依存性の意味</span></a></li>
+<li><a href="ch08.html#sec:08-ks-gleason"><span class="toc-num">8.5</span><span>もとのコッヘン–シュペッカーの定理とグリーソンの定理</span></a></li>
+<li><a href="ch08.html#sec:08-ghz"><span class="toc-num">8.6</span><span>GHZ の議論</span></a></li>
+<li><a href="ch08.html#sec:08-experiments"><span class="toc-num">8.7</span><span>実験と応用</span></a></li>
+<li><a href="ch08.html#sec:08-summary"><span class="toc-num">8.8</span><span>まとめ</span></a></li>
+<li><a href="ch08.html#sec:08-reading"><span class="toc-num">8.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch09.html"><span class="toc-num">9</span><span>量子状態は実在か知識か — PBR 定理</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch09.html#sec:09-two-views"><span class="toc-num">9.1</span><span>状態についての二つの見方</span></a></li>
+<li><a href="ch09.html#sec:09-toy"><span class="toc-num">9.2</span><span>スペッケンズのトイモデル</span></a></li>
+<li><a href="ch09.html#sec:09-ontological"><span class="toc-num">9.3</span><span>存在論的モデル</span></a></li>
+<li><a href="ch09.html#sec:09-ks-model"><span class="toc-num">9.4</span><span>量子ビットの ψ認識的モデル</span></a></li>
+<li><a href="ch09.html#sec:09-pbr"><span class="toc-num">9.5</span><span>PBR 定理</span></a></li>
+<li><a href="ch09.html#sec:09-implications"><span class="toc-num">9.6</span><span>PBR 定理の意味と限界</span></a></li>
+<li><a href="ch09.html#sec:09-summary"><span class="toc-num">9.7</span><span>まとめ</span></a></li>
+<li><a href="ch09.html#sec:09-reading"><span class="toc-num">9.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch10.html"><span class="toc-num">10</span><span>情報理論から見た量子力学</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch10.html#sec:10-classical-info"><span class="toc-num">10.1</span><span>古典情報理論の最小限</span></a></li>
+<li><a href="ch10.html#sec:10-qubit-vs-bit"><span class="toc-num">10.2</span><span>量子ビットは何ビットを運ぶか</span></a></li>
+<li><a href="ch10.html#sec:10-no-cloning"><span class="toc-num">10.3</span><span>複製不可能定理</span></a></li>
+<li><a href="ch10.html#sec:10-entanglement-resource"><span class="toc-num">10.4</span><span>資源としてのエンタングルメント</span></a></li>
+<li><a href="ch10.html#sec:10-entropy"><span class="toc-num">10.5</span><span>フォン・ノイマンエントロピーと負の条件付きエントロピー</span></a></li>
+<li><a href="ch10.html#sec:10-gpt"><span class="toc-num">10.6</span><span>一般確率論から見た量子力学</span></a></li>
+<li><a href="ch10.html#sec:10-what-is-quantum"><span class="toc-num">10.7</span><span>量子力学に特有の構造は何か</span></a></li>
+<li><a href="ch10.html#sec:10-summary"><span class="toc-num">10.8</span><span>まとめ</span></a></li>
+<li><a href="ch10.html#sec:10-reading"><span class="toc-num">10.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第IV部　測定とは何か</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch11.html"><span class="toc-num">11</span><span>測定過程の量子力学 — 測定理論とハイゼンベルク切断</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch11.html#sec:11-open-box"><span class="toc-num">11.1</span><span>箱を開ける</span></a></li>
+<li><a href="ch11.html#sec:11-von-neumann"><span class="toc-num">11.2</span><span>フォン・ノイマンの測定模型</span></a></li>
+<li><a href="ch11.html#sec:11-chain"><span class="toc-num">11.3</span><span>フォン・ノイマン連鎖と切断の移動</span></a></li>
+<li><a href="ch11.html#sec:11-which-path"><span class="toc-num">11.4</span><span>経路情報と干渉</span></a></li>
+<li><a href="ch11.html#sec:11-general"><span class="toc-num">11.5</span><span>一般の測定</span></a></li>
+<li><a href="ch11.html#sec:11-what-is-measurement"><span class="toc-num">11.6</span><span>測定とは何か：操作的な答え</span></a></li>
+<li><a href="ch11.html#sec:11-error-disturbance"><span class="toc-num">11.7</span><span>コラム：三つの「不確定性」</span></a></li>
+<li><a href="ch11.html#sec:11-summary"><span class="toc-num">11.8</span><span>まとめ</span></a></li>
+<li><a href="ch11.html#sec:11-reading"><span class="toc-num">11.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch12.html"><span class="toc-num">12</span><span>観測問題</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch12.html#sec:12-two-laws"><span class="toc-num">12.1</span><span>二つの時間発展</span></a></li>
+<li><a href="ch12.html#sec:12-statement"><span class="toc-num">12.2</span><span>問題の定式化</span></a></li>
+<li><a href="ch12.html#sec:12-cat-friend"><span class="toc-num">12.3</span><span>シュレーディンガーの猫とウィグナーの友人</span></a></li>
+<li><a href="ch12.html#sec:12-non-solutions"><span class="toc-num">12.4</span><span>解決にならない応答</span></a></li>
+<li><a href="ch12.html#sec:12-three-problems"><span class="toc-num">12.5</span><span>問題の分解</span></a></li>
+<li><a href="ch12.html#sec:12-exits"><span class="toc-num">12.6</span><span>三つの出口</span></a></li>
+<li><a href="ch12.html#sec:12-summary"><span class="toc-num">12.7</span><span>まとめ</span></a></li>
+<li><a href="ch12.html#sec:12-reading"><span class="toc-num">12.8</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch13.html"><span class="toc-num">13</span><span>デコヒーレンス</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch13.html#sec:13-idea"><span class="toc-num">13.1</span><span>基本的な考え</span></a></li>
+<li><a href="ch13.html#sec:13-model"><span class="toc-num">13.2</span><span>最小模型</span></a></li>
+<li><a href="ch13.html#sec:13-timescales"><span class="toc-num">13.3</span><span>どれくらい速いか</span></a></li>
+<li><a href="ch13.html#sec:13-pointer"><span class="toc-num">13.4</span><span>指針基底の選択</span></a></li>
+<li><a href="ch13.html#sec:13-experiments"><span class="toc-num">13.5</span><span>実験</span></a></li>
+<li><a href="ch13.html#sec:13-solves"><span class="toc-num">13.6</span><span>デコヒーレンスが解決すること・しないこと</span></a></li>
+<li><a href="ch13.html#sec:13-darwinism"><span class="toc-num">13.7</span><span>コラム：量子ダーウィニズムと客観性</span></a></li>
+<li><a href="ch13.html#sec:13-macrorealism"><span class="toc-num">13.8</span><span>コラム：巨視的実在論の検証</span></a></li>
+<li><a href="ch13.html#sec:13-summary"><span class="toc-num">13.9</span><span>まとめ</span></a></li>
+<li><a href="ch13.html#sec:13-reading"><span class="toc-num">13.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">第V部　解釈</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch14.html"><span class="toc-num">14</span><span>コペンハーゲン解釈</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch14.html#sec:14-what"><span class="toc-num">14.1</span><span>「コペンハーゲン解釈」という語は何を指すか</span></a></li>
+<li><a href="ch14.html#sec:14-core"><span class="toc-num">14.2</span><span>共通の核</span></a></li>
+<li><a href="ch14.html#sec:14-bohr"><span class="toc-num">14.3</span><span>ボーアの考え方</span></a></li>
+<li><a href="ch14.html#sec:14-cut"><span class="toc-num">14.4</span><span>ハイゼンベルク切断</span></a></li>
+<li><a href="ch14.html#sec:14-collapse"><span class="toc-num">14.5</span><span>状態の収縮の読み方</span></a></li>
+<li><a href="ch14.html#sec:14-responses"><span class="toc-num">14.6</span><span>三つ組・不可能性定理・試金石への応答</span></a></li>
+<li><a href="ch14.html#sec:14-criticism"><span class="toc-num">14.7</span><span>批判と擁護</span></a></li>
+<li><a href="ch14.html#sec:14-variants"><span class="toc-num">14.8</span><span>周辺の立場</span></a></li>
+<li><a href="ch14.html#sec:14-summary"><span class="toc-num">14.9</span><span>まとめ</span></a></li>
+<li><a href="ch14.html#sec:14-reading"><span class="toc-num">14.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch15.html"><span class="toc-num">15</span><span>実在論的な解釈 — 多世界・ボーム力学・客観的収縮</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch15.html#sec:15-overview"><span class="toc-num">15.1</span><span>三つの出口の再確認</span></a></li>
+<li><a href="ch15.html#sec:15-everett"><span class="toc-num">15.2</span><span>多世界解釈</span></a></li>
+<li><a href="ch15.html#sec:15-bohm"><span class="toc-num">15.3</span><span>ボーム力学</span></a></li>
+<li><a href="ch15.html#sec:15-collapse"><span class="toc-num">15.4</span><span>客観的収縮理論</span></a></li>
+<li><a href="ch15.html#sec:15-comparison"><span class="toc-num">15.5</span><span>三者の比較</span></a></li>
+<li><a href="ch15.html#sec:15-summary"><span class="toc-num">15.6</span><span>まとめ</span></a></li>
+<li><a href="ch15.html#sec:15-reading"><span class="toc-num">15.7</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch16.html"><span class="toc-num">16</span><span>認識論的・関係論的な解釈と拡張されたウィグナーの友人</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch16.html#sec:16-overview"><span class="toc-num">16.1</span><span>もう一つの方向</span></a></li>
+<li><a href="ch16.html#sec:16-qbism"><span class="toc-num">16.2</span><span>QBism</span></a></li>
+<li><a href="ch16.html#sec:16-rqm"><span class="toc-num">16.3</span><span>関係的量子力学</span></a></li>
+<li><a href="ch16.html#sec:16-others"><span class="toc-num">16.4</span><span>その他の立場</span></a></li>
+<li><a href="ch16.html#sec:16-fr"><span class="toc-num">16.5</span><span>フラウヒガー–レナーの議論</span></a></li>
+<li><a href="ch16.html#sec:16-lf"><span class="toc-num">16.6</span><span>局所的友好性の定理</span></a></li>
+<li><a href="ch16.html#sec:16-status"><span class="toc-num">16.7</span><span>現在の論点</span></a></li>
+<li><a href="ch16.html#sec:16-summary"><span class="toc-num">16.8</span><span>まとめ</span></a></li>
+<li><a href="ch16.html#sec:16-reading"><span class="toc-num">16.9</span><span>文献案内</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="ch17.html"><span class="toc-num">17</span><span>総括 — 合意と論争の地図</span></a></div>
+<ul class="toc-sections">
+<li><a href="ch17.html#sec:17-story"><span class="toc-num">17.1</span><span>本書の道筋の再確認</span></a></li>
+<li><a href="ch17.html#sec:17-consensus"><span class="toc-num">17.2</span><span>合意されていること</span></a></li>
+<li><a href="ch17.html#sec:17-controversy"><span class="toc-num">17.3</span><span>論争が続いていること</span></a></li>
+<li><a href="ch17.html#sec:17-table"><span class="toc-num">17.4</span><span>解釈の比較表</span></a></li>
+<li><a href="ch17.html#sec:17-surveys"><span class="toc-num">17.5</span><span>物理学者は何を考えているか</span></a></li>
+<li><a href="ch17.html#sec:17-frontier"><span class="toc-num">17.6</span><span>実験の最前線</span></a></li>
+<li><a href="ch17.html#sec:17-explain"><span class="toc-num">17.7</span><span>量子力学を知らない人に説明する</span></a></li>
+<li><a href="ch17.html#sec:17-misconceptions"><span class="toc-num">17.8</span><span>よくある誤解の一覧</span></a></li>
+<li><a href="ch17.html#sec:17-next"><span class="toc-num">17.9</span><span>この先へ</span></a></li>
+<li><a href="ch17.html#sec:17-reading"><span class="toc-num">17.10</span><span>文献案内</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-part">
+<span class="toc-part-title">付録</span>
+<ul>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="appA.html"><span class="toc-num">A</span><span>数学の準備</span></a></div>
+<ul class="toc-sections">
+<li><a href="appA.html#sec:A-complex"><span class="toc-num">A.1</span><span>複素数</span></a></li>
+<li><a href="appA.html#sec:A-vector"><span class="toc-num">A.2</span><span>複素ベクトル空間と内積</span></a></li>
+<li><a href="appA.html#sec:A-operator"><span class="toc-num">A.3</span><span>線形演算子</span></a></li>
+<li><a href="appA.html#sec:A-trace"><span class="toc-num">A.4</span><span>トレース・テンソル積・部分トレース</span></a></li>
+<li><a href="appA.html#sec:A-probability"><span class="toc-num">A.5</span><span>確率</span></a></li>
+<li><a href="appA.html#sec:A-infinite"><span class="toc-num">A.6</span><span>無限次元の場合</span></a></li>
+<li><a href="appA.html#sec:A-pauli"><span class="toc-num">A.7</span><span>パウリ行列の公式集</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="appB.html"><span class="toc-num">B</span><span>記号表と用語集</span></a></div>
+<ul class="toc-sections">
+<li><a href="appB.html#sec:B-notation"><span class="toc-num">B.1</span><span>記号表</span></a></li>
+<li><a href="appB.html#sec:B-labels"><span class="toc-num">B.2</span><span>通し記号の一覧</span></a></li>
+<li><a href="appB.html#sec:B-glossary"><span class="toc-num">B.3</span><span>用語集</span></a></li>
+<li><a href="appB.html#sec:B-names"><span class="toc-num">B.4</span><span>人名の表記</span></a></li>
+</ul>
+</li>
+<li class="toc-chapter"><div class="toc-row"><button class="toc-toggle" aria-label="節の一覧を開閉" aria-expanded="false"></button><a href="appC.html"><span class="toc-num">C</span><span>文献案内</span></a></div>
+<ul class="toc-sections">
+<li><a href="appC.html#sec:C-howto"><span class="toc-num">C.1</span><span>読み進め方</span></a></li>
+<li><a href="appC.html#sec:C-textbooks"><span class="toc-num">C.2</span><span>教科書</span></a></li>
+<li><a href="appC.html#sec:C-reviews"><span class="toc-num">C.3</span><span>総説と講義ノート</span></a></li>
+<li><a href="appC.html#sec:C-originals"><span class="toc-num">C.4</span><span>原論文</span></a></li>
+<li><a href="appC.html#sec:C-bibliography"><span class="toc-num">C.5</span><span>全章の文献リスト</span></a></li>
+</ul>
+</li>
+</ul></li>
+<li class="toc-extra-group"><ul>
+<li class="toc-extra"><a href="references.html">参考文献</a></li>
+<li class="toc-extra"><a href="terms.html">定義・定理の索引</a></li>
+</ul></li></ul>
+</nav>
+<div class="sidebar-backdrop"></div>
+<div class="main-wrap has-pagetoc">
+<main class="content">
+<article class="chapter" id="ch:00">
+<header class="chapter-head">
+<p class="chapter-num">序章</p>
+<h1>本書の問いと地図</h1>
+</header>
+<div class="box box-roadmap">
+<div class="box-title">
+この章の位置づけ
+</div>
+<p><strong>ここまでに学んだこと</strong>：本書の読者は、古典力学（ニュートン力学と解析力学）、電磁気学・線形代数・確率の初歩を学んでいるが、量子力学はまだ学んでいない。</p>
+<p><strong>浮上した問題</strong>：量子力学は、物理学のなかで最もよく確かめられた理論の一つである。それにもかかわらず、物理学者のあいだには「この理論は世界について何を述べているのか」について合意がない。予言の計算方法には誰も異論がないのに、なぜそのようなことが起こるのか。</p>
+<p><strong>この章で行うこと</strong>：本書が扱う問題を、量子力学の知識なしで読める形で述べる。理論を「形式」「操作的な予言」「解釈」の三つの層に分け、どこに合意があり、どこに論争があるかを示す。そのうえで、到達目標、全体の構成（地図）、読むための約束事を説明する。</p>
+<p><strong>結論の先取り</strong>：古典力学では、理論の数学的な対象がそのまま「世界にあるもの」と読めたので、解釈が独立した問題にならなかった。量子力学では、数学的な対象が直接与えるのは測定結果の確率だけであり、その対象が何を表すのかは形式からは決まらない。本書は、この隙間がどこにあり、どのような論証や実験によって狭められてきたかを、順を追って調べる。</p>
+</div>
+<h2 id="sec:00-question"><span class="secnum">0.1</span>本書の問い</h2>
+<p>本節では、本書全体を貫く問いを述べる。量子力学の状況を古典力学の状況と比べると、「解釈問題」が何についての問題なのかが見えてくる。</p>
+<h3 id="sec:ch00-auto-1"><span class="secnum">0.1.1</span>予言には合意がある</h3>
+<p>量子力学は 1920 年代の半ばに定式化され、原子、化学結合、固体、原子核、素粒子を説明する共通の言語として使われてきた。半導体素子やレーザーの設計も、量子力学の計算に基づいている。量子力学の基本的な規則に反する実験結果は、現在まで確立していない。</p>
+<p>ここで「予言」とは何かを、はっきりさせておく。量子力学が与えるのは、ある実験を行ったときに<strong>どの結果がどの確率で得られるか</strong>である（確率が 1 になる場合、すなわち結果を確実に言い当てられる場合も含む）。同じ手順で用意した原子を同じ装置に何度も通すと、ある結果が出る割合が理論の確率と一致する（「用意する」ことと「装置に通して結果を得る」ことを、本書では<strong>準備</strong>と<strong>測定</strong>と呼ぶ。正確な意味は第<a class="ref" href="ch01.html#sec:01-operational" title="準備と測定という言葉">1.1</a>節で与える）。この意味での予言を計算する手順には、物理学者のあいだに意見の違いはない。</p>
+<h3 id="sec:ch00-auto-2"><span class="secnum">0.1.2</span>「何を述べているか」には合意がない</h3>
+<p>ところが、「量子力学は世界がどうなっていると述べているのか」と問うと、答えは一つにまとまらない。たとえば次のような問いがある。</p>
+<ul>
+<li>測定を行う前から、粒子は測定される量の値を持っていたのか。それとも値は測定のときに初めて定まるのか。</li>
+<li>量子力学の確率は、私たちが何かを知らないことの表れなのか。それとも自然そのものに含まれる偶然なのか。</li>
+<li>量子力学で系の状態を表す数学的な対象（第<a class="ref" href="ch03.html#ch:03" title="量子状態と測定の規則 — 量子ビット">3</a>章で導入する<strong>状態ベクトル</strong>）は、系そのものの物理的な性質を表すのか。それとも系についての私たちの知識を表すのか。</li>
+<li>量子力学の規則には「測定」という言葉が出てくる。では測定とは何か。測定装置も原子でできているのに、なぜ特別に扱われるのか。</li>
+</ul>
+<p>これらの問いへの答え方の違いを、<strong>量子力学の解釈</strong>（interpretation of quantum mechanics）の違いという（「解釈」という語の正確な意味は次節で定める）。解釈には多くの種類があり、それぞれに専門家の支持者がいる。2025 年に科学誌 Nature が量子力学の研究論文の著者らに行った調査では、1,101 人の回答のうち、最も支持を集めた立場（いわゆるコペンハーゲン解釈。第<a class="ref" href="ch14.html#ch:14" title="コペンハーゲン解釈">14</a>章）でも約 36% だった<span class="cite-group">[<a class="cite" href="references.html#ref-gibney2025" title="E. Gibney (2025) Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows">Gibney 2025</a>]</span>。この種の調査は回答者の選び方に左右されるので数字は一般化できないが、見解が大きく分かれていることは読み取れる。</p>
+<h3 id="sec:ch00-auto-3"><span class="secnum">0.1.3</span>古典力学では、なぜ解釈が問題にならなかったのか</h3>
+<p>古典力学にも、数学的な規則（運動方程式）と、それを使って計算した予言（球が何秒後にどこにあるか）がある。しかし「古典力学の解釈問題」という言葉は、物理学の教科書には出てこない。なぜだろうか。</p>
+<p>理由は、古典力学の数学的な対象が、そのまま「世界にあるもの」と読めたことにある。1 個の質点の運動を記述するとき、私たちは時刻 <span class="math inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi></mrow><annotation encoding="application/x-tex">t</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6151em;"></span><span class="mord mathnormal">t</span></span></span></span></span> における位置と運動量の組を使う。この組は「質点がいまこの位置にあり、この運動量で動いている」という、世界についての主張として素直に読める。測定は、その位置や運動量の値を読み取る操作にすぎない。状態を正確に知らないときには確率分布を使うが（統計力学）、それも「本当の位置と運動量はどこかに決まっていて、私たちがそれを知らない」と読めば済む。理論が何を述べているかと、理論の数学が何であるかとのあいだに、隙間がない。</p>
+<p>古典力学の歴史にも論争はあった（離れた物体の間に瞬時に働くニュートンの重力をどう理解するか、など）。しかしそれは、理論が描く世界の性質についての論争であり、「理論の数学的な対象が世界の何を表しているのか」「測定とは何か」が分からない、という種類の問題ではなかった。</p>
+<p>量子力学では、この隙間が開いている。量子力学の数学的な対象（状態ベクトル）から直接計算できるのは、測定結果の確率である。その対象が測定とは無関係に世界のあり方を表しているのかどうかは、確率を計算する規則だけからは決まらない。素朴な読み方は二つ考えられるが、どちらもそのままでは通らない。第一は、古典統計力学と同じく「確率は、本当の値を私たちが知らないことの表れだ」と読むことである。この読み方は、第<a class="ref" href="ch02.html#ch:02" title="素朴な古典的説明が行き詰まる実験">2</a>章の実験で最初の困難にぶつかり、第III部の定理によって強い制限を受ける。第二は、状態ベクトルそのものを「世界にあるもの」と読むことである。この読み方では、測定のときに何が起きるのかが説明できなくなる（第IV部）。したがって、規則に合意していても、その規則が世界について何を述べているかは、別に考えなければならない。これが本書の扱う<strong>解釈問題</strong>である。</p>
+<p>本書の問いを一文で書けば、次のようになる。<strong>量子力学の予言については、すべての物理学者が合意している。それなのに、なぜ「解釈」が問題になり、百年たっても合意がないのか。</strong></p>
+<h2 id="sec:00-three-layers"><span class="secnum">0.2</span>三つの層</h2>
+<p>前節では、量子力学の「予言」と「何を述べているか」を区別した。本節では、この区別を細かくし、理論を三つの層に分ける。どこに合意があり、どこに論争があるかを見分けることが、本書を読むうえでの基本的な道具になる。</p>
+<h3 id="sec:ch00-auto-4"><span class="secnum">0.2.1</span>形式・操作的な予言・解釈</h3>
+<p>第一の層は<strong>形式</strong>（formalism）である。形式とは、系の状態、物理量、時間発展、測定を数学的にどう表し、どう計算するかを定めた規則の集まりである。古典力学なら、相空間の点や正準方程式がこれにあたる。量子力学の形式は第<a class="ref" href="ch03.html#ch:03" title="量子状態と測定の規則 — 量子ビット">3</a>章から第<a class="ref" href="ch06.html#ch:06" title="複合系とエンタングルメント">6</a>章で導入する。</p>
+<p>第二の層は<strong>操作的な予言</strong>（operational predictions）である。これは、形式を使って計算した「この手順で準備し、この装置で測定すると、この結果がこの確率で出る」という主張である。操作的な予言は、実験室での手続き（準備と測定）だけを使って述べられるので、実験で直接確かめられる。</p>
+<p>第三の層は<strong>解釈</strong>（interpretation）である。本書では、<strong>解釈</strong>とは、理論の予言は同じまま、その形式が世界について何を述べているかについての主張を指す。予言を変えずに形式に何かを付け加える場合も、解釈に含める。たとえば「測定の前にも粒子は値を持っていた」「状態ベクトルは物理的な実在を表す」「状態ベクトルは観測者の知識を表す」などは、どれも解釈の層に属する主張である。</p>
+<figure class="figure" id="fig:00-layers">
+<div class="figure-body" style="--w:85%"><img src="figures/fig-00-layers.svg" alt="図 0.1" width="392" height="228" loading="lazy" decoding="async"></div>
+<figcaption>
+<span class="caption-label">図 0.1</span>量子力学の三つの層。形式から計算すると操作的な予言が得られ、予言は実験と照合できる。形式の計算方法と予言には合意がある。しかし、形式が世界について何を述べているかは、形式と予言だけからは決まらない。論争は第三の層にあるが、第三の層にも立場を問わず共有されている理解がある。
+</figcaption>
+</figure>
+<p>図<a class="ref" href="#fig:00-layers">0.1</a>から読み取ってほしいのは、上向きの矢印の性質の違いである。形式から予言へは、計算によって一意に進める。ところが形式と予言から解釈へは、一意には進めない。互いに両立しない複数の解釈がありうる。たとえば、図の例の「この出口に 50% の原子が来る」という予言は、「各原子はどちらの出口に行くかを装置に入る前から決めていて、二種類の原子が半数ずつ混ざっている」という主張とも、「どちらの出口に行くかは装置を通るときに初めて決まる」という主張とも合う。この二つが本当にあらゆる実験で同じ予言を与え続けられるのかは、それ自体が調べるべき問題であり、第III部の主題になる。</p>
+<h3 id="sec:ch00-auto-5"><span class="secnum">0.2.2</span>合意と論争の範囲</h3>
+<p>第一・第二の層には合意がある、と述べた。正確には三つの注意が要る。</p>
+<p>一つ目の注意として、「解釈」と並べて論じられるもののなかには、予言そのものが標準的な量子力学と異なるものがある。客観的収縮理論（第<a class="ref" href="ch15.html#ch:15" title="実在論的な解釈 — 多世界・ボーム力学・客観的収縮">15</a>章）は、時間発展の規則に新しい項を加え、ある種の実験で異なる予言をする<span class="cite-group">[<a class="cite" href="references.html#ref-ghirardi1986" title="G. C. Ghirardi, A. Rimini, T. Weber (1986) Unified dynamics for microscopic and macroscopic systems">Ghirardi, Rimini &amp; Weber 1986</a>; <a class="cite" href="references.html#ref-bassi2013" title="A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht (2013) Models of wave-function collapse, underlying theories, and experimental tests">Bassi et al. 2013</a>]</span>。上の定義に従えば、これは解釈ではなく<strong>別の理論</strong>である。一方、ボーム力学（第<a class="ref" href="ch15.html#ch:15" title="実在論的な解釈 — 多世界・ボーム力学・客観的収縮">15</a>章）は形式に変数を付け加えるが、標準的な量子力学と同じ予言をするように作られているので、上の定義では解釈に入る。慣習では客観的収縮理論も「解釈」の一覧に入れて比べることが多く、本書も第V部で並べて扱うが、解釈と別の理論の区別は第<a class="ref" href="ch15.html#ch:15" title="実在論的な解釈 — 多世界・ボーム力学・客観的収縮">15</a>章で改めて行う。合意があるのは、正確には「標準的な量子力学の形式」と「それが与える予言」である。</p>
+<p>二つ目の注意として、形式についての合意とは、予言の<strong>計算方法</strong>についての合意であり、形式の各規則をどう位置づけるかについての合意ではない。たとえば、量子力学の基本的な規則（本書ではこれを<strong>要請</strong>と呼び、第<a class="ref" href="ch03.html#ch:03" title="量子状態と測定の規則 — 量子ビット">3</a>章から第<a class="ref" href="ch06.html#ch:06" title="複合系とエンタングルメント">6</a>章で 5 つ導入する）のなかには、測定の直後の状態を定める規則がある。この規則が自然法則の一つなのか、計算の便法なのかは、解釈によって答えが違う。この問いは第三の層に属する。</p>
+<p>三つ目の注意として、第三の層のすべてに論争があるわけではない。立場を問わず共有されている理解もある（例は下の疑問ボックスのベルの定理）。論争があるのは第三の層の一部である。この区別は第<a class="ref" href="#sec:00-howto" title="読み方と約束事">0.5</a>節で主張の地位として整理する。</p>
+<div class="box box-question">
+<div class="box-title">
+素朴な疑問：解釈の違いは、結局は好みの問題ではないのか
+</div>
+<p>同じ予言を与えるなら、どの解釈を選んでも実験結果は変わらない。それなら解釈の違いは物理学の問題ではなく、哲学か好みの問題ではないのか。読者がこう考えるのは自然である。この疑問には、二つの面から答えられる。</p>
+<p>第一に、解釈をめぐる問いは、これまでに何度も新しい物理学を生んできた。その代表例がベルの定理（第<a class="ref" href="ch07.html#ch:07" title="EPR の議論とベルの定理">7</a>章）である。1935 年にアインシュタイン（A. Einstein）、ポドルスキー（B. Podolsky）、ローゼン（N. Rosen）は、量子力学の記述は不完全ではないかという問いを提出した<span class="cite-group">[<a class="cite" href="references.html#ref-epr1935" title="A. Einstein, B. Podolsky, N. Rosen (1935) Can quantum-mechanical description of physical reality be considered complete?">Einstein, Podolsky &amp; Rosen 1935</a>]</span>。この問いは長いあいだ、哲学的な問題と見なされていた。ところが 1964 年にベル（J. S. Bell）は、ある種の「古典的な説明」が成り立つなら、離れた二つの粒子の測定結果の相関（一方の結果ともう一方の結果の統計的な関係。第<a class="ref" href="ch01.html#sec:01-composite" title="複合系と相関">1.5</a>節で定義する）が満たさなければならない不等式を導いた<span class="cite-group">[<a class="cite" href="references.html#ref-bell1964" title="J. S. Bell (1964) On the Einstein Podolsky Rosen paradox">Bell 1964</a>]</span>。ここで言う古典的な説明とは、おおまかに言えば、各測定の結果が、その場所の装置の設定と、粒子があらかじめ持っている何らかの性質だけで決まる、という型の説明である（正確な内容は第<a class="ref" href="ch07.html#ch:07" title="EPR の議論とベルの定理">7</a>章で述べる）。その後の実験で測った相関は、この不等式を満たさなかった（これを「不等式が破れた」という）。したがって、この型の古典的な説明は実験事実と両立しない。この理解は立場を問わず共有されている。2022 年のノーベル物理学賞は、この実験に関わったアスペ（A. Aspect）、クラウザー（J. F. Clauser）、ツァイリンガー（A. Zeilinger）に贈られた<span class="cite-group">[<a class="cite" href="references.html#ref-nobel2022" title="The Nobel Foundation (2022) The Nobel Prize in Physics 2022: Alain Aspect, John F. Clauser, Anton Zeilinger">Nobel Prize 2022</a>]</span>。</p>
+<p>また、測定の過程を量子力学で記述しようとする試みは、客観的収縮理論のような予言の異なる理論を生み、その検証が続いている<span class="cite-group">[<a class="cite" href="references.html#ref-ghirardi1986" title="G. C. Ghirardi, A. Rimini, T. Weber (1986) Unified dynamics for microscopic and macroscopic systems">Ghirardi, Rimini &amp; Weber 1986</a>; <a class="cite" href="references.html#ref-bassi2013" title="A. Bassi, K. Lochan, S. Satin, T. P. Singh, H. Ulbricht (2013) Models of wave-function collapse, underlying theories, and experimental tests">Bassi et al. 2013</a>]</span>。さらに、「離れた二つの粒子の相関を使って、光より速く信号を送れるか」（送れない。第<a class="ref" href="ch06.html#ch:06" title="複合系とエンタングルメント">6</a>章）、「未知の状態にある系と同じ状態の系を、もう一つ作れるか」（作れない。第<a class="ref" href="ch10.html#ch:10" title="情報理論から見た量子力学">10</a>章）といった基礎的な問い<span class="cite-group">[<a class="cite" href="references.html#ref-wootters1982" title="W. K. Wootters, W. H. Zurek (1982) A single quantum cannot be cloned">Wootters &amp; Zurek 1982</a>]</span>は、量子情報科学という応用の分野の出発点の一つになった。</p>
+<p>第二に、実験で区別できない解釈どうしの違いも、物理学にとって無関係ではない。解釈は「理論がどこまで適用できるか」についての見方を含むからである。たとえば、測定装置や観測者自身を量子力学で記述してよいのか、宇宙全体に量子力学を適用したとき、その状態は何を表すのか、という問いには、解釈を選ばなければ答えられない。前者は第<a class="ref" href="ch11.html#ch:11" title="測定過程の量子力学 — 測定理論とハイゼンベルク切断">11</a>章と第<a class="ref" href="ch12.html#ch:12" title="観測問題">12</a>章で具体的に扱う。</p>
+<p>ただし、予言が完全に同じ解釈のあいだでは、選択の基準は、説明の明快さ、仮定の少なさ、他の理論との整合性など、実験以外のものにならざるをえない。本書では、どの違いが実験に結びつき、どれが結びつかないのかを、そのつど区別する。</p>
+</div>
+<h2 id="sec:00-goals"><span class="secnum">0.3</span>到達目標</h2>
+<p>本節では、本書を読み終えたときに読者ができるようになっているべきことを示す。</p>
+<p>本書の到達目標は、次の 7 つの問いに、<strong>量子力学を知らない人にも明快に説明できるように</strong>なることである。</p>
+<ol type="1">
+<li>観測問題とは何か。</li>
+<li>量子情報は、古典的な情報と何が違うのか。</li>
+<li>量子力学に特有の構造は何か。</li>
+<li>測定（観測とも呼ばれる）とは何か。</li>
+<li>物理量とは何か。</li>
+<li>コペンハーゲン解釈とは何か。</li>
+<li>ハイゼンベルク切断とは何か。</li>
+</ol>
+<p>ここに出てくる言葉の多くは、本書で初めて使うときに定義する。いまは問いの形だけを覚えておいてほしい。</p>
+<p>7 つの問いは独立ではない。たとえば、問い 5（物理量とは何か）に答えるには、問い 4（測定とは何か）についての見方が必要になる。問い 1（観測問題）は、問い 4 と、量子力学の時間発展の規則の両方にかかわる。問い 6 は問い 1 への応答のうち歴史的に最も影響力のあった考え方であり、問い 7 はその中心にある道具である。本書は、章が進むたびに答えを少しずつ更新していく。関係する章の末尾のまとめに「到達目標への現時点の答え」を書き、第<a class="ref" href="ch17.html#ch:17" title="総括 — 合意と論争の地図">17</a>章でそれらを集めて完成させる。</p>
+<p>これに加えて、本書は、研究者のあいだで広く共有されている理解、議論に参加するために最低限押さえるべき概念、論争のある論点とそれぞれの立場の問題意識を整理して伝える。本書は特定の解釈を推すことを目的にしない。読者に求めるのは、どれか一つの解釈を信じることではなく、それぞれの解釈がどの前提を捨て、その代わりに何を受け入れているのかを説明できるようになることである。</p>
+<h2 id="sec:00-map"><span class="secnum">0.4</span>本書の地図</h2>
+<p>本節では、到達目標にどのような順序で近づくのかを示す。本書は序章と 17 の章、3 つの付録からなり、本文は 5 つの部に分かれる。全体の流れを図<a class="ref" href="#fig:00-map">0.2</a>に示す。</p>
+<figure class="figure" id="fig:00-map">
+<div class="figure-body" style="--w:95%"><img src="figures/fig-00-map.svg" alt="図 0.2" width="377" height="524" loading="lazy" decoding="async"></div>
+<figcaption>
+<span class="caption-label">図 0.2</span>本書の地図。矢印は、ある章が前の章の内容を前提にしていることを示す。第III部と第IV部はどちらも第<a class="ref" href="ch06.html#ch:06" title="複合系とエンタングルメント">6</a>章までの内容に基づいており、互いにほぼ独立に読める。各章の右上の丸数字は、その章が主に答える到達目標（前節の 1〜7）である。
+</figcaption>
+</figure>
+<h3 id="sec:ch00-auto-6"><span class="secnum">0.4.1</span>第I部 古典的世界観</h3>
+<p>量子力学が古典力学とどこで違うのかを正確に言うには、まず古典力学が何を前提にしているかを言葉にしておかなければならない。第<a class="ref" href="ch01.html#ch:01" title="古典力学における状態・物理量・測定・確率">1</a>章では、読者が知っている古典力学を、「状態」「物理量」「測定」「確率」「複合系」という言葉で捉え直し、その背後にある世界観を 5 つの特徴として書き出す。おおまかに言えば、値の確定性（C1：物理量はいつも決まった値を持つ）、測定の非侵襲性（C2：測定は値を読むだけで、系を乱さずに済ませられる）、確率＝無知（C3：確率は知らないことの表れ）、分離可能性（C4：全体の純粋状態は部分の純粋状態の組）、局所性（C5：影響は光速以下でしか伝わらない）である。正確な内容は第<a class="ref" href="ch01.html#sec:01-summary-table" title="古典的世界観の 5 つの特徴">1.7</a>節で述べる。以後のすべての章で、「C1〜C5 のうちどれが、どの意味で成り立たなくなるのか」を追跡する。C1〜C5 は、量子力学を古典的な世界観と比べるための基準（本書の対照軸）である。</p>
+<h3 id="sec:ch00-auto-7"><span class="secnum">0.4.2</span>第II部 量子力学の形式</h3>
+<p>第<a class="ref" href="ch02.html#ch:02" title="素朴な古典的説明が行き詰まる実験">2</a>章では、数式をほとんど使わずに、古典的な描像に基づく素朴な説明では説明できない実験を紹介する。原子のビームが磁場で 2 本に分かれる実験（シュテルン–ゲルラッハ実験）、光子を 1 個ずつ送る干渉計の実験、電子や大きな分子が 1 個ずつ到着して縞模様を作る実験である。続く第<a class="ref" href="ch03.html#ch:03" title="量子状態と測定の規則 — 量子ビット">3</a>章から第<a class="ref" href="ch06.html#ch:06" title="複合系とエンタングルメント">6</a>章で、これらを説明する最小限の枠組みとして量子力学の形式を導入する。題材には主に、結果が 2 通りしかない最も簡単な系（量子ビット）を使う。</p>
+<p>第II部と続く第III部では、測定装置を「測定の種類を指定すると結果を一つ出力する箱」として扱い、その中で何が起きているかは問わない。これは量子力学の標準的な使い方であり、計算には何の不都合もない。しかし、どこまでを量子力学で記述し、どこからを箱として扱うのかという境界は、後で中心的な問題になる。そこで、箱として扱っている箇所ではそのことを明記する。</p>
+<h3 id="sec:ch00-auto-8"><span class="secnum">0.4.3</span>第III部 古典的な説明の限界</h3>
+<p>量子力学の形式を学ぶと、読者はほぼ必ず「測定の前から値は決まっていて、量子力学はその統計を記述しているだけではないか」と考える。第III部（第<a class="ref" href="ch07.html#ch:07" title="EPR の議論とベルの定理">7</a>章から第<a class="ref" href="ch10.html#ch:10" title="情報理論から見た量子力学">10</a>章）は、この問いに正面から答える。扱うのは、ベルの定理、コッヘン–シュペッカーの定理、PBR 定理（三人の著者の頭文字による名前）という、ある種の「古典的な説明」が量子力学の予言を再現できないことを示す定理である。このような定理を<strong>不可能性定理</strong>（no-go theorem）という。続く第<a class="ref" href="ch10.html#ch:10" title="情報理論から見た量子力学">10</a>章では、情報理論の視点から、量子力学に特有の構造が何かを整理する。</p>
+<h3 id="sec:ch00-auto-9"><span class="secnum">0.4.4</span>第IV部 測定とは何か — 測定装置という箱を開ける</h3>
+<p>測定装置も原子でできている。そうであれば、測定装置も量子力学で記述できるはずである。第IV部（第<a class="ref" href="ch11.html#ch:11" title="測定過程の量子力学 — 測定理論とハイゼンベルク切断">11</a>章から第<a class="ref" href="ch13.html#ch:13" title="デコヒーレンス">13</a>章）では、第II部と第III部で閉じたままにしておいた箱を開ける。第<a class="ref" href="ch11.html#ch:11" title="測定過程の量子力学 — 測定理論とハイゼンベルク切断">11</a>章では、測定装置を量子力学で記述し、結果の確率を得るにはどこかで線を引かなければならないことを示す。線の内側は状態ベクトルで記述する部分、外側は結果を出力するもの（測定装置や観測者）として扱う部分である。この境界を<strong>ハイゼンベルク切断</strong>という。第<a class="ref" href="ch12.html#ch:12" title="観測問題">12</a>章では、この状況を三つの主張の衝突として定式化する。「状態ベクトルによる記述は完全である」（M1）、「状態ベクトルは測定のときも含めて常に同じ時間発展の規則に従う」（M2）、「測定はただ一つの確定した結果をもたらす」（M3）の三つは、同時には成り立たない。これが<strong>観測問題</strong>である。第<a class="ref" href="ch13.html#ch:13" title="デコヒーレンス">13</a>章では、系が周囲の環境と相互作用することで干渉が見えなくなる現象（デコヒーレンス）が、観測問題の何を説明し、何を説明しないのかを明らかにする。</p>
+<h3 id="sec:ch00-auto-10"><span class="secnum">0.4.5</span>第V部 解釈</h3>
+<p>第V部（第<a class="ref" href="ch14.html#ch:14" title="コペンハーゲン解釈">14</a>章から第<a class="ref" href="ch17.html#ch:17" title="総括 — 合意と論争の地図">17</a>章）では、観測問題と不可能性定理に対して、代表的な立場がそれぞれ M1〜M3 のどれを捨て、その代わりに何を受け入れているのかを整理する。第<a class="ref" href="ch14.html#ch:14" title="コペンハーゲン解釈">14</a>章はコペンハーゲン解釈とハイゼンベルク切断を扱う。「コペンハーゲン解釈」という名前には単一の定義がなく、異なる複数の立場を指して使われてきた。そこで第<a class="ref" href="ch14.html#ch:14" title="コペンハーゲン解釈">14</a>章では、それらを区別したうえで、共通する核を本書での定義とする。第<a class="ref" href="ch15.html#ch:15" title="実在論的な解釈 — 多世界・ボーム力学・客観的収縮">15</a>章は多世界解釈・ボーム力学・客観的収縮理論を、第<a class="ref" href="ch16.html#ch:16" title="認識論的・関係論的な解釈と拡張されたウィグナーの友人">16</a>章は QBism・関係的量子力学と、ウィグナーの友人の思考実験を拡張した近年の議論を扱う。最後の第<a class="ref" href="ch17.html#ch:17" title="総括 — 合意と論争の地図">17</a>章では、合意されていることと論争中のことを一枚の地図にまとめ、7 つの到達目標への答えを、量子力学を知らない人への説明として完成させる。</p>
+<h3 id="sec:ch00-auto-11"><span class="secnum">0.4.6</span>なぜこの順序なのか</h3>
+<p>この構成には二つの意図がある。一つ目は、不可能性定理（第III部）を観測問題（第IV部）より前に置いたことである。「本当は値が決まっているのではないか」という疑問に先に答えておかないと、観測問題を考えているあいだもその考えが残り続ける。また、観測問題への応答の一つに、<strong>隠れた変数</strong>（状態ベクトルには含まれないが、測定結果を決めていると仮定される変数。第<a class="ref" href="ch07.html#ch:07" title="EPR の議論とベルの定理">7</a>章で定義する）を付け加える立場がある。この立場がどのような代償を伴うかを先に知っておくと、第V部での比較がはっきりする。</p>
+<p>二つ目は、第II部と第III部で測定装置を箱として扱い、第IV部で初めて箱を開けることである。箱として扱う部分と状態ベクトルで記述する部分の境界こそがハイゼンベルク切断であり、先に箱の扱いに慣れておくことで、その境界をどこに置けるのかという第IV部の問いが自然に立ち上がる。</p>
+<h2 id="sec:00-howto"><span class="secnum">0.5</span>読み方と約束事</h2>
+<p>最後に、前提知識と、本書全体で守る約束事を述べる。</p>
+<h3 id="sec:ch00-auto-12"><span class="secnum">0.5.1</span>前提知識</h3>
+<p>本書は、ニュートン力学、解析力学（正準方程式、相空間、ポアソン括弧）、電磁気学の初歩、線形代数の初歩（行列、固有値、対角化）、微積分、確率の初歩（期待値、条件付き確率）、高校数学の範囲の複素数を仮定する。量子力学の知識は仮定しない。必要な数学（複素ベクトル、内積、テンソル積など）は、本文で必要になった時点で定義する。同じ内容を付録<a class="ref" href="appA.html#ch:A" title="数学の準備">A</a>にまとめてあるが、本文は付録を見なくても読めるように書いてある。記号と用語の一覧は付録<a class="ref" href="appB.html#ch:B" title="記号表と用語集">B</a>にある。</p>
+<h3 id="sec:ch00-auto-13"><span class="secnum">0.5.2</span>用語の約束：「測定」と「観測」</h3>
+<p>量子力学の文献では、「測定」（measurement）と「観測」（observation）がほぼ同じ意味で使われている。本書では、<strong>「測定」を基本の用語とする</strong>。系に装置を作用させて結果を得る操作は、つねに「測定する」と書く。「観測」という言葉は、すでに定着した二つの言い方、<strong>観測問題</strong>（measurement problem）と<strong>観測者</strong>（observer）に限って使う。観測問題の英語が measurement problem であることからも分かるように、ここでの「観測」は「測定」と同じ意味である。測定される量のことも、「観測量」とは言わずに「物理量」と言う。</p>
+<p>この約束には実質的な意味もある。「観測」という言葉は人間が見ることを連想させるが、本書の「測定」は人間の意識の関与を前提にしない。測定に何が必要なのかは、それ自体が本書の問い（到達目標 4）だからである。</p>
+<h3 id="sec:ch00-auto-14"><span class="secnum">0.5.3</span>ボックスの種類</h3>
+<p>本文には次の種類の囲み（ボックス）が現れる。<strong>この章の位置づけ</strong>（各章の冒頭。前章までの到達点、生じた問題、この章で行うこと、結論）、<strong>定義</strong>・<strong>要請</strong>（量子力学の基本的な規則）・<strong>定理</strong>・<strong>証明</strong>・<strong>例</strong>、<strong>要点</strong>（その章で最も大事な主張。1 章に 1〜3 個）、<strong>素朴な疑問</strong>（読者が抱きそうな疑問と答え）、<strong>注意</strong>（誤解しやすい点や補足）、<strong>コラム</strong>（歴史や発展的な話題。読み飛ばしてよい）、<strong>この章のまとめ</strong>（各章の末尾）である。</p>
+<h3 id="sec:ch00-auto-15"><span class="secnum">0.5.4</span>主張の地位の区別</h3>
+<p>量子力学の基礎をめぐる議論では、種類の違う主張が混ざりやすい。本書では次の 4 種類を区別して書く。</p>
+<ul>
+<li><strong>(a) 実験事実</strong>：実験で確かめられたこと。例：「この装置に通した銀原子のビームは 2 本に分かれる」。</li>
+<li><strong>(b) 量子力学の形式</strong>：量子力学の規則から数学的に証明できること。例：「この状態でこの測定をすると、結果が <span class="math inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">+1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">+</span><span class="mord">1</span></span></span></span></span> になる確率は 1/2 である」。</li>
+<li><strong>(c) 研究者のあいだで広く合意されている理解</strong>：形式や実験そのものではないが、立場を問わずほぼ共有されている理解。例：「ベルの不等式の破れは、ある種の古典的な説明を排除する」。</li>
+<li><strong>(d) 論争のある解釈</strong>：研究者のあいだで意見が分かれている主張。例：「測定の前にも粒子は値を持っていた」。</li>
+</ul>
+<p>三つの層との対応は次のとおりである。(b) は第一の層（形式）と、そこから計算される第二の層（予言）の主張である。(a) は、第二の層の予言と照合される実験の結果である。(c) と (d) はどちらも第三の層（形式が世界について何を述べているか）に関する主張であり、第三の層のなかに、共有されている部分 (c) と、意見が分かれる部分 (d) がある。特に (c) と (d) は混同されやすい。本書では、(d) に属する主張を述べるときには、それがどの立場の主張であり、どの立場がどう反論しているかを併せて書く。</p>
+<h3 id="sec:ch00-auto-16"><span class="secnum">0.5.5</span>図と HTML 版について</h3>
+<p>本書には PDF（印刷）版と HTML 版がある。HTML 版の一部の図は、読者が操作できる図（<strong>インタラクティブ図</strong>）になっている。たとえば第<a class="ref" href="ch02.html#ch:02" title="素朴な古典的説明が行き詰まる実験">2</a>章の図では、装置の向きや出口の扱いを選んで原子を 1 個ずつ流し、結果の数を数えられる。スライダーで角度や位相などの条件を連続的に変えられる図もある。PDF 版では、同じ場所に静止図が入る。本文の説明は静止図だけで完結するように書いてあり、インタラクティブ図は理解を深める補助である。</p>
+<h3 id="sec:ch00-auto-17"><span class="secnum">0.5.6</span>付属の検算スクリプトと図の生成スクリプト</h3>
+<p>本書には、本文の数値を確かめるための Python のプログラム（<strong>付属の検算スクリプト</strong>）と、図を描くためのプログラム（図の生成スクリプト）が付属している。検算スクリプトは章ごとのファイル（<code>checks/ch02_experiments.py</code> のような名前）で、その章の確率の値、恒等式、数値計算の結果を確かめる。すべての確認が通ると、最後に「ch02: all checks passed」のように表示して終わる（章によってはファイルが複数ある）。図の生成スクリプトは <code>figures/src/</code> にあり、本文の図はすべてそこから作られている。どちらも本書のリポジトリ（<a href="https://github.com/k-tamuraphys/physics-book" class="uri">https://github.com/k-tamuraphys/physics-book</a>）の <code>quantum-interpretation/</code> ディレクトリの中にある（検算スクリプトは、その下の <code>checks/</code> ディレクトリ）。Python 3 と numpy、scipy、matplotlib があれば読者自身が実行でき、たとえば第<a class="ref" href="ch02.html#ch:02" title="素朴な古典的説明が行き詰まる実験">2</a>章の検算スクリプトは、<code>checks/</code> を含むディレクトリで <code>python3 checks/ch02_experiments.py</code> と入力すれば実行される。条件を変えて試すこともできる（図の生成スクリプトで図中の日本語を正しく表示するには、日本語のフォントも必要になる）。本文で「付属の検算スクリプト」と書いたときはこれを指す。手で追える計算は、本文に途中式を示してある。</p>
+<h3 id="sec:ch00-auto-18"><span class="secnum">0.5.7</span>文献と引用</h3>
+<p>歴史的な事実、実験の数値、他の研究者の主張には、<span class="cite-group">[<a class="cite" href="references.html#ref-bell1964" title="J. S. Bell (1964) On the Einstein Podolsky Rosen paradox">Bell 1964</a>]</span>のような形で出典を示す。各章の最後には「文献案内」の節を置き、その章の内容をさらに学ぶための標準的な文献を紹介する。</p>
+<div class="box box-summary">
+<div class="box-title">
+この章のまとめ
+</div>
+<ul>
+<li>量子力学は、どの測定でどの結果がどの確率で出るかを予言する。この予言の計算方法には合意がある。しかし、理論が世界について何を述べているかには合意がない。</li>
+<li>古典力学では、理論の数学的な対象（位置と運動量）がそのまま世界にあるものと読めたので、解釈が独立した問題にならなかった。量子力学では、数学的な対象が直接与えるのは確率だけであり、その対象が何を表すかは形式からは決まらない。</li>
+<li>量子力学を形式・操作的な予言・解釈の三つの層に分けると、合意があるのは前の二つであり、論争があるのは三つ目の層の一部である。本書で解釈とは、予言を変えずに、形式が世界について何を述べているかについての主張を指す（予言の異なる理論との区別は第<a class="ref" href="ch15.html#ch:15" title="実在論的な解釈 — 多世界・ボーム力学・客観的収縮">15</a>章）。解釈の違いは、新しい理論、実験、応用を生んできた。</li>
+<li>本書は 7 つの到達目標を掲げ、古典的世界観（第I部）、量子力学の形式（第II部）、古典的な説明の限界（第III部）、測定とは何か（第IV部）、解釈（第V部）の順に進む。</li>
+<li>本書では「測定」を基本の用語とし、「観測」は観測問題・観測者に限る。主張は、実験事実・形式・合意・論争の 4 種類に区別して書く。本文の数値は付属の検算スクリプトで確かめられる。</li>
+</ul>
+</div>
+<h3 id="sec:ch00-auto-19"><span class="secnum">0.5.8</span>次章への接続</h3>
+<p>量子力学が古典力学とどこで違うのかを言うためには、比べる相手である古典力学の前提を、まず言葉にしておく必要がある。次の第<a class="ref" href="ch01.html#ch:01" title="古典力学における状態・物理量・測定・確率">1</a>章では、読者がすでに知っている古典力学を、「準備」と「測定」という実験の言葉で捉え直すところから始める。</p>
+<h2 id="sec:00-reading"><span class="secnum">0.6</span>文献案内</h2>
+<ul>
+<li>量子力学の基礎と解釈を学部生向けに扱った日本語の本として、白井仁人・東克明・森田邦久・渡部鉄兵『量子という謎 — 量子力学の哲学入門』<span class="cite-group">[<a class="cite" href="references.html#ref-shirai2012" title="白井仁人・東克明・森田邦久・渡部鉄兵 (2012) 量子という謎 — 量子力学の哲学入門">白井ほか 2012</a>]</span>がある。観測問題、ベルの不等式、コッヘン–シュペッカーの定理、主要な解釈を、哲学の側から網羅的に紹介している。</li>
+<li>清水明『新版 量子論の基礎』<span class="cite-group">[<a class="cite" href="references.html#ref-shimizu2004" title="清水明 (2004) 新版 量子論の基礎 — その本質のやさしい理解のために">清水 2004</a>]</span>は、量子力学を要請から組み立てる教科書で、ベルの不等式までを扱う。本書の第II部と並行して読むのに向いている。</li>
+<li>物理学者の意識調査の結果と、その読み方の注意については、Nature の 2025 年の記事<span class="cite-group">[<a class="cite" href="references.html#ref-gibney2025" title="E. Gibney (2025) Physicists disagree wildly on what quantum mechanics says about reality, Nature survey shows">Gibney 2025</a>]</span>と、それ以前の小規模な調査<span class="cite-group">[<a class="cite" href="references.html#ref-schlosshauer2013" title="M. Schlosshauer, J. Kofler, A. Zeilinger (2013) A snapshot of foundational attitudes toward quantum mechanics">Schlosshauer, Kofler &amp; Zeilinger 2013</a>]</span>がある。</li>
+</ul>
+
+</article>
+<nav class="prevnext" aria-label="前後のページ">
+<a class="prev" href="index.html"><span class="dir">← 前へ</span>表紙・目次</a>
+<a class="next" href="ch01.html"><span class="dir">次へ →</span>第1章　古典力学における状態・物理量・測定・確率</a>
+</nav>
+</main>
+<aside class="pagetoc" aria-label="この章の目次"><p class="pagetoc-title">この章の内容</p><ul>
+<li><a href="#sec:00-question"><span class="toc-num">0.1</span>本書の問い</a>
+<ul>
+<li><a href="#sec:ch00-auto-1"><span class="toc-num">0.1.1</span>予言には合意がある</a></li>
+<li><a href="#sec:ch00-auto-2"><span class="toc-num">0.1.2</span>「何を述べているか」には合意がない</a></li>
+<li><a href="#sec:ch00-auto-3"><span class="toc-num">0.1.3</span>古典力学では、なぜ解釈が問題にならなかったのか</a></li>
+</ul>
+</li>
+<li><a href="#sec:00-three-layers"><span class="toc-num">0.2</span>三つの層</a>
+<ul>
+<li><a href="#sec:ch00-auto-4"><span class="toc-num">0.2.1</span>形式・操作的な予言・解釈</a></li>
+<li><a href="#sec:ch00-auto-5"><span class="toc-num">0.2.2</span>合意と論争の範囲</a></li>
+</ul>
+</li>
+<li><a href="#sec:00-goals"><span class="toc-num">0.3</span>到達目標</a>
+</li>
+<li><a href="#sec:00-map"><span class="toc-num">0.4</span>本書の地図</a>
+<ul>
+<li><a href="#sec:ch00-auto-6"><span class="toc-num">0.4.1</span>第I部 古典的世界観</a></li>
+<li><a href="#sec:ch00-auto-7"><span class="toc-num">0.4.2</span>第II部 量子力学の形式</a></li>
+<li><a href="#sec:ch00-auto-8"><span class="toc-num">0.4.3</span>第III部 古典的な説明の限界</a></li>
+<li><a href="#sec:ch00-auto-9"><span class="toc-num">0.4.4</span>第IV部 測定とは何か — 測定装置という箱を開ける</a></li>
+<li><a href="#sec:ch00-auto-10"><span class="toc-num">0.4.5</span>第V部 解釈</a></li>
+<li><a href="#sec:ch00-auto-11"><span class="toc-num">0.4.6</span>なぜこの順序なのか</a></li>
+</ul>
+</li>
+<li><a href="#sec:00-howto"><span class="toc-num">0.5</span>読み方と約束事</a>
+<ul>
+<li><a href="#sec:ch00-auto-12"><span class="toc-num">0.5.1</span>前提知識</a></li>
+<li><a href="#sec:ch00-auto-13"><span class="toc-num">0.5.2</span>用語の約束：「測定」と「観測」</a></li>
+<li><a href="#sec:ch00-auto-14"><span class="toc-num">0.5.3</span>ボックスの種類</a></li>
+<li><a href="#sec:ch00-auto-15"><span class="toc-num">0.5.4</span>主張の地位の区別</a></li>
+<li><a href="#sec:ch00-auto-16"><span class="toc-num">0.5.5</span>図と HTML 版について</a></li>
+<li><a href="#sec:ch00-auto-17"><span class="toc-num">0.5.6</span>付属の検算スクリプトと図の生成スクリプト</a></li>
+<li><a href="#sec:ch00-auto-18"><span class="toc-num">0.5.7</span>文献と引用</a></li>
+<li><a href="#sec:ch00-auto-19"><span class="toc-num">0.5.8</span>次章への接続</a></li>
+</ul>
+</li>
+<li><a href="#sec:00-reading"><span class="toc-num">0.6</span>文献案内</a>
+</li>
+</ul></aside>
+</div>
+</div>
+<script>window.QI_CONFIG={"single": false, "searchIndex": "assets/search-index.js"};</script>
+<script src="assets/book.js" defer></script>
+</body>
+</html>

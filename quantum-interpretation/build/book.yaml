@@ -1,0 +1,69 @@
+# 本の構成（meta/OUTLINE.md §2 の章立て表に対応）
+#
+# - 章の番号はこのファイルでの並び順から自動的に決まる。
+#     kind: prologue  …「序章」（番号なし。節・式などは 0.1, (0.1) と数える）
+#     kind: chapter   … 部をまたいで通し番号（省略時の既定値）
+#     kind: appendix  … A, B, C, …
+# - file が存在しない章は、警告を出してスキップする（番号は詰めない。
+#   たとえば ch05.md が無くても ch06.md は「第6章」のまま）。
+# - title は「未執筆の章を目次に表示するため」と「原稿の見出しとの食い違いの検査」に使う。
+#   出力に使う題は、原稿ファイルの 1 行目（# 見出し）である。
+title: 量子力学の解釈問題
+subtitle: 測定・情報・実在をめぐる現代的入門
+author: ""
+lang: ja
+
+# パスはこのファイルからの相対パス
+source_dir: ../book
+refs_dir: ../book/refs
+figures_dir: ../figures
+interactive_dir: ../interactive
+output_dir: ../dist
+
+parts:
+  - chapters:                    # 部に属さない章
+      - {file: ch00.md, label: "ch:00", kind: prologue, title: "本書の問いと地図"}
+
+  - number: I
+    title: 古典的世界観
+    chapters:
+      - {file: ch01.md, label: "ch:01", title: "古典力学における状態・物理量・測定・確率"}
+
+  - number: II
+    title: 量子力学の形式
+    chapters:
+      - {file: ch02.md, label: "ch:02", title: "素朴な古典的説明が行き詰まる実験"}
+      - {file: ch03.md, label: "ch:03", title: "量子状態と測定の規則 — 量子ビット"}
+      - {file: ch04.md, label: "ch:04", title: "物理量とは何か — エルミート演算子と非可換性"}
+      - {file: ch05.md, label: "ch:05", title: "混合状態と密度演算子"}
+      - {file: ch06.md, label: "ch:06", title: "複合系とエンタングルメント"}
+
+  - number: III
+    title: 古典的な説明の限界
+    chapters:
+      - {file: ch07.md, label: "ch:07", title: "EPR の議論とベルの定理"}
+      - {file: ch08.md, label: "ch:08", title: "文脈依存性 — コッヘン–シュペッカーの定理"}
+      - {file: ch09.md, label: "ch:09", title: "量子状態は実在か知識か — PBR 定理"}
+      - {file: ch10.md, label: "ch:10", title: "情報理論から見た量子力学"}
+
+  - number: IV
+    title: 測定とは何か
+    chapters:
+      - {file: ch11.md, label: "ch:11", title: "測定過程の量子力学 — 測定理論とハイゼンベルク切断"}
+      - {file: ch12.md, label: "ch:12", title: "観測問題"}
+      - {file: ch13.md, label: "ch:13", title: "デコヒーレンス"}
+
+  - number: V
+    title: 解釈
+    chapters:
+      - {file: ch14.md, label: "ch:14", title: "コペンハーゲン解釈"}
+      - {file: ch15.md, label: "ch:15", title: "実在論的な解釈 — 多世界・ボーム力学・客観的収縮"}
+      - {file: ch16.md, label: "ch:16", title: "認識論的・関係論的な解釈と拡張されたウィグナーの友人"}
+      - {file: ch17.md, label: "ch:17", title: "総括 — 合意と論争の地図"}
+
+  - appendix: true
+    title: 付録
+    chapters:
+      - {file: appA.md, label: "ch:A", kind: appendix, title: "数学の準備"}
+      - {file: appB.md, label: "ch:B", kind: appendix, title: "記号表と用語集"}
+      - {file: appC.md, label: "ch:C", kind: appendix, title: "文献案内"}
