@@ -9,6 +9,9 @@
 4. 状態の収縮を「記述の更新」と読む例：一重項状態でのアリスの結果による条件付け、
    ボブの縮約状態が変わらないこと。手袋の例との比較。
 5. ウィグナーの友人の 1 と 1/2（第12章の再確認、T3 の表で使う）。
+6. 不完全な再合流の例（gamma=0.6i）。
+7. 情報理論的なコペンハーゲン解釈の節（sec:14-info）の数値：確率の一覧、
+   アリスとボブの状態割り当て、Pi の測定の 1・0.7・0.58。
 
 実行：python3 checks/ch14_copenhagen.py
 """
@@ -326,5 +329,52 @@ for gam in (0.6j, 0.3 + 0.4j, 0.5, 0.0):
     assert abs(np.vdot(kyp, rho @ kyp).real - (1 - gam.imag) / 2) < TOL
 assert abs((1 - 0.6) / 2 - 0.2) < TOL
 print("不完全な再合流：gamma=0.6i で SGz は 1/2（誤った記述と同じ）、y 方向は 0.2（誤った記述は 1/2）")
+
+# ---------------------------------------------------------------
+# 7. 情報理論的なコペンハーゲン解釈の節（sec:14-info）の数値
+#    S: |psi> = alpha|0> + beta|1>。アリスの記憶は 3 準位（A_r, A_0, A_1、互いに直交）。
+# ---------------------------------------------------------------
+# 主張 1：確率の一覧。z で 0.7、x で 0.5、y で (sqrt0.7+sqrt0.3)^2/2 ≈ 0.958
+assert abs(abs(np.vdot(k0, psi_spin)) ** 2 - 0.7) < TOL
+assert abs(abs(np.vdot(kp, psi_spin)) ** 2 - 0.5) < TOL
+py = abs(np.vdot(kyp, psi_spin)) ** 2
+assert abs(py - (math.sqrt(0.7) + math.sqrt(0.3)) ** 2 / 2) < TOL
+assert abs(py - 0.958) < 1e-3
+# 違い 1：|0> に更新した後、y で +1 の確率は 0.5
+assert abs(abs(np.vdot(kyp, k0)) ** 2 - 0.5) < TOL
+# ボブの記述：U |psi>|A_r> = alpha|0>|A_0> + beta|1>|A_1>
+Ar, A0, A1 = np.eye(3, dtype=complex)
+# U を「|0>|A_r> <-> |0>|A_0>」「|1>|A_r> <-> |1>|A_1>」の入れ替えとして作る（ユニタリ）
+U = np.eye(6, dtype=complex)
+for a, b in ((np.kron(k0, Ar), np.kron(k0, A0)), (np.kron(k1, Ar), np.kron(k1, A1))):
+    U = U - proj(a) - proj(b) + np.outer(a, b.conj()) + np.outer(b, a.conj())
+assert np.allclose(U.conj().T @ U, np.eye(6))
+PsiB = U @ np.kron(psi_spin, Ar)
+assert np.allclose(PsiB, alpha * np.kron(k0, A0) + beta * np.kron(k1, A1))
+# S の縮約密度演算子は 0.7|0><0| + 0.3|1><1|
+rhoS = np.outer(PsiB, PsiB.conj()).reshape(2, 3, 2, 3).trace(axis1=1, axis2=3)
+assert np.allclose(rhoS, np.diag([0.7, 0.3]))
+# 場面 1：ボブが S の z を測ると +1 が 0.7。S=+1 かつ記憶=-1 の確率は 0
+assert abs(np.vdot(k0, rhoS @ k0).real - 0.7) < TOL
+assert np.linalg.norm(np.kron(proj(k0), proj(A1)) @ PsiB) ** 2 < TOL
+assert np.linalg.norm(np.kron(proj(k1), proj(A0)) @ PsiB) ** 2 < TOL
+# 場面 2：アリスに尋ねると「+1」が 0.7。更新後の状態は |0>|A_0>、S は |0>
+PA0 = np.kron(np.eye(2), proj(A0))
+pA0 = np.linalg.norm(PA0 @ PsiB) ** 2
+assert abs(pA0 - 0.7) < TOL
+post = PA0 @ PsiB / math.sqrt(pA0)
+assert abs(abs(np.vdot(np.kron(k0, A0), post)) - 1) < TOL
+# 場面 3：Pi = |Psi><Psi|。ボブの記述で 1、|0>|A_0> で 0.7、|1>|A_1> で 0.3、平均 0.58
+PiB = proj(PsiB)
+assert abs(np.vdot(PsiB, PiB @ PsiB).real - 1) < TOL
+y0 = np.vdot(np.kron(k0, A0), PiB @ np.kron(k0, A0)).real
+y1 = np.vdot(np.kron(k1, A1), PiB @ np.kron(k1, A1)).real
+assert abs(y0 - 0.7) < TOL and abs(y1 - 0.3) < TOL
+assert abs(0.7 * y0 + 0.3 * y1 - 0.58) < TOL
+assert abs(abs(alpha) ** 4 + abs(beta) ** 4 - 0.58) < TOL
+# 逆操作の後、アリスの記憶は A_r に戻る
+back = U.conj().T @ PsiB
+assert np.allclose(back, np.kron(psi_spin, Ar))
+print("sec:14-info：確率の一覧 0.7/0.5/0.958、ボブの記述で食い違い 0、Pi の「はい」は 1・0.7・0.3・平均 0.58")
 
 print("ch14: all checks passed")

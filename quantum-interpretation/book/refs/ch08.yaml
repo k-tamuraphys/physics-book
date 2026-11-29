@@ -278,3 +278,19 @@
   venue: "勁草書房, ISBN 978-4-326-70075-2"
   url: "https://www.kinokuniya.co.jp/f/dsg-01-9784326700752"
   note: "観測問題、EPR とベルの不等式、コッヘン–シュペッカーの定理、主要な解釈を扱う日本語の入門書。"
+- key: busch2003
+  label: "Busch 2003"
+  authors: "P. Busch"
+  year: 2003
+  title: "Quantum States and Generalized Observables: A Simple Proof of Gleason's Theorem"
+  venue: "Physical Review Letters 91, 120403"
+  url: "https://doi.org/10.1103/PhysRevLett.91.120403"
+  note: "射影ではなく効果（POVM の要素）の全体に確率を割り当てると、非負性・規格化・加法性だけから、確率が密度演算子によるトレースの形に限られることを短い証明で示した。2 次元でも成り立つ（arXiv:quant-ph/9909073）。"
+- key: caves2004
+  label: "Caves et al. 2004"
+  authors: "C. M. Caves, C. A. Fuchs, K. K. Manne, J. M. Renes"
+  year: 2004
+  title: "Gleason-Type Derivations of the Quantum Probability Rule for Generalized Measurements"
+  venue: "Foundations of Physics 34, 193–209"
+  url: "https://doi.org/10.1023/B:FOOP.0000019581.00318.a5"
+  note: "POVM の要素に文脈によらない確率を割り当てると、量子ビットを含む有限次元の系でボルンの規則の形が得られることを初等的に証明し、非文脈性が仮定であることを明示して論じた（arXiv:quant-ph/0306179）。"

@@ -327,3 +327,67 @@
   venue: "PhilSci-Archive 8590（プレプリント）。原文は W. Pauli, Wissenschaftlicher Briefwechsel, Bd. II, Springer, 1985, pp. 409–418"
   url: "http://philsci-archive.pitt.edu/8590/"
   note: "EPR 論文を受けてハイゼンベルクが 1935 年に書き、生前には公刊されなかった原稿の英訳と解説。切断は観測者の方向へはいくらでも動かせるが原子的な系の方向へは任意には動かせないこと、切断の位置は物理的には定まらないことを論じている。"
+- key: hotta2014b
+  label: "堀田 2014b"
+  authors: "堀田昌寛"
+  year: 2014
+  title: "量子ベイズ主義（Ｑビズム）"
+  venue: "ブログ「Quantum Universe」、2014 年 3 月 16 日"
+  url: "https://mhotta.hatenablog.com/entry/2014/03/16/115212"
+  note: "自分の立場を「現代的コペンハーゲン解釈」と呼び、量子状態を観測者の知識に依存する情報的概念とし、マクロ系にも量子力学を適用できるとする記事。主観確率を用いる QBism とは少し距離があり、頻度確率だけでも量子力学は記述できると思う、と述べる。"
+- key: hotta2015
+  label: "堀田 2015"
+  authors: "堀田昌寛"
+  year: 2015
+  title: "デコヒーレンスは多世界解釈の観測問題を解決しているわけではない。"
+  venue: "ブログ「Quantum Universe」、2015 年 2 月 4 日"
+  url: "https://mhotta.hatenablog.com/entry/2015/02/04/074443"
+  note: "観測対象と、安定した意識を持つ観測者とを合理的に分離できる環境が確保されたときだけ量子力学は定式化される、というのがコペンハーゲン解釈だと述べる記事。宇宙全体に外部の観測者がいないという問題は、認識論的な現代的コペンハーゲン解釈では生じないとする。"
+- key: hotta2016
+  label: "堀田 2016"
+  authors: "堀田昌寛"
+  year: 2016
+  title: "量子論で、自分の脳を自分で観測するということ。"
+  venue: "ブログ「Quantum Universe」、2016 年 2 月 28 日"
+  url: "https://mhotta.hatenablog.com/entry/2016/02/28/140736"
+  note: "測定者と測定対象を合理的に分離できたときに初めて量子力学は使える形で定式化される、という立場から、自分の脳の重ね合わせを自分では観測できないことを論じた記事。安定した意識と記憶をもつ観測者がいることを大前提とする。"
+- key: hotta2021
+  label: "堀田 2021"
+  authors: "堀田昌寛"
+  year: 2021
+  title: "入門 現代の量子力学 — 量子情報・量子測定を中心として"
+  venue: "講談社, ISBN 978-4-06-523923-0"
+  url: "https://www.kspub.co.jp/book/detail/5239230.html"
+  note: "隠れた変数の理論、二準位系、合成系、量子もつれ、量子測定を経て位置と運動量の系へ進む教科書。最終章で CHSH 不等式、ツィレルソン限界、PR 箱を扱う。出版社の内容紹介（まえがきの抜粋）は、ボルン則などを天下りの公理とせず、情報理論の観点からの最小限の実験事実にもとづいて証明する、と述べている。"
+- key: fuchs2000
+  label: "Fuchs & Peres 2000"
+  authors: "C. A. Fuchs, A. Peres"
+  year: 2000
+  title: "Quantum Theory Needs No ‘Interpretation’"
+  venue: "Physics Today 53(3), 70–71"
+  url: "https://doi.org/10.1063/1.883004"
+  note: "量子論は別立ての「解釈」を必要としない、と題した論説。"
+- key: peres1993
+  label: "Peres 1993"
+  authors: "A. Peres"
+  year: 1993
+  title: "Quantum Theory: Concepts and Methods"
+  venue: "Kluwer Academic Publishers"
+  url: "https://doi.org/10.1007/0-306-47120-5"
+  note: "操作的な立場から書かれた教科書。状態を準備手続きの同値類として扱う。"
+- key: zeilinger1999
+  label: "Zeilinger 1999"
+  authors: "A. Zeilinger"
+  year: 1999
+  title: "A Foundational Principle for Quantum Mechanics"
+  venue: "Foundations of Physics 29, 631–643"
+  url: "https://doi.org/10.1023/A:1018820410908"
+  note: "「基本的な系は 1 ビットの情報を担う」という原理を提案した。"
+- key: brukner2003
+  label: "Brukner & Zeilinger 2003"
+  authors: "Č. Brukner, A. Zeilinger"
+  year: 2003
+  title: "Information and Fundamental Elements of the Structure of Quantum Theory"
+  venue: "L. Castell, O. Ischebeck (eds.), Time, Quantum and Information, Springer, pp. 323–354"
+  url: "https://doi.org/10.1007/978-3-662-10557-3_21"
+  note: "情報の概念から量子論の構造を理解しようとする論考。arXiv:quant-ph/0212084。"
