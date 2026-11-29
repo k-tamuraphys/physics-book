@@ -222,3 +222,75 @@
   venue: "Bell System Technical Journal 44, 725–729"
   url: "https://doi.org/10.1002/j.1538-7305.1965.tb01684.x"
   note: "位置と運動量の近似的な同時測定の模型。"
+- key: busch2003
+  label: "Busch 2003"
+  authors: "P. Busch"
+  year: 2003
+  title: "Quantum States and Generalized Observables: A Simple Proof of Gleason's Theorem"
+  venue: "Physical Review Letters 91, 120403"
+  url: "https://doi.org/10.1103/PhysRevLett.91.120403"
+  note: "射影ではなく効果（POVM の要素）の全体に確率を割り当てると、非負性・規格化・加法性だけから、確率が密度演算子によるトレースの形に限られることを短い証明で示した。2 次元でも成り立つ（arXiv:quant-ph/9909073）。"
+- key: caves2004
+  label: "Caves et al. 2004"
+  authors: "C. M. Caves, C. A. Fuchs, K. K. Manne, J. M. Renes"
+  year: 2004
+  title: "Gleason-Type Derivations of the Quantum Probability Rule for Generalized Measurements"
+  venue: "Foundations of Physics 34, 193–209"
+  url: "https://doi.org/10.1023/B:FOOP.0000019581.00318.a5"
+  note: "POVM の要素に文脈によらない確率を割り当てると、量子ビットを含む有限次元の系でボルンの規則の形が得られることを初等的に証明し、非文脈性が仮定であることを明示して論じた（arXiv:quant-ph/0306179）。"
+- key: gleason1957
+  label: "Gleason 1957"
+  authors: "A. M. Gleason"
+  year: 1957
+  title: "Measures on the Closed Subspaces of a Hilbert Space"
+  venue: "Journal of Mathematics and Mechanics 6, 885–893"
+  url: "https://doi.org/10.1512/iumj.1957.6.56050"
+  note: "3 次元以上のヒルベルト空間で、文脈によらない確率の割り当てはボルンの規則（密度演算子の形）に限られることを示した定理。"
+- key: hotta2021
+  label: "堀田 2021"
+  authors: "堀田昌寛"
+  year: 2021
+  title: "入門 現代の量子力学 — 量子情報・量子測定を中心として"
+  venue: "講談社, ISBN 978-4-06-523923-0"
+  url: "https://www.kspub.co.jp/book/detail/5239230.html"
+  note: "隠れた変数の理論、二準位系、合成系、量子もつれ、量子測定を経て位置と運動量の系へ進む教科書。最終章で CHSH 不等式、ツィレルソン限界、PR 箱を扱う。出版社の内容紹介（まえがきの抜粋）は、ボルン則などを天下りの公理とせず、情報理論の観点からの最小限の実験事実にもとづいて証明する、と述べている。"
+- key: hardy2001
+  label: "Hardy 2001"
+  authors: "L. Hardy"
+  year: 2001
+  title: "Quantum theory from five reasonable axioms"
+  venue: "arXiv:quant-ph/0101012"
+  url: "https://arxiv.org/abs/quant-ph/0101012"
+  note: "状態を測定結果の確率の一覧として操作的に定義し、古典確率論と量子論を同じ枠組みで比べたうえで、五つの公理から有限次元の量子論を導いた。"
+- key: masanes2011
+  label: "Masanes & Müller 2011"
+  authors: "Ll. Masanes, M. P. Müller"
+  year: 2011
+  title: "A derivation of quantum theory from physical requirements"
+  venue: "New Journal of Physics 13, 063001"
+  url: "https://doi.org/10.1088/1367-2630/13/6/063001"
+  note: "局所トモグラフィーなどの物理的な要請から量子力学を導いた。"
+- key: deutsch1999
+  label: "Deutsch 1999"
+  authors: "D. Deutsch"
+  year: 1999
+  title: "Quantum theory of probability and decisions"
+  venue: "Proceedings of the Royal Society of London A 455, 3129–3137"
+  url: "https://doi.org/10.1098/rspa.1999.0443"
+  note: "合理的な行為者の決定理論から、分岐の重みを確率として扱うべきことを導こうとした論文（arXiv:quant-ph/9906015）。"
+- key: wallace2012
+  label: "Wallace 2012"
+  authors: "D. Wallace"
+  year: 2012
+  title: "The Emergent Multiverse: Quantum Theory according to the Everett Interpretation"
+  venue: "Oxford University Press"
+  url: "https://doi.org/10.1093/acprof:oso/9780199546961.001.0001"
+  note: "デコヒーレンスによって「世界」が創発するという現代的なエヴェレット解釈と、決定理論によるボルンの規則の導出をまとめた専門書。"
+- key: zurek2005
+  label: "Zurek 2005"
+  authors: "W. H. Zurek"
+  year: 2005
+  title: "Probabilities from entanglement, Born's rule p_k = |ψ_k|² from envariance"
+  venue: "Physical Review A 71(5), 052105"
+  url: "https://doi.org/10.1103/PhysRevA.71.052105"
+  note: "エンタングルした状態の対称性（エンバリアンス）からボルンの規則を導く議論（arXiv:quant-ph/0405161）。"
